@@ -1,0 +1,86 @@
+[
+  {
+    "id": "quietness",
+    "name": "静けさ",
+    "description": "静けさ、混雑の少なさ",
+    "sortOrder": 10,
+    "isActive": true
+  },
+  {
+    "id": "immersion",
+    "name": "没入感",
+    "description": "非日常感、没入感、異世界感",
+    "sortOrder": 20,
+    "isActive": true
+  },
+  {
+    "id": "serendipity",
+    "name": "偶然の発見",
+    "description": "偶然の発見、寄り道の楽しさ",
+    "sortOrder": 30,
+    "isActive": true
+  },
+  {
+    "id": "walkability",
+    "name": "街歩き",
+    "description": "歩いて巡る楽しさ、回遊性",
+    "sortOrder": 40,
+    "isActive": true
+  },
+  {
+    "id": "natureConnection",
+    "name": "自然との一体感",
+    "description": "自然との一体感、自然との近さ",
+    "sortOrder": 50,
+    "isActive": true
+  },
+  {
+    "id": "historyMyth",
+    "name": "歴史・伝承",
+    "description": "歴史、伝承、神話、物語との接点",
+    "sortOrder": 60,
+    "isActive": true
+  },
+  {
+    "id": "localLife",
+    "name": "地域の暮らし",
+    "description": "地域の日常、暮らしとの接点",
+    "sortOrder": 70,
+    "isActive": true
+  },
+  {
+    "id": "hospitality",
+    "name": "もてなし",
+    "description": "人の対応、もてなし",
+    "sortOrder": 80,
+    "isActive": true
+  },
+  {
+    "id": "stayQuality",
+    "name": "滞在の質",
+    "description": "宿泊・滞在の質",
+    "sortOrder": 90,
+    "isActive": true
+  },
+  {
+    "id": "effortReward",
+    "name": "労力と報酬",
+    "description": "到達の手間と体験価値の釣り合い",
+    "sortOrder": 100,
+    "isActive": true
+  },
+  {
+    "id": "commercializationGap",
+    "name": "商業化とのギャップ",
+    "description": "商業化・観光地化に対する期待とのギャップ",
+    "sortOrder": 110,
+    "isActive": true
+  },
+  {
+    "id": "digitalDetox",
+    "name": "デジタルデトックス",
+    "description": "デジタルから離れられる環境",
+    "sortOrder": 120,
+    "isActive": true
+  }
+]

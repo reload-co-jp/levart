@@ -1,0 +1,16 @@
+[
+  {
+    "id": "quietness",
+    "name": "【架空】静けさ",
+    "description": "テスト用",
+    "sortOrder": 10,
+    "isActive": true
+  },
+  {
+    "id": "walkability",
+    "name": "【架空】街歩き",
+    "description": "テスト用",
+    "sortOrder": 20,
+    "isActive": true
+  }
+]

@@ -4,22 +4,20 @@ import { Footer, Header, Main, Title } from "./layout"
 
 describe("Title", () => {
   it("renders children text", () => {
-    render(<Title>Page title</Title>)
-    expect(screen.getByText("Page title")).toBeInTheDocument()
+    render(<Title>levart</Title>)
+    expect(screen.getByText("levart")).toBeInTheDocument()
   })
 
-  it("renders as h1", () => {
-    render(<Title>Page title</Title>)
-    expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
-      "Page title"
-    )
+  it("is not a heading, so each page owns its single h1", () => {
+    render(<Title>levart</Title>)
+    expect(screen.queryByRole("heading")).toBeNull()
   })
 
-  it("merges custom style with defaults", () => {
-    render(<Title style={{ color: "red" }}>Styled</Title>)
-    const heading = screen.getByText("Styled")
-    expect(heading.style.fontSize).toBe("1rem")
-    expect(heading.style.color).toBe("red")
+  it("merges a custom className with the default one", () => {
+    render(<Title className="custom">Styled</Title>)
+    const el = screen.getByText("Styled")
+    expect(el).toHaveClass("custom")
+    expect(el.classList.length).toBe(2)
   })
 })
 
@@ -50,9 +48,9 @@ describe("Footer", () => {
   it("renders children inside a footer element", () => {
     render(
       <Footer>
-        <p>&copy; My organization</p>
+        <p>&copy; levart</p>
       </Footer>
     )
-    expect(screen.getByText("© My organization")).toBeInTheDocument()
+    expect(screen.getByText("© levart")).toBeInTheDocument()
   })
 })

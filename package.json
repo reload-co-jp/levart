@@ -1,16 +1,16 @@
 {
-  "name": "page",
+  "name": "levart",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "外からの視点で新しい旅と価値観を「再」発見する国内旅行メディア",
   "type": "module",
   "scripts": {
     "dev": "next dev",
-    "lint": "eslint",
-    "build": "next build",
+    "build": "pnpm validate:data && next build",
     "start": "next start",
+    "lint": "eslint",
     "format": "prettier --write .",
     "typecheck": "tsc --noEmit",
+    "validate:data": "tsx scripts/validate-data.ts",
     "test": "vitest run",
     "test:watch": "vitest"
   },
@@ -19,9 +19,14 @@
   "license": "ISC",
   "packageManager": "pnpm@12.21.0",
   "dependencies": {
+    "@mdx-js/mdx": "^3.1.1",
+    "@vanilla-extract/css": "^1.21.3",
+    "@vanilla-extract/next-plugin": "^2.5.2",
+    "gray-matter": "^4.0.3",
     "next": "^16.5.1",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@eslint/compat": "^2.1.1",
@@ -39,7 +44,9 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "jsdom": "^31.0.1",
     "prettier": "^3.10.2",
+    "tsx": "^4.23.15",
     "typescript-eslint": "^8.75.0",
     "vitest": "^5.1.2"
-  }
+  },
+  "private": true
 }

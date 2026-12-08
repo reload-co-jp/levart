@@ -1,0 +1,18 @@
+[
+  {
+    "id": "fx-genre-nature",
+    "slug": "fx-nature",
+    "name": "【架空】自然",
+    "description": null,
+    "sortOrder": 10,
+    "isActive": true
+  },
+  {
+    "id": "fx-genre-retired",
+    "slug": "fx-retired",
+    "name": "【架空】廃止ジャンル",
+    "description": null,
+    "sortOrder": 20,
+    "isActive": false
+  }
+]

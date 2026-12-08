@@ -1,0 +1,434 @@
+[
+  {
+    "id": "area-japan",
+    "slug": "japan",
+    "name": "日本",
+    "areaType": "country",
+    "parentId": null,
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-hokkaido",
+    "slug": "hokkaido",
+    "name": "北海道",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 1
+  },
+  {
+    "id": "area-aomori",
+    "slug": "aomori",
+    "name": "青森県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 2
+  },
+  {
+    "id": "area-iwate",
+    "slug": "iwate",
+    "name": "岩手県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 3
+  },
+  {
+    "id": "area-miyagi",
+    "slug": "miyagi",
+    "name": "宮城県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 4
+  },
+  {
+    "id": "area-akita",
+    "slug": "akita",
+    "name": "秋田県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 5
+  },
+  {
+    "id": "area-yamagata",
+    "slug": "yamagata",
+    "name": "山形県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 6
+  },
+  {
+    "id": "area-fukushima",
+    "slug": "fukushima",
+    "name": "福島県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 7
+  },
+  {
+    "id": "area-ibaraki",
+    "slug": "ibaraki",
+    "name": "茨城県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 8
+  },
+  {
+    "id": "area-tochigi",
+    "slug": "tochigi",
+    "name": "栃木県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 9
+  },
+  {
+    "id": "area-gunma",
+    "slug": "gunma",
+    "name": "群馬県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 10
+  },
+  {
+    "id": "area-saitama",
+    "slug": "saitama",
+    "name": "埼玉県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 11
+  },
+  {
+    "id": "area-chiba",
+    "slug": "chiba",
+    "name": "千葉県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 12
+  },
+  {
+    "id": "area-tokyo",
+    "slug": "tokyo",
+    "name": "東京都",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 13
+  },
+  {
+    "id": "area-kanagawa",
+    "slug": "kanagawa",
+    "name": "神奈川県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 14
+  },
+  {
+    "id": "area-niigata",
+    "slug": "niigata",
+    "name": "新潟県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 15
+  },
+  {
+    "id": "area-toyama",
+    "slug": "toyama",
+    "name": "富山県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 16
+  },
+  {
+    "id": "area-ishikawa",
+    "slug": "ishikawa",
+    "name": "石川県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 17
+  },
+  {
+    "id": "area-fukui",
+    "slug": "fukui",
+    "name": "福井県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 18
+  },
+  {
+    "id": "area-yamanashi",
+    "slug": "yamanashi",
+    "name": "山梨県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 19
+  },
+  {
+    "id": "area-nagano",
+    "slug": "nagano",
+    "name": "長野県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 20
+  },
+  {
+    "id": "area-gifu",
+    "slug": "gifu",
+    "name": "岐阜県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 21
+  },
+  {
+    "id": "area-shizuoka",
+    "slug": "shizuoka",
+    "name": "静岡県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 22
+  },
+  {
+    "id": "area-aichi",
+    "slug": "aichi",
+    "name": "愛知県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 23
+  },
+  {
+    "id": "area-mie",
+    "slug": "mie",
+    "name": "三重県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 24
+  },
+  {
+    "id": "area-shiga",
+    "slug": "shiga",
+    "name": "滋賀県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 25
+  },
+  {
+    "id": "area-kyoto",
+    "slug": "kyoto",
+    "name": "京都府",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 26
+  },
+  {
+    "id": "area-osaka",
+    "slug": "osaka",
+    "name": "大阪府",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 27
+  },
+  {
+    "id": "area-hyogo",
+    "slug": "hyogo",
+    "name": "兵庫県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 28
+  },
+  {
+    "id": "area-nara",
+    "slug": "nara",
+    "name": "奈良県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 29
+  },
+  {
+    "id": "area-wakayama",
+    "slug": "wakayama",
+    "name": "和歌山県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 30
+  },
+  {
+    "id": "area-tottori",
+    "slug": "tottori",
+    "name": "鳥取県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 31
+  },
+  {
+    "id": "area-shimane",
+    "slug": "shimane",
+    "name": "島根県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 32
+  },
+  {
+    "id": "area-okayama",
+    "slug": "okayama",
+    "name": "岡山県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 33
+  },
+  {
+    "id": "area-hiroshima",
+    "slug": "hiroshima",
+    "name": "広島県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 34
+  },
+  {
+    "id": "area-yamaguchi",
+    "slug": "yamaguchi",
+    "name": "山口県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 35
+  },
+  {
+    "id": "area-tokushima",
+    "slug": "tokushima",
+    "name": "徳島県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 36
+  },
+  {
+    "id": "area-kagawa",
+    "slug": "kagawa",
+    "name": "香川県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 37
+  },
+  {
+    "id": "area-ehime",
+    "slug": "ehime",
+    "name": "愛媛県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 38
+  },
+  {
+    "id": "area-kochi",
+    "slug": "kochi",
+    "name": "高知県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 39
+  },
+  {
+    "id": "area-fukuoka",
+    "slug": "fukuoka",
+    "name": "福岡県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 40
+  },
+  {
+    "id": "area-saga",
+    "slug": "saga",
+    "name": "佐賀県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 41
+  },
+  {
+    "id": "area-nagasaki",
+    "slug": "nagasaki",
+    "name": "長崎県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 42
+  },
+  {
+    "id": "area-kumamoto",
+    "slug": "kumamoto",
+    "name": "熊本県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 43
+  },
+  {
+    "id": "area-oita",
+    "slug": "oita",
+    "name": "大分県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 44
+  },
+  {
+    "id": "area-miyazaki",
+    "slug": "miyazaki",
+    "name": "宮崎県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 45
+  },
+  {
+    "id": "area-kagoshima",
+    "slug": "kagoshima",
+    "name": "鹿児島県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 46
+  },
+  {
+    "id": "area-okinawa",
+    "slug": "okinawa",
+    "name": "沖縄県",
+    "areaType": "prefecture",
+    "parentId": "area-japan",
+    "description": null,
+    "sortOrder": 47
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "fx-src-approved",
+    "url": "https://example.com/fx-src-approved",
+    "canonicalUrl": null,
+    "title": "【架空】出典 fx-src-approved",
+    "platform": "【架空】テスト掲示板",
+    "sourceType": "forumPost",
+    "language": "en",
+    "publishedAt": null,
+    "collectedAt": "2026-01-01",
+    "checkedAt": "2026-02-01",
+    "authorContext": null,
+    "authorIdentifierHash": null,
+    "usageRightsStatus": "unconfirmed",
+    "availability": "available",
+    "duplicateGroupId": null,
+    "reviewStatus": "approved",
+    "notes": null
+  },
+  {
+    "id": "fx-src-unreviewed",
+    "url": "https://example.com/fx-src-unreviewed",
+    "canonicalUrl": null,
+    "title": "【架空】出典 fx-src-unreviewed",
+    "platform": "【架空】テスト掲示板",
+    "sourceType": "forumPost",
+    "language": "en",
+    "publishedAt": null,
+    "collectedAt": "2026-01-01",
+    "checkedAt": null,
+    "authorContext": null,
+    "authorIdentifierHash": null,
+    "usageRightsStatus": "unconfirmed",
+    "availability": "available",
+    "duplicateGroupId": null,
+    "reviewStatus": "unreviewed",
+    "notes": null
+  }
+]

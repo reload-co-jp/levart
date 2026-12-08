@@ -1,9 +1,35 @@
-import { Footer, Header, Main, Title } from "@/components/elements/layout"
-import "./reset.css"
+import type { Metadata } from "next"
+import Link from "next/link"
+import {
+  Footer,
+  Header,
+  Main,
+  Title,
+  taglineClass,
+  titleLinkClass,
+} from "@/components/elements/layout"
+import {
+  SITE_DESCRIPTION,
+  SITE_NAME,
+  SITE_TAGLINE,
+  getSiteUrl,
+} from "@/lib/site"
+import "@/styles/global.css"
 
-export const metadata = {
-  title: "Page title",
-  description: "Page description",
+export const metadata: Metadata = {
+  metadataBase: new URL(getSiteUrl()),
+  title: {
+    default: `${SITE_NAME} — ${SITE_TAGLINE}`,
+    template: `%s | ${SITE_NAME}`,
+  },
+  description: SITE_DESCRIPTION,
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    siteName: SITE_NAME,
+    locale: "ja_JP",
+    url: "/",
+  },
 }
 
 const RootLayout = ({ children }: { children: React.ReactNode }) => {
@@ -11,11 +37,16 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
     <html lang="ja">
       <body>
         <Header>
-          <Title>Page title</Title>
+          <Title>
+            <Link href="/" className={titleLinkClass}>
+              {SITE_NAME}
+            </Link>
+          </Title>
+          <p className={taglineClass}>{SITE_TAGLINE}</p>
         </Header>
         <Main>{children}</Main>
         <Footer>
-          <p>&copy; My organization</p>
+          <p>&copy; {SITE_NAME}</p>
         </Footer>
       </body>
     </html>
