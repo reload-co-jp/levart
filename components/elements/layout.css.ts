@@ -56,3 +56,10 @@ export const footerInner = style({
   ...container,
   paddingBlock: vars.space.lg,
 })
+
+export const nav = style({
+  marginLeft: "auto",
+  fontSize: vars.fontSize.sm,
+  display: "flex",
+  gap: vars.space.md,
+})

@@ -31,3 +31,4 @@ export const Footer: FC<{ children: ReactNode }> = ({ children }) => (
 
 export const titleLinkClass = s.titleLink
 export const taglineClass = s.tagline
+export const navClass = s.nav

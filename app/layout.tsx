@@ -5,9 +5,11 @@ import {
   Header,
   Main,
   Title,
+  navClass,
   taglineClass,
   titleLinkClass,
 } from "@/components/elements/layout"
+import { paths } from "@/lib/routing"
 import {
   SITE_DESCRIPTION,
   SITE_NAME,
@@ -43,6 +45,9 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
             </Link>
           </Title>
           <p className={taglineClass}>{SITE_TAGLINE}</p>
+          <nav aria-label="サイト内" className={navClass}>
+            <Link href={paths.spots()}>スポット</Link>
+          </nav>
         </Header>
         <Main>{children}</Main>
         <Footer>
