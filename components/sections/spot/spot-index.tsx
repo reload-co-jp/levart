@@ -1,4 +1,5 @@
 import Link from "next/link"
+import { StoredImage } from "@/components/elements/stored-image"
 import { FC } from "react"
 import * as page from "@/components/elements/page.css"
 import type { listSpotSummaries } from "@/lib/data/spot-view"
@@ -33,9 +34,8 @@ export const SpotIndex: FC<{ items: Item[]; headingLevel?: "h2" | "h3" }> = ({
             <p className={s.summary}>{spot.summary}</p>
           </div>
           {coverImage && (
-            <img
-              src={coverImage.file.path}
-              alt={coverImage.alt}
+            <StoredImage
+              image={coverImage}
               className={s.thumb}
               loading="lazy"
             />

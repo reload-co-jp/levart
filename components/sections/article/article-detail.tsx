@@ -1,4 +1,5 @@
 import Link from "next/link"
+import { StoredImage } from "@/components/elements/stored-image"
 import { FC, ReactNode } from "react"
 import * as page from "@/components/elements/page.css"
 import { PageHeader } from "@/components/elements/page-header"
@@ -55,11 +56,7 @@ export const ArticleDetail: FC<{ view: ArticleView; body: ReactNode }> = ({
       )}
       {coverImage && (
         <figure className={spot.figure}>
-          <img
-            src={coverImage.file.path}
-            alt={coverImage.alt}
-            className={spot.image}
-          />
+          <StoredImage image={coverImage} className={spot.image} />
           <figcaption className={spot.caption}>
             {coverImage.creditText}（{coverImage.license}）
           </figcaption>

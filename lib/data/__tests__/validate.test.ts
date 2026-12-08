@@ -154,3 +154,18 @@ describe("article body", () => {
     expect(errorsOf(ds).some((e) => e.includes("h1"))).toBe(true)
   })
 })
+
+describe("image size", () => {
+  it("requires width and height together and warns when missing on cleared images", () => {
+    const ds = loadFixtures()
+    ds.images[0].height = null
+    expect(errorsOf(ds).some((e) => e.includes("width と height"))).toBe(true)
+    ds.images[0].width = null
+    const { warnings } = validateDataset(ds, { production: false })
+    expect(
+      warnings.some(
+        (w) => w.id === "fx-img-cleared" && w.message.includes("width")
+      )
+    ).toBe(true)
+  })
+})

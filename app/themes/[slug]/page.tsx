@@ -11,6 +11,8 @@ import { themesWithContent } from "@/lib/data/public-dataset"
 import { listSpotSummaries } from "@/lib/data/spot-view"
 import { buildThemeView } from "@/lib/data/views"
 import { paths, staticSlugParams } from "@/lib/routing"
+import { JsonLd } from "@/components/elements/json-ld"
+import { breadcrumbJsonLd } from "@/lib/structured-data"
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -41,6 +43,12 @@ const Page = async ({ params }: Props) => {
   const items = listSpotSummaries(pub).filter((i) => spotIds.has(i.spot.id))
   return (
     <div className={page.container}>
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "特集", path: paths.themes() },
+          { name: view.theme.name, path: paths.theme(view.theme.slug) },
+        ])}
+      />
       <PageHeader
         title={view.theme.name}
         kicker={<Link href={paths.themes()}>特集</Link>}

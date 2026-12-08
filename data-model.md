@@ -254,21 +254,22 @@ Theme マスターは空で開始する。追加例:「日本の原風景を訪�
 
 画像を独立したデータとして管理する。
 
-| 属性                 | 意味                                                                  |
-| -------------------- | --------------------------------------------------------------------- |
-| id                   | 画像ID                                                                |
-| file                 | 画像の格納先。初期は `{ storage: "local", path: "/images/..." }` のみ |
-| alt                  | 代替テキスト                                                          |
-| spotIds / articleIds | 関連する Spot / Article                                               |
-| sourceUrl            | 取得元・出典URL                                                       |
-| creator              | 撮影者・著作者                                                        |
-| creditText           | クレジット表記                                                        |
-| license              | ライセンス・利用許諾の種別（例: `CC BY 4.0`、個別許諾）               |
-| licenseUrl           | ライセンス・許諾内容のURL                                             |
-| usageTerms           | 利用条件                                                              |
-| rightsStatus         | 権利確認状態: `unconfirmed` / `cleared` / `denied`                    |
-| reviewStatus         | 編集・検証状態                                                        |
-| checkedAt            | 確認日                                                                |
+| 属性                 | 意味                                                                          |
+| -------------------- | ----------------------------------------------------------------------------- |
+| id                   | 画像ID                                                                        |
+| file                 | 画像の格納先。初期は `{ storage: "local", path: "/images/..." }` のみ         |
+| alt                  | 代替テキスト                                                                  |
+| width / height       | 画像の幅・高さ（ピクセル）。表示時の領域確保に使用。両方指定するか両方 `null` |
+| spotIds / articleIds | 関連する Spot / Article                                                       |
+| sourceUrl            | 取得元・出典URL                                                               |
+| creator              | 撮影者・著作者                                                                |
+| creditText           | クレジット表記                                                                |
+| license              | ライセンス・利用許諾の種別（例: `CC BY 4.0`、個別許諾）                       |
+| licenseUrl           | ライセンス・許諾内容のURL                                                     |
+| usageTerms           | 利用条件                                                                      |
+| rightsStatus         | 権利確認状態: `unconfirmed` / `cleared` / `denied`                            |
+| reviewStatus         | 編集・検証状態                                                                |
+| checkedAt            | 確認日                                                                        |
 
 - 初期実装では `public/images/` 配下に配置した画像のみを許可する。外部URLからの画像表示・ホットリンクは行わない。
 - ローカルに配置したこと自体は利用許諾を意味しない。権利関係が確認できない画像（`rightsStatus` が `cleared` 以外）は公開しない。
@@ -413,6 +414,7 @@ commercialDisclosure: null
 - `approved` の SpotFact に `sourceUrl` がない
 - `cleared` の Image に `license` または `creditText` がない
 - Image の `file.path` が `/images/` 配下でない
+- Image の `width` と `height` の一方だけが指定されている
 - 同一 Spot に同じ factType の SpotFact が複数ある（`other` を除く）
 - `published` の Article の `commercialDisclosure` が `null`
 - Article の slug とファイル名の不一致
@@ -424,6 +426,7 @@ commercialDisclosure: null
 
 - `firsthand` の Evidence の参照先 Source が `approved` でない
 - 公開中の Spot・Article から、非公開の Spot や利用できない Source を参照している
+- 権利確認済み（`cleared`）の Image に `width`・`height` がない
 
 ## 10. 将来の拡張
 

@@ -5,7 +5,7 @@ import { SpotDetail } from "@/components/sections/spot/spot-detail"
 import { getPublicDataset } from "@/lib/data/production"
 import { buildSpotView, findPublicSpot } from "@/lib/data/spot-view"
 import { paths, staticSlugParams } from "@/lib/routing"
-import { spotJsonLd } from "@/lib/structured-data"
+import { breadcrumbJsonLd, spotJsonLd } from "@/lib/structured-data"
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -43,6 +43,15 @@ const Page = async ({ params }: Props) => {
   return (
     <>
       <JsonLd data={spotJsonLd(view)} />
+      <JsonLd
+        data={breadcrumbJsonLd([
+          ...view.areaPath.map((a) => ({
+            name: a.name,
+            path: paths.area(a.slug),
+          })),
+          { name: view.spot.name, path: paths.spot(view.spot.slug) },
+        ])}
+      />
       <SpotDetail view={view} />
     </>
   )

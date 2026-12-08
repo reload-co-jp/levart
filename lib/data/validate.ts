@@ -214,6 +214,20 @@ export const validateDataset = (
       if (image.creditText === null)
         error("images", image.id, "cleared には creditText が必要です")
     }
+    if ((image.width === null) !== (image.height === null)) {
+      error(
+        "images",
+        image.id,
+        "width と height は両方指定するか、両方 null にしてください"
+      )
+    }
+    if (image.rightsStatus === "cleared" && image.width === null) {
+      warn(
+        "images",
+        image.id,
+        "width・height が未設定です（表示時にレイアウトがずれる場合があります）"
+      )
+    }
     if (localImageExists && !localImageExists(image.file.path)) {
       error(
         "images",

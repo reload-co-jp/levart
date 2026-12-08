@@ -1,4 +1,5 @@
 import Link from "next/link"
+import { StoredImage } from "@/components/elements/stored-image"
 import { FC } from "react"
 import {
   ArticleList,
@@ -64,11 +65,7 @@ export const SpotDetail: FC<{ view: SpotView }> = ({ view }) => {
 
       {coverImage && (
         <figure className={s.figure}>
-          <img
-            src={coverImage.file.path}
-            alt={coverImage.alt}
-            className={s.image}
-          />
+          <StoredImage image={coverImage} className={s.image} />
           <figcaption className={s.caption}>
             {coverImage.creditText}（{coverImage.license}）
           </figcaption>

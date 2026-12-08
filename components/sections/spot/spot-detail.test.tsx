@@ -74,6 +74,10 @@ describe("SpotDetail", () => {
   it("credits the cover image", () => {
     render(<SpotDetail view={viewFor("fx-spot-a")} />)
     expect(screen.getByAltText("【架空】テスト画像")).toHaveAttribute(
+      "width",
+      "1200"
+    )
+    expect(screen.getByAltText("【架空】テスト画像")).toHaveAttribute(
       "src",
       "/images/fx-img-cleared.jpg"
     )

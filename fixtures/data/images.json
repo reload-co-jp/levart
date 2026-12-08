@@ -6,6 +6,8 @@
       "path": "/images/fx-img-cleared.jpg"
     },
     "alt": "【架空】テスト画像",
+    "width": 1200,
+    "height": 800,
     "spotIds": ["fx-spot-published"],
     "articleIds": ["fx-article-published"],
     "sourceUrl": "https://example.com/photo",
@@ -25,6 +27,8 @@
       "path": "/images/fx-img-unconfirmed.jpg"
     },
     "alt": "【架空】テスト画像",
+    "width": null,
+    "height": null,
     "spotIds": ["fx-spot-city"],
     "articleIds": [],
     "sourceUrl": "https://example.com/photo",
