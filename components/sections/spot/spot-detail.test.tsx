@@ -123,3 +123,24 @@ describe("SpotDetail related content", () => {
     ).toBeInTheDocument()
   })
 })
+
+describe("SpotDetail editorial text", () => {
+  it("separates overview, editorial perspective and background", () => {
+    render(<SpotDetail view={viewFor("fx-spot-a")} />)
+    const overview = screen.getByRole("region", { name: "概要" })
+    expect(overview.querySelectorAll("p")).toHaveLength(2)
+    const perspective = screen.getByRole("region", { name: "編集部の視点" })
+    expect(perspective).toHaveTextContent("編集部による解釈です")
+    const background = screen.getByRole("region", { name: "背景" })
+    expect(
+      within(background).getByRole("link", { name: "【架空】自治体の資料" })
+    ).toBeInTheDocument()
+  })
+
+  it("omits editorial sections that are not written", () => {
+    render(<SpotDetail view={viewFor("fx-spot-b")} />)
+    expect(screen.getByRole("region", { name: "概要" })).toBeInTheDocument()
+    expect(screen.queryByRole("region", { name: "編集部の視点" })).toBeNull()
+    expect(screen.queryByRole("region", { name: "背景" })).toBeNull()
+  })
+})

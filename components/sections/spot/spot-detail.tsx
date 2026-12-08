@@ -1,6 +1,7 @@
 import Link from "next/link"
 import { StoredImage } from "@/components/elements/stored-image"
 import { FC } from "react"
+import { Paragraphs } from "@/components/elements/paragraphs"
 import {
   ArticleList,
   RouteList,
@@ -72,9 +73,9 @@ export const SpotDetail: FC<{ view: SpotView }> = ({ view }) => {
         </figure>
       )}
 
-      {spot.description && (
-        <Section id="editorial" title="編集部による説明">
-          <p>{spot.description}</p>
+      {spot.overview && (
+        <Section id="overview" title="概要">
+          <Paragraphs text={spot.overview} className={s.prose} />
         </Section>
       )}
 
@@ -84,6 +85,37 @@ export const SpotDetail: FC<{ view: SpotView }> = ({ view }) => {
             公開されている投稿・記事のうち、場所と内容を確認できたものの要約です。いずれも個人の体験に基づく記述であり、旅行者全体の評価や人気を示すものではありません。
           </p>
           <EvidenceList evidence={evidence} />
+        </Section>
+      )}
+
+      {spot.editorialPerspective && (
+        <Section id="perspective" title="編集部の視点">
+          <div className={s.stack}>
+            <Paragraphs text={spot.editorialPerspective} className={s.prose} />
+            <p className={page.note}>
+              編集部による解釈です。投稿者の評価や、確認済みの事実とは区別しています。
+            </p>
+          </div>
+        </Section>
+      )}
+
+      {spot.background && (
+        <Section id="background" title="背景">
+          <div className={s.stack}>
+            <Paragraphs text={spot.background.body} className={s.prose} />
+            {view.backgroundSources.length > 0 && (
+              <div>
+                <p className={page.note}>参考にした資料</p>
+                <ol className={s.sourceList}>
+                  {view.backgroundSources.map((source) => (
+                    <li key={source.id}>
+                      <SourceLink source={source} />（{source.platform}）
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            )}
+          </div>
         </Section>
       )}
 

@@ -36,6 +36,9 @@ export type SpotView = {
   mentionedAspectTags: AspectTag[]
   /** Facts that may be shown as present-day info (`current` / `needsRecheck`). */
   facts: PublicSpotFact[]
+  /** Sources behind the editorial background text. */
+  backgroundSources: Source[]
+  /** All sources shown on the page (evidence and background), de-duplicated. */
   sources: Source[]
   articles: Article[]
   routes: Route[]
@@ -76,8 +79,16 @@ export const buildSpotView = (
     )
 
   const mentioned = new Set(evidence.flatMap((ev) => ev.aspectTagIds))
+  const backgroundSources = (spot.background?.sourceIds ?? []).flatMap(
+    (id) => sourcesById.get(id) ?? []
+  )
   const sources = [
-    ...new Map(evidence.map((ev) => [ev.source.id, ev.source])).values(),
+    ...new Map(
+      [...evidence.map((ev) => ev.source), ...backgroundSources].map((s) => [
+        s.id,
+        s,
+      ])
+    ).values(),
   ]
   const facts = factsForSpot(pub, spot.id).filter((f) =>
     isFactShownAsCurrent(f.status)
@@ -96,6 +107,7 @@ export const buildSpotView = (
     evidence,
     mentionedAspectTags: pub.aspectTags.filter((t) => mentioned.has(t.id)),
     facts,
+    backgroundSources,
     sources,
     articles: pub.articles.filter((a) =>
       a.spotRefs.some((r) => r.spotId === spot.id)

@@ -22,7 +22,7 @@ describe("createPublicDataset", () => {
   })
 
   it("uses only approved sources", () => {
-    expect(ids(pub.sources)).toEqual(["fx-src-approved"])
+    expect(ids(pub.sources)).toEqual(["fx-src-approved", "fx-src-official"])
   })
 
   it("publishes only approved evidence with a usable source and public spot", () => {
@@ -58,6 +58,15 @@ describe("createPublicDataset", () => {
       ["fx-fact-current", "current"],
       ["fx-fact-stale", "needsRecheck"],
     ])
+  })
+
+  it("keeps only usable sources behind the background text", () => {
+    const ds = loadFixtures()
+    ds.spots[0].background!.sourceIds.push("fx-src-unreviewed")
+    const spot = createPublicDataset(ds, NOW).spots.find(
+      (s) => s.id === "fx-spot-published"
+    )!
+    expect(spot.background?.sourceIds).toEqual(["fx-src-official"])
   })
 
   it("drops inactive masters", () => {

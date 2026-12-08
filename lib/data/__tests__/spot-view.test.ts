@@ -17,7 +17,11 @@ describe("buildSpotView", () => {
     expect(view.evidence.map((e) => e.id)).toEqual(["fx-ev-public"])
     expect(view.evidence[0].source.id).toBe("fx-src-approved")
     expect(view.mentionedAspectTags.map((t) => t.id)).toEqual(["quietness"])
-    expect(view.sources.map((s) => s.id)).toEqual(["fx-src-approved"])
+    expect(view.sources.map((s) => s.id)).toEqual([
+      "fx-src-approved",
+      "fx-src-official",
+    ])
+    expect(view.backgroundSources.map((s) => s.id)).toEqual(["fx-src-official"])
   })
 
   it("builds the area path from the root", () => {
