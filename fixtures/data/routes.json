@@ -1,0 +1,52 @@
+[
+  {
+    "id": "fx-route-public",
+    "slug": "fx-route-a",
+    "title": "【架空】テストルート",
+    "description": null,
+    "areaIds": ["fx-area-city"],
+    "themeIds": ["fx-theme-walk"],
+    "publicationStatus": "published",
+    "stops": [
+      {
+        "spotId": "fx-spot-published",
+        "order": 1,
+        "transportToNext": null,
+        "durationMinutesToNext": null,
+        "note": null
+      },
+      {
+        "spotId": "fx-spot-city",
+        "order": 2,
+        "transportToNext": null,
+        "durationMinutesToNext": null,
+        "note": null
+      }
+    ]
+  },
+  {
+    "id": "fx-route-with-draft",
+    "slug": "fx-route-b",
+    "title": "【架空】非公開を含むルート",
+    "description": null,
+    "areaIds": [],
+    "themeIds": [],
+    "publicationStatus": "published",
+    "stops": [
+      {
+        "spotId": "fx-spot-published",
+        "order": 1,
+        "transportToNext": null,
+        "durationMinutesToNext": null,
+        "note": null
+      },
+      {
+        "spotId": "fx-spot-draft",
+        "order": 2,
+        "transportToNext": null,
+        "durationMinutesToNext": null,
+        "note": null
+      }
+    ]
+  }
+]

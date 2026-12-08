@@ -1,49 +1,34 @@
 import { ComponentProps, FC, ReactNode } from "react"
+import * as s from "./layout.css"
 
-export const Title: FC<ComponentProps<"h1">> = ({
-  style,
+const cx = (...names: (string | undefined)[]) => names.filter(Boolean).join(" ")
+
+export const Title: FC<ComponentProps<"p">> = ({
+  className,
   children,
   ...props
 }) => (
-  <h1 style={{ fontSize: "1rem", margin: 0, ...style }} {...props}>
+  <p className={cx(s.title, className)} {...props}>
     {children}
-  </h1>
+  </p>
 )
 
 export const Header: FC<{ children: ReactNode }> = ({ children }) => (
-  <header
-    style={{
-      backgroundColor: "#333",
-      boxShadow: "0 4px 6px rgba(0, 0, 0, 0.1)",
-      padding: ".5rem 1rem",
-      position: "relative",
-    }}
-  >
-    {children}
+  <header className={s.header}>
+    <div className={s.headerInner}>{children}</div>
   </header>
 )
 
 export const Main: FC<{ children: ReactNode }> = ({ children }) => (
-  <main
-    style={{
-      background: "#222",
-      minHeight: "calc(100dvh - 5.625rem)",
-      padding: "1rem",
-    }}
-  >
-    {children}
-  </main>
+  <main className={s.main}>{children}</main>
 )
 
 export const Footer: FC<{ children: ReactNode }> = ({ children }) => (
-  <footer
-    style={{
-      backgroundColor: "#333",
-      boxShadow: "0 -4px 6px rgba(0, 0, 0, 0.1)",
-      fontSize: ".75rem",
-      padding: "1rem",
-    }}
-  >
-    {children}
+  <footer className={s.footer}>
+    <div className={s.footerInner}>{children}</div>
   </footer>
 )
+
+export const titleLinkClass = s.titleLink
+export const taglineClass = s.tagline
+export const navClass = s.nav

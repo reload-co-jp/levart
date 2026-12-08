@@ -1,0 +1,35 @@
+import type { Metadata } from "next"
+import * as page from "@/components/elements/page.css"
+import { PageHeader } from "@/components/elements/page-header"
+import { ArticleList } from "@/components/sections/lists/lists"
+import { getPublicDataset } from "@/lib/data/production"
+import { listArticles } from "@/lib/data/views"
+import { paths } from "@/lib/routing"
+
+export const metadata: Metadata = {
+  title: "記事",
+  description:
+    "複数の出典と地域の背景から、日本の場所の価値を読み解く levart の編集記事。",
+  alternates: { canonical: paths.articles() },
+}
+
+const Page = () => {
+  const pub = getPublicDataset()
+  const articles = listArticles(pub)
+  return (
+    <div className={page.container}>
+      <PageHeader title="記事" />
+      {articles.length > 0 ? (
+        <ArticleList
+          articles={articles}
+          images={pub.images}
+          headingLevel="h2"
+        />
+      ) : (
+        <p className={page.note}>現在、公開中の記事はありません。</p>
+      )}
+    </div>
+  )
+}
+
+export default Page

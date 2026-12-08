@@ -1,0 +1,47 @@
+[
+  {
+    "id": "fx-area-country",
+    "slug": "fx-country",
+    "name": "【架空】テスト国",
+    "areaType": "country",
+    "parentId": null,
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "fx-area-pref",
+    "slug": "fx-pref",
+    "name": "【架空】テスト県",
+    "areaType": "prefecture",
+    "parentId": "fx-area-country",
+    "description": null,
+    "sortOrder": 1
+  },
+  {
+    "id": "fx-area-city",
+    "slug": "fx-city",
+    "name": "【架空】テスト市",
+    "areaType": "municipality",
+    "parentId": "fx-area-pref",
+    "description": null,
+    "sortOrder": 1
+  },
+  {
+    "id": "fx-area-town",
+    "slug": "fx-town",
+    "name": "【架空】テスト町",
+    "areaType": "locality",
+    "parentId": "fx-area-city",
+    "description": null,
+    "sortOrder": 1
+  },
+  {
+    "id": "fx-area-empty",
+    "slug": "fx-empty",
+    "name": "【架空】掲載なし県",
+    "areaType": "prefecture",
+    "parentId": "fx-area-country",
+    "description": null,
+    "sortOrder": 2
+  }
+]

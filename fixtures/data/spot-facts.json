@@ -1,0 +1,41 @@
+[
+  {
+    "id": "fx-fact-current",
+    "spotId": "fx-spot-published",
+    "factType": "openingHours",
+    "value": "【架空】テスト値",
+    "sourceUrl": "https://example.com/official",
+    "checkedAt": "2026-11-01",
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "approved",
+    "notes": null
+  },
+  {
+    "id": "fx-fact-stale",
+    "spotId": "fx-spot-published",
+    "factType": "fee",
+    "value": "【架空】テスト値",
+    "sourceUrl": "https://example.com/official",
+    "checkedAt": "2026-01-01",
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "approved",
+    "notes": null
+  },
+  {
+    "id": "fx-fact-unreviewed",
+    "spotId": "fx-spot-published",
+    "factType": "closedDays",
+    "value": "【架空】テスト値",
+    "sourceUrl": null,
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": null
+  }
+]

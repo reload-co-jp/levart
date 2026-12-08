@@ -1,0 +1,188 @@
+/**
+ * View models for listing pages. All functions read the public dataset only.
+ */
+import {
+  type PublicDataset,
+  articlesInArea,
+  articlesWithTheme,
+  areasWithContent,
+  spotsInArea,
+  spotsWithTheme,
+  themesWithContent,
+} from "./public-dataset"
+import type { Area, Article, Image, Route, Spot } from "./schema"
+
+const byPublishedDesc = (a: Article, b: Article) =>
+  (b.publishedAt ?? "").localeCompare(a.publishedAt ?? "")
+
+export const imageById = (
+  pub: PublicDataset,
+  id: string | null
+): Image | null =>
+  id === null ? null : (pub.images.find((i) => i.id === id) ?? null)
+
+export const areaPathOf = (pub: PublicDataset, areaId: string): Area[] =>
+  [...pub.areaTree.ancestorsOf(areaId), pub.areaTree.byId.get(areaId)].filter(
+    (a): a is Area => !!a
+  )
+
+/** Area IDs that have a page (public spots or articles inside). */
+export const areaPageIds = (pub: PublicDataset) =>
+  new Set(areasWithContent(pub).map((a) => a.id))
+
+export const themePageIds = (pub: PublicDataset) =>
+  new Set(themesWithContent(pub).map((t) => t.id))
+
+export const routesInArea = (pub: PublicDataset, areaId: string) => {
+  const ids = pub.areaTree.descendantIdsOf(areaId)
+  const spotAreas = new Map(pub.spots.map((s) => [s.id, s.areaId]))
+  return pub.routes.filter(
+    (r) =>
+      r.areaIds.some((id) => ids.has(id)) ||
+      r.stops.some((stop) => ids.has(spotAreas.get(stop.spotId) ?? ""))
+  )
+}
+
+export const routesWithTheme = (pub: PublicDataset, themeId: string) =>
+  pub.routes.filter((r) => r.themeIds.includes(themeId))
+
+// --- Area -----------------------------------------------------------------
+
+export type AreaView = {
+  area: Area
+  /** Ancestors that have their own page, root first. */
+  linkedAncestors: Area[]
+  ancestors: Area[]
+  /** Direct children with content. Deeper ones are reached through them. */
+  childAreas: { area: Area; spotCount: number }[]
+  spots: Spot[]
+  articles: Article[]
+  routes: Route[]
+}
+
+export const buildAreaView = (
+  pub: PublicDataset,
+  slug: string
+): AreaView | null => {
+  const area = pub.areas.find((a) => a.slug === slug)
+  const pageIds = areaPageIds(pub)
+  if (!area || !pageIds.has(area.id)) return null
+  const ancestors = pub.areaTree.ancestorsOf(area.id)
+  return {
+    area,
+    ancestors,
+    linkedAncestors: ancestors.filter((a) => pageIds.has(a.id)),
+    childAreas: pub.areaTree
+      .childrenOf(area.id)
+      .filter((c) => pageIds.has(c.id))
+      .map((c) => ({ area: c, spotCount: spotsInArea(pub, c.id).length })),
+    spots: spotsInArea(pub, area.id),
+    articles: articlesInArea(pub, area.id).sort(byPublishedDesc),
+    routes: routesInArea(pub, area.id),
+  }
+}
+
+export type AreaNode = { area: Area; children: AreaNode[] }
+
+/** Areas with pages as a tree of top-level entries (for the index page). */
+export const buildAreaIndex = (pub: PublicDataset): AreaNode[] => {
+  const pageIds = areaPageIds(pub)
+  const children = (id: string): AreaNode[] =>
+    pub.areaTree
+      .childrenOf(id)
+      .filter((c) => pageIds.has(c.id))
+      .map((c) => ({ area: c, children: children(c.id) }))
+  return pub.areas
+    .filter((a) => pageIds.has(a.id))
+    .filter((a) => a.parentId === null || !pageIds.has(a.parentId))
+    .map((a) => ({ area: a, children: children(a.id) }))
+}
+
+// --- Theme ----------------------------------------------------------------
+
+export const buildThemeView = (pub: PublicDataset, slug: string) => {
+  const theme = pub.themes.find((t) => t.slug === slug)
+  if (!theme || !themePageIds(pub).has(theme.id)) return null
+  return {
+    theme,
+    spots: spotsWithTheme(pub, theme.id),
+    articles: articlesWithTheme(pub, theme.id).sort(byPublishedDesc),
+    routes: routesWithTheme(pub, theme.id),
+  }
+}
+export type ThemeView = NonNullable<ReturnType<typeof buildThemeView>>
+
+// --- Article --------------------------------------------------------------
+
+export const buildArticleView = (pub: PublicDataset, slug: string) => {
+  const article = pub.articles.find((a) => a.slug === slug)
+  if (!article) return null
+  const spotsById = new Map(pub.spots.map((s) => [s.id, s]))
+  const areaIds = areaPageIds(pub)
+  const themeIds = themePageIds(pub)
+  return {
+    article,
+    coverImage: imageById(pub, article.coverImageId),
+    spotRefs: article.spotRefs.map((ref) => ({
+      ...ref,
+      spot: spotsById.get(ref.spotId)!,
+    })),
+    sources: pub.sources.filter((s) => article.sourceIds.includes(s.id)),
+    areas: pub.areas.filter(
+      (a) => article.areaIds.includes(a.id) && areaIds.has(a.id)
+    ),
+    themes: pub.themes.filter(
+      (t) => article.themeIds.includes(t.id) && themeIds.has(t.id)
+    ),
+  }
+}
+export type ArticleView = NonNullable<ReturnType<typeof buildArticleView>>
+
+export const listArticles = (pub: PublicDataset) =>
+  [...pub.articles].sort(byPublishedDesc)
+
+// --- Route ----------------------------------------------------------------
+
+export const buildRouteView = (pub: PublicDataset, slug: string) => {
+  const route = pub.routes.find((r) => r.slug === slug)
+  if (!route) return null
+  const spotsById = new Map(pub.spots.map((s) => [s.id, s]))
+  const areaIds = areaPageIds(pub)
+  const themeIds = themePageIds(pub)
+  return {
+    route,
+    stops: [...route.stops]
+      .sort((a, b) => a.order - b.order)
+      .map((stop) => ({ ...stop, spot: spotsById.get(stop.spotId)! })),
+    areas: pub.areas.filter(
+      (a) => route.areaIds.includes(a.id) && areaIds.has(a.id)
+    ),
+    themes: pub.themes.filter(
+      (t) => route.themeIds.includes(t.id) && themeIds.has(t.id)
+    ),
+  }
+}
+export type RouteView = NonNullable<ReturnType<typeof buildRouteView>>
+
+// --- Home -----------------------------------------------------------------
+
+export const HOME_ARTICLE_LIMIT = 4
+export const HOME_SPOT_LIMIT = 6
+
+/**
+ * Newest content first. Order is by date only; nothing is ranked by
+ * popularity or review counts.
+ */
+export const buildHomeView = (pub: PublicDataset) => ({
+  articles: listArticles(pub).slice(0, HOME_ARTICLE_LIMIT),
+  spots: [...pub.spots]
+    .sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))
+    .slice(0, HOME_SPOT_LIMIT),
+  themes: themesWithContent(pub),
+  areas: buildAreaIndex(pub).flatMap((root) =>
+    root.area.areaType === "country"
+      ? root.children.map((c) => c.area)
+      : [root.area]
+  ),
+  routes: pub.routes,
+})

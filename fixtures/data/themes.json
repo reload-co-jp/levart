@@ -1,0 +1,18 @@
+[
+  {
+    "id": "fx-theme-walk",
+    "slug": "fx-walk",
+    "name": "【架空】テスト特集",
+    "description": "テスト用の架空テーマ",
+    "sortOrder": 10,
+    "isActive": true
+  },
+  {
+    "id": "fx-theme-unused",
+    "slug": "fx-unused",
+    "name": "【架空】掲載なし特集",
+    "description": null,
+    "sortOrder": 20,
+    "isActive": true
+  }
+]

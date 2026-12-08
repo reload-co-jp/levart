@@ -1,0 +1,40 @@
+[
+  {
+    "id": "fx-img-cleared",
+    "file": {
+      "storage": "local",
+      "path": "/images/fx-img-cleared.jpg"
+    },
+    "alt": "【架空】テスト画像",
+    "spotIds": ["fx-spot-published"],
+    "articleIds": ["fx-article-published"],
+    "sourceUrl": "https://example.com/photo",
+    "creator": "【架空】撮影者",
+    "creditText": "【架空】クレジット",
+    "license": "【架空】個別許諾",
+    "licenseUrl": null,
+    "usageTerms": null,
+    "rightsStatus": "cleared",
+    "reviewStatus": "approved",
+    "checkedAt": "2026-02-01"
+  },
+  {
+    "id": "fx-img-unconfirmed",
+    "file": {
+      "storage": "local",
+      "path": "/images/fx-img-unconfirmed.jpg"
+    },
+    "alt": "【架空】テスト画像",
+    "spotIds": ["fx-spot-city"],
+    "articleIds": [],
+    "sourceUrl": "https://example.com/photo",
+    "creator": "【架空】撮影者",
+    "creditText": "【架空】クレジット",
+    "license": null,
+    "licenseUrl": null,
+    "usageTerms": null,
+    "rightsStatus": "unconfirmed",
+    "reviewStatus": "unreviewed",
+    "checkedAt": null
+  }
+]

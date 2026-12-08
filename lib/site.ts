@@ -1,0 +1,26 @@
+export const SITE_NAME = "levart"
+export const SITE_TAGLINE = "外からの視点で新しい旅と価値観を「再」発見する。"
+export const SITE_SUBCOPY = "世界が見つけた、日本のまだ知らない魅力。"
+export const SITE_DESCRIPTION =
+  "海外メディアや旅行者の体験、地域の歴史・文化・自然など複数の視点から、日本の場所や旅の価値を捉え直す国内旅行メディア。"
+
+export const PRODUCTION_SITE_URL = "https://levart.reload.co.jp"
+const DEVELOPMENT_SITE_URL = "http://localhost:3000"
+
+/**
+ * Absolute site origin for canonical URLs, OGP, sitemap and structured data.
+ * `NEXT_PUBLIC_SITE_URL` overrides; otherwise production builds use the
+ * production domain and everything else uses localhost.
+ */
+export const getSiteUrl = (
+  env: { NEXT_PUBLIC_SITE_URL?: string; NODE_ENV?: string } = process.env
+): string => {
+  const url =
+    env.NEXT_PUBLIC_SITE_URL ||
+    (env.NODE_ENV === "production" ? PRODUCTION_SITE_URL : DEVELOPMENT_SITE_URL)
+  return url.replace(/\/+$/, "")
+}
+
+/** Absolute URL for a site path such as `/spots/foo/`. */
+export const absoluteUrl = (pathname: string, siteUrl: string = getSiteUrl()) =>
+  new URL(pathname, `${siteUrl}/`).toString()

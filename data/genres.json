@@ -1,0 +1,58 @@
+[
+  {
+    "id": "genre-nature-scenery",
+    "slug": "nature-scenery",
+    "name": "自然・景観",
+    "description": null,
+    "sortOrder": 10,
+    "isActive": true
+  },
+  {
+    "id": "genre-history-culture-folklore",
+    "slug": "history-culture-folklore",
+    "name": "歴史・文化・民俗",
+    "description": null,
+    "sortOrder": 20,
+    "isActive": true
+  },
+  {
+    "id": "genre-food-sake-local-products",
+    "slug": "food-sake-local-products",
+    "name": "食・酒・地域産品",
+    "description": null,
+    "sortOrder": 30,
+    "isActive": true
+  },
+  {
+    "id": "genre-architecture-art-design",
+    "slug": "architecture-art-design",
+    "name": "建築・アート・デザイン",
+    "description": null,
+    "sortOrder": 40,
+    "isActive": true
+  },
+  {
+    "id": "genre-onsen-stay",
+    "slug": "onsen-stay",
+    "name": "温泉・宿泊・滞在",
+    "description": null,
+    "sortOrder": 50,
+    "isActive": true
+  },
+  {
+    "id": "genre-experience-activity",
+    "slug": "experience-activity",
+    "name": "体験・アクティビティ",
+    "description": null,
+    "sortOrder": 60,
+    "isActive": true
+  },
+  {
+    "id": "genre-town-region-transport",
+    "slug": "town-region-transport",
+    "name": "街・地域・交通",
+    "description": null,
+    "sortOrder": 70,
+    "isActive": true
+  }
+]

@@ -1,0 +1,171 @@
+import { type AreaTree, buildAreaTree } from "./area-tree"
+import { type Dataset, indexById } from "./dataset"
+import { type FactStatus, getFactStatus } from "./spot-fact"
+import type {
+  Area,
+  Article,
+  AspectTag,
+  Genre,
+  Image,
+  ReviewEvidence,
+  Route,
+  Source,
+  Spot,
+  SpotFact,
+  Theme,
+} from "./schema"
+import {
+  isArticlePublic,
+  isEvidencePublic,
+  isImagePublic,
+  isRoutePublic,
+  isSourceUsable,
+  isSpotPublic,
+} from "./visibility"
+
+export type PublicSpotFact = SpotFact & { status: FactStatus }
+
+/**
+ * Only what may be shown on the site. References to anything not public
+ * (spots, sources, images, inactive masters) are removed here, so pages can
+ * render what they get without re-checking statuses.
+ */
+export type PublicDataset = {
+  areas: Area[]
+  areaTree: AreaTree
+  genres: Genre[]
+  themes: Theme[]
+  aspectTags: AspectTag[]
+  spots: Spot[]
+  /** Approved facts with their display status. Never show `unverified`. */
+  spotFacts: PublicSpotFact[]
+  sources: Source[]
+  reviewEvidence: ReviewEvidence[]
+  images: Image[]
+  routes: Route[]
+  articles: Article[]
+}
+
+const bySortOrder = <T extends { sortOrder: number }>(a: T, b: T) =>
+  a.sortOrder - b.sortOrder
+
+export const createPublicDataset = (ds: Dataset, now: Date): PublicDataset => {
+  const spotsById = indexById(ds.spots)
+  const sourcesById = indexById(ds.sources)
+
+  const genres = ds.genres.filter((g) => g.isActive).sort(bySortOrder)
+  const themes = ds.themes.filter((t) => t.isActive).sort(bySortOrder)
+  const aspectTags = ds.aspectTags.filter((t) => t.isActive).sort(bySortOrder)
+  const images = ds.images.filter(isImagePublic)
+  const sources = ds.sources.filter(isSourceUsable)
+
+  const genreIds = new Set(genres.map((g) => g.id))
+  const themeIds = new Set(themes.map((t) => t.id))
+  const tagIds = new Set(aspectTags.map((t) => t.id))
+  const imageIds = new Set(images.map((i) => i.id))
+  const sourceIds = new Set(sources.map((s) => s.id))
+
+  const keepImage = (id: string | null) =>
+    id !== null && imageIds.has(id) ? id : null
+
+  const spots = ds.spots.filter(isSpotPublic).map((spot) => ({
+    ...spot,
+    genreIds: spot.genreIds.filter((id) => genreIds.has(id)),
+    themeIds: spot.themeIds.filter((id) => themeIds.has(id)),
+    coverImageId: keepImage(spot.coverImageId),
+  }))
+  const spotIds = new Set(spots.map((s) => s.id))
+
+  const spotFacts = ds.spotFacts
+    .filter((f) => f.reviewStatus === "approved" && spotIds.has(f.spotId))
+    .map((f) => ({ ...f, status: getFactStatus(f, now) }))
+
+  const reviewEvidence = ds.reviewEvidence
+    .filter((ev) => isEvidencePublic(ev, { spotsById, sourcesById }))
+    .map((ev) => ({
+      ...ev,
+      aspectTagIds: ev.aspectTagIds.filter((id) => tagIds.has(id)),
+    }))
+
+  const routes = ds.routes
+    .filter((r) => isRoutePublic(r, spotsById))
+    .map((r) => ({
+      ...r,
+      themeIds: r.themeIds.filter((id) => themeIds.has(id)),
+    }))
+
+  const articles = ds.articles.filter(isArticlePublic).map((a) => ({
+    ...a,
+    spotRefs: a.spotRefs.filter((ref) => spotIds.has(ref.spotId)),
+    themeIds: a.themeIds.filter((id) => themeIds.has(id)),
+    sourceIds: a.sourceIds.filter((id) => sourceIds.has(id)),
+    coverImageId: keepImage(a.coverImageId),
+  }))
+  const articleIds = new Set(articles.map((a) => a.id))
+
+  const publicImages = images.map((image) => ({
+    ...image,
+    spotIds: image.spotIds.filter((id) => spotIds.has(id)),
+    articleIds: image.articleIds.filter((id) => articleIds.has(id)),
+  }))
+
+  const areas = [...ds.areas].sort(bySortOrder)
+
+  return {
+    areas,
+    areaTree: buildAreaTree(areas),
+    genres,
+    themes,
+    aspectTags,
+    spots,
+    spotFacts,
+    sources,
+    reviewEvidence,
+    images: publicImages,
+    routes,
+    articles,
+  }
+}
+
+// --- Queries used by pages ------------------------------------------------
+
+/** Public spots in an area, including all of its descendant areas. */
+export const spotsInArea = (pub: PublicDataset, areaId: string) => {
+  const ids = pub.areaTree.descendantIdsOf(areaId)
+  return pub.spots.filter((spot) => ids.has(spot.areaId))
+}
+
+export const articlesInArea = (pub: PublicDataset, areaId: string) => {
+  const ids = pub.areaTree.descendantIdsOf(areaId)
+  return pub.articles.filter((a) => a.areaIds.some((id) => ids.has(id)))
+}
+
+/** Areas that get a page: only those with public spots or articles. */
+export const areasWithContent = (pub: PublicDataset) =>
+  pub.areas.filter(
+    (area) =>
+      spotsInArea(pub, area.id).length > 0 ||
+      articlesInArea(pub, area.id).length > 0
+  )
+
+export const spotsWithTheme = (pub: PublicDataset, themeId: string) =>
+  pub.spots.filter((s) => s.themeIds.includes(themeId))
+
+export const articlesWithTheme = (pub: PublicDataset, themeId: string) =>
+  pub.articles.filter((a) => a.themeIds.includes(themeId))
+
+export const themesWithContent = (pub: PublicDataset) =>
+  pub.themes.filter(
+    (t) =>
+      spotsWithTheme(pub, t.id).length > 0 ||
+      articlesWithTheme(pub, t.id).length > 0
+  )
+
+export const genresWithContent = (pub: PublicDataset) =>
+  pub.genres.filter((g) => pub.spots.some((s) => s.genreIds.includes(g.id)))
+
+export const evidenceForSpot = (pub: PublicDataset, spotId: string) =>
+  pub.reviewEvidence.filter((ev) => ev.spotId === spotId)
+
+export const factsForSpot = (pub: PublicDataset, spotId: string) =>
+  pub.spotFacts.filter((f) => f.spotId === spotId)

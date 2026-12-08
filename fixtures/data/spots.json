@@ -1,0 +1,68 @@
+[
+  {
+    "id": "fx-spot-published",
+    "slug": "fx-spot-a",
+    "name": "【架空】fx-spot-a",
+    "alternateNames": [],
+    "summary": "テスト用の架空スポット",
+    "description": null,
+    "spotType": "facility",
+    "genreIds": ["fx-genre-nature"],
+    "themeIds": ["fx-theme-walk"],
+    "areaId": "fx-area-town",
+    "address": null,
+    "location": {
+      "latitude": 35.0,
+      "longitude": 135.0
+    },
+    "officialUrl": "https://example.com/spot-a",
+    "coverImageId": "fx-img-cleared",
+    "publicationStatus": "published",
+    "createdAt": "2026-01-01",
+    "updatedAt": "2026-01-01"
+  },
+  {
+    "id": "fx-spot-city",
+    "slug": "fx-spot-b",
+    "name": "【架空】fx-spot-b",
+    "alternateNames": [],
+    "summary": "テスト用の架空スポット",
+    "description": null,
+    "spotType": "facility",
+    "genreIds": ["fx-genre-nature"],
+    "themeIds": [],
+    "areaId": "fx-area-city",
+    "address": null,
+    "location": {
+      "latitude": 35.02,
+      "longitude": 135.03
+    },
+    "officialUrl": null,
+    "coverImageId": "fx-img-unconfirmed",
+    "publicationStatus": "published",
+    "createdAt": "2026-01-01",
+    "updatedAt": "2026-01-01"
+  },
+  {
+    "id": "fx-spot-draft",
+    "slug": "fx-spot-c",
+    "name": "【架空】fx-spot-c",
+    "alternateNames": [],
+    "summary": "テスト用の架空スポット",
+    "description": null,
+    "spotType": "facility",
+    "genreIds": ["fx-genre-nature"],
+    "themeIds": [],
+    "areaId": "fx-area-town",
+    "address": null,
+    "location": {
+      "latitude": 35.001,
+      "longitude": 135.001
+    },
+    "officialUrl": null,
+    "coverImageId": null,
+    "publicationStatus": "draft",
+    "createdAt": "2026-01-01",
+    "updatedAt": "2026-01-01"
+  }
+]
