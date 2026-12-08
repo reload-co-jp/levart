@@ -73,7 +73,7 @@ describe("SpotDetail", () => {
 
   it("credits the cover image", () => {
     render(<SpotDetail view={viewFor("fx-spot-a")} />)
-    expect(screen.getByRole("img")).toHaveAttribute(
+    expect(screen.getByAltText("【架空】テスト画像")).toHaveAttribute(
       "src",
       "/images/fx-img-cleared.jpg"
     )
@@ -96,5 +96,26 @@ describe("spotJsonLd", () => {
       addressRegion: "【架空】テスト県",
     })
     expect(JSON.stringify(data)).not.toMatch(/rating|review/i)
+  })
+})
+
+describe("SpotDetail related content", () => {
+  it("links areas, nearby spots, articles and routes", () => {
+    render(<SpotDetail view={viewFor("fx-spot-a")} />)
+    expect(
+      screen.getByRole("link", { name: "【架空】テスト県" })
+    ).toHaveAttribute("href", expect.stringMatching(/^\/areas\/fx-pref\/?$/))
+    expect(
+      screen.getByRole("region", { name: "周辺のスポット" })
+    ).toHaveTextContent("直線距離")
+    expect(
+      screen.getByRole("region", { name: "この場所を扱う記事" })
+    ).toBeInTheDocument()
+    expect(
+      screen.getByRole("region", { name: "この場所を含むルート" })
+    ).toBeInTheDocument()
+    expect(
+      screen.getByRole("link", { name: "OpenStreetMap" })
+    ).toBeInTheDocument()
   })
 })

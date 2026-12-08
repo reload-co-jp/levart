@@ -58,3 +58,8 @@ export const emptyState = style({
   color: vars.color.inkMuted,
   fontSize: vars.fontSize.sm,
 })
+
+export const more = style({
+  marginTop: vars.space.md,
+  fontSize: vars.fontSize.sm,
+})

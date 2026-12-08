@@ -1,0 +1,68 @@
+import type { Metadata } from "next"
+import Link from "next/link"
+import { notFound } from "next/navigation"
+import * as page from "@/components/elements/page.css"
+import { PageHeader } from "@/components/elements/page-header"
+import { Section } from "@/components/elements/section"
+import { ArticleList, RouteList } from "@/components/sections/lists/lists"
+import { SpotIndex } from "@/components/sections/spot/spot-index"
+import { getPublicDataset } from "@/lib/data/production"
+import { themesWithContent } from "@/lib/data/public-dataset"
+import { listSpotSummaries } from "@/lib/data/spot-view"
+import { buildThemeView } from "@/lib/data/views"
+import { paths, staticSlugParams } from "@/lib/routing"
+
+type Props = { params: Promise<{ slug: string }> }
+
+export const dynamicParams = false
+
+export const generateStaticParams = async () =>
+  staticSlugParams(themesWithContent(getPublicDataset()).map((t) => t.slug))
+
+export const generateMetadata = async ({
+  params,
+}: Props): Promise<Metadata> => {
+  const view = buildThemeView(getPublicDataset(), (await params).slug)
+  if (!view) return { robots: { index: false } }
+  return {
+    title: view.theme.name,
+    description:
+      view.theme.description ??
+      `特集「${view.theme.name}」で紹介している場所と記事。`,
+    alternates: { canonical: paths.theme(view.theme.slug) },
+  }
+}
+
+const Page = async ({ params }: Props) => {
+  const pub = getPublicDataset()
+  const view = buildThemeView(pub, (await params).slug)
+  if (!view) notFound()
+  const spotIds = new Set(view.spots.map((s) => s.id))
+  const items = listSpotSummaries(pub).filter((i) => spotIds.has(i.spot.id))
+  return (
+    <div className={page.container}>
+      <PageHeader
+        title={view.theme.name}
+        kicker={<Link href={paths.themes()}>特集</Link>}
+        lead={view.theme.description}
+      />
+      {view.articles.length > 0 && (
+        <Section id="articles" title="記事">
+          <ArticleList articles={view.articles} images={pub.images} />
+        </Section>
+      )}
+      {items.length > 0 && (
+        <Section id="spots" title="スポット">
+          <SpotIndex items={items} headingLevel="h3" />
+        </Section>
+      )}
+      {view.routes.length > 0 && (
+        <Section id="routes" title="ルート">
+          <RouteList routes={view.routes} />
+        </Section>
+      )}
+    </div>
+  )
+}
+
+export default Page

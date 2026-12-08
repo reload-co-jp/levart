@@ -269,6 +269,13 @@ export const validateDataset = (
         `slug "${article.slug}" とファイル名 "${article.filePath}" が一致しません`
       )
     }
+    if (/^#\s/m.test(article.body)) {
+      error(
+        "articles",
+        article.id,
+        "本文に h1（# 見出し）は使えません。タイトルは Frontmatter の title を使い、本文は ## から始めてください"
+      )
+    }
     if (published && article.commercialDisclosure === null) {
       error(
         "articles",

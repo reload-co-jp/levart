@@ -1,0 +1,28 @@
+import type { Metadata } from "next"
+import * as page from "@/components/elements/page.css"
+import { PageHeader } from "@/components/elements/page-header"
+import { RouteList } from "@/components/sections/lists/lists"
+import { getPublicDataset } from "@/lib/data/production"
+import { paths } from "@/lib/routing"
+
+export const metadata: Metadata = {
+  title: "ルート",
+  description: "levart で紹介している場所をつないだ、回遊・旅行ルート。",
+  alternates: { canonical: paths.routes() },
+}
+
+const Page = () => {
+  const { routes } = getPublicDataset()
+  return (
+    <div className={page.container}>
+      <PageHeader title="ルート" />
+      {routes.length > 0 ? (
+        <RouteList routes={routes} headingLevel="h2" />
+      ) : (
+        <p className={page.note}>現在、公開中のルートはありません。</p>
+      )}
+    </div>
+  )
+}
+
+export default Page

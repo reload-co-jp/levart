@@ -5,6 +5,12 @@ export const header = style({
   paddingBlock: `${vars.space.xl} ${vars.space.lg}`,
 })
 
+export const kicker = style({
+  color: vars.color.inkMuted,
+  fontSize: vars.fontSize.sm,
+  marginBottom: vars.space.sm,
+})
+
 export const heading = style({
   fontFamily: vars.font.serif,
   fontSize: vars.fontSize.display,

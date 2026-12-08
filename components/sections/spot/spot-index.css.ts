@@ -11,6 +11,7 @@ export const item = style({
   gap: vars.space.md,
   paddingBlock: vars.space.lg,
   borderTop: `1px solid ${vars.color.rule}`,
+  selectors: { "&:first-child": { borderTop: "none", paddingTop: 0 } },
   "@media": {
     [media.md]: { gridTemplateColumns: "1fr 16rem", alignItems: "start" },
   },

@@ -8,7 +8,10 @@ import * as s from "./spot-index.css"
 type Item = ReturnType<typeof listSpotSummaries>[number]
 
 /** A reading list of spots, not a card grid. */
-export const SpotIndex: FC<{ items: Item[] }> = ({ items }) => {
+export const SpotIndex: FC<{ items: Item[]; headingLevel?: "h2" | "h3" }> = ({
+  items,
+  headingLevel: H = "h2",
+}) => {
   if (items.length === 0) {
     return (
       <p className={page.note}>
@@ -22,11 +25,11 @@ export const SpotIndex: FC<{ items: Item[] }> = ({ items }) => {
         <li key={spot.id} className={s.item}>
           <div className={s.text}>
             <p className={s.area}>{areaPath.map((a) => a.name).join(" / ")}</p>
-            <h2 className={s.name}>
+            <H className={s.name}>
               <Link href={paths.spot(spot.slug)} className={s.link}>
                 {spot.name}
               </Link>
-            </h2>
+            </H>
             <p className={s.summary}>{spot.summary}</p>
           </div>
           {coverImage && (

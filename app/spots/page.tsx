@@ -1,28 +1,38 @@
 import type { Metadata } from "next"
 import * as page from "@/components/elements/page.css"
-import { SpotIndex } from "@/components/sections/spot/spot-index"
+import { PageHeader } from "@/components/elements/page-header"
+import { SpotFilter } from "@/components/sections/spot/spot-filter"
 import { getPublicDataset } from "@/lib/data/production"
 import { listSpotSummaries } from "@/lib/data/spot-view"
+import { genresWithContent } from "@/lib/data/public-dataset"
 import { paths } from "@/lib/routing"
-import * as s from "./page.css"
 
 export const metadata: Metadata = {
   title: "スポット",
   description:
-    "levart が出典と内容を確認して紹介している、日本各地の場所・施設・体験の一覧。",
+    "levart が出典と内容を確認して紹介している、日本各地の場所・施設・体験の一覧。ジャンルや体験価値から探せます。",
   alternates: { canonical: paths.spots() },
 }
 
-const Page = () => (
-  <div className={page.container}>
-    <header className={s.header}>
-      <h1 className={s.heading}>スポット</h1>
-      <p className={s.lead}>
-        出典と内容を確認できた場所を、地域ごとに掲載しています。掲載の有無や順序は、人気や評価の高さを示すものではありません。
-      </p>
-    </header>
-    <SpotIndex items={listSpotSummaries(getPublicDataset())} />
-  </div>
-)
+const Page = () => {
+  const pub = getPublicDataset()
+  const items = listSpotSummaries(pub)
+  const usedTags = new Set(items.flatMap((i) => i.aspectTagIds))
+  return (
+    <div className={page.container}>
+      <PageHeader
+        title="スポット"
+        lead="出典と内容を確認できた場所を、地域ごとに掲載しています。掲載の有無や順序は、人気や評価の高さを示すものではありません。"
+      />
+      <SpotFilter
+        items={items}
+        genres={genresWithContent(pub).map(({ id, name }) => ({ id, name }))}
+        aspectTags={pub.aspectTags
+          .filter((t) => usedTags.has(t.id))
+          .map(({ id, name }) => ({ id, name }))}
+      />
+    </div>
+  )
+}
 
 export default Page

@@ -12,8 +12,12 @@ export const paths = {
   home: () => "/",
   spots: () => "/spots/",
   spot: (slug: string) => `/spots/${slug}/`,
+  areas: () => "/areas/",
   area: (slug: string) => `/areas/${slug}/`,
+  themes: () => "/themes/",
   theme: (slug: string) => `/themes/${slug}/`,
+  articles: () => "/articles/",
   article: (slug: string) => `/articles/${slug}/`,
+  routes: () => "/routes/",
   route: (slug: string) => `/routes/${slug}/`,
 }

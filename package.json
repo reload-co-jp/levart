@@ -5,12 +5,13 @@
   "type": "module",
   "scripts": {
     "dev": "next dev",
-    "build": "pnpm validate:data && next build",
+    "build": "pnpm validate:data && next build && pnpm check:links",
     "start": "next start",
     "lint": "eslint",
     "format": "prettier --write .",
     "typecheck": "tsc --noEmit",
     "validate:data": "tsx scripts/validate-data.ts",
+    "check:links": "tsx scripts/check-links.ts",
     "test": "vitest run",
     "test:watch": "vitest"
   },

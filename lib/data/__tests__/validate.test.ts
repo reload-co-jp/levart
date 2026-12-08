@@ -146,3 +146,11 @@ describe("validateDataset", () => {
     expect(errorsOf(ds).some((e) => e.includes("order 1 が重複"))).toBe(true)
   })
 })
+
+describe("article body", () => {
+  it("rejects h1 headings in MDX bodies", () => {
+    const ds = loadFixtures()
+    ds.articles[0].body = "# 見出し\n本文"
+    expect(errorsOf(ds).some((e) => e.includes("h1"))).toBe(true)
+  })
+})

@@ -1,5 +1,18 @@
+import Link from "next/link"
 import { FC } from "react"
+import { Section } from "@/components/elements/section"
+import * as page from "@/components/elements/page.css"
+import {
+  ArticleList,
+  AreaLinks,
+  RouteList,
+} from "@/components/sections/lists/lists"
+import { ThemeList } from "@/components/sections/lists/theme-list"
+import { SpotIndex } from "@/components/sections/spot/spot-index"
 import { getPublicDataset } from "@/lib/data/production"
+import { listSpotSummaries } from "@/lib/data/spot-view"
+import { buildHomeView } from "@/lib/data/views"
+import { paths } from "@/lib/routing"
 import { SITE_SUBCOPY } from "@/lib/site"
 import * as s from "./page.css"
 
@@ -9,9 +22,18 @@ const PILLARS = [
   { name: "Explore", text: "発見を、実際の旅や体験につなげる。" },
 ]
 
+const More: FC<{ href: string; children: string }> = ({ href, children }) => (
+  <p className={s.more}>
+    <Link href={href}>{children}</Link>
+  </p>
+)
+
 const Page: FC = () => {
   const pub = getPublicDataset()
-  const hasContent = pub.spots.length > 0 || pub.articles.length > 0
+  const home = buildHomeView(pub)
+  const spotIds = new Set(home.spots.map((sp) => sp.id))
+  const spotItems = listSpotSummaries(pub).filter((i) => spotIds.has(i.spot.id))
+  const hasContent = home.spots.length > 0 || home.articles.length > 0
 
   return (
     <>
@@ -31,10 +53,46 @@ const Page: FC = () => {
           </li>
         ))}
       </ul>
+
       {!hasContent && (
         <p className={s.emptyState}>
           現在、公開中のスポット・記事はありません。出典と内容を確認したものから順次掲載します。
         </p>
+      )}
+
+      {hasContent && (
+        <div className={page.container}>
+          {home.articles.length > 0 && (
+            <Section id="home-articles" title="新しい記事">
+              <ArticleList articles={home.articles} images={pub.images} />
+              <More href={paths.articles()}>記事一覧へ</More>
+            </Section>
+          )}
+          {spotItems.length > 0 && (
+            <Section id="home-spots" title="最近更新したスポット">
+              <SpotIndex items={spotItems} headingLevel="h3" />
+              <More href={paths.spots()}>
+                スポット一覧へ（ジャンル・体験価値で探す）
+              </More>
+            </Section>
+          )}
+          {home.themes.length > 0 && (
+            <Section id="home-themes" title="特集">
+              <ThemeList themes={home.themes} />
+            </Section>
+          )}
+          {home.areas.length > 0 && (
+            <Section id="home-areas" title="地域から探す">
+              <AreaLinks areas={home.areas} label="地域" />
+              <More href={paths.areas()}>地域一覧へ</More>
+            </Section>
+          )}
+          {home.routes.length > 0 && (
+            <Section id="home-routes" title="ルート">
+              <RouteList routes={home.routes} />
+            </Section>
+          )}
+        </div>
       )}
     </>
   )

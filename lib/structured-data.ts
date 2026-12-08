@@ -1,6 +1,7 @@
 import type { SpotView } from "./data/spot-view"
+import type { ArticleView } from "./data/views"
 import { paths } from "./routing"
-import { absoluteUrl } from "./site"
+import { SITE_NAME, absoluteUrl } from "./site"
 
 /**
  * schema.org data for a spot. Deliberately has no rating or review
@@ -35,5 +36,33 @@ export const spotJsonLd = (view: SpotView, siteUrl?: string) => {
         ...(prefecture && { addressRegion: prefecture.name }),
       },
     }),
+  }
+}
+
+export const articleJsonLd = (view: ArticleView, siteUrl?: string) => {
+  const { article, coverImage } = view
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: article.title,
+    description: article.description,
+    url: absoluteUrl(paths.article(article.slug), siteUrl),
+    inLanguage: "ja",
+    ...(article.publishedAt && { datePublished: article.publishedAt }),
+    ...((article.updatedAt ?? article.publishedAt) && {
+      dateModified: article.updatedAt ?? article.publishedAt,
+    }),
+    ...(article.author && {
+      author: { "@type": "Person", name: article.author },
+    }),
+    ...(coverImage && { image: absoluteUrl(coverImage.file.path, siteUrl) }),
+    publisher: { "@type": "Organization", name: SITE_NAME },
+    about: view.spotRefs
+      .filter((r) => r.role === "main")
+      .map((r) => ({
+        "@type": "TouristAttraction",
+        name: r.spot.name,
+        url: absoluteUrl(paths.spot(r.spot.slug), siteUrl),
+      })),
   }
 }

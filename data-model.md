@@ -305,7 +305,37 @@ Frontmatter の属性:
 | `sponsored`     | 提供・タイアップ             |
 | `affiliate`     | アフィリエイトリンクを含む   |
 
-未設定（`null`）と「該当なし」（`none`）を区別する。`published` の記事は `null` を許容しない。
+未設定（`null`）と「該当なし」（`none`）を区別する。`published` の記事は `null` を許容しない。`commercialDisclosure` は Frontmatter に必ず記述する（書き忘れは読み込みエラー）。
+
+記事ファイルの例:
+
+```mdx
+---
+id: art-example
+slug: art-example
+title: 記事タイトル
+description: 記事の概要（メタディスクリプションにも使用）
+publicationStatus: draft
+publishedAt: null
+updatedAt: null
+spotRefs:
+  - spotId: spot-example
+    role: main
+themeIds: []
+areaIds: []
+sourceIds: []
+coverImageId: null
+commercialDisclosure: null
+---
+
+## 見出し
+
+本文は Markdown で記述する。
+```
+
+- 本文の見出しは `##` から始める（`#` はタイトル用のため使用不可。バリデーションでエラーになる）。
+- 本文で使える独自コンポーネントは現在なし。必要になった場合のみ `lib/mdx.tsx` に追加する。
+- Spot への言及は通常のリンク（`/spots/{slug}/`）で記述する。リンク切れはビルド後の検査で検出される。
 
 ### 4.11 Route
 
@@ -386,6 +416,7 @@ Frontmatter の属性:
 - 同一 Spot に同じ factType の SpotFact が複数ある（`other` を除く）
 - `published` の Article の `commercialDisclosure` が `null`
 - Article の slug とファイル名の不一致
+- Article 本文での h1（`#`）の使用
 - Route の stops の order の重複
 - 本番データ（`data/`）に `fx-` で始まる ID がある
 

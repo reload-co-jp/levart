@@ -33,7 +33,10 @@
     "themeIds": [],
     "areaId": "fx-area-city",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 35.02,
+      "longitude": 135.03
+    },
     "officialUrl": null,
     "coverImageId": "fx-img-unconfirmed",
     "publicationStatus": "published",
@@ -52,7 +55,10 @@
     "themeIds": [],
     "areaId": "fx-area-town",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 35.001,
+      "longitude": 135.001
+    },
     "officialUrl": null,
     "coverImageId": null,
     "publicationStatus": "draft",

@@ -1,0 +1,51 @@
+// @vitest-environment node
+import fs from "node:fs"
+import os from "node:os"
+import path from "node:path"
+import { describe, expect, it } from "vitest"
+import { createPublicDataset } from "./data/public-dataset"
+import { NOW, loadFixtures } from "./data/__tests__/helpers"
+import { extractInternalTargets, findBrokenLinks } from "./link-check"
+import { buildSitemap } from "./sitemap"
+
+describe("buildSitemap", () => {
+  it("lists public pages with absolute production URLs", () => {
+    const urls = buildSitemap(
+      createPublicDataset(loadFixtures(), NOW),
+      "https://levart.reload.co.jp"
+    ).map((e) => e.url)
+    expect(urls).toContain("https://levart.reload.co.jp/spots/fx-spot-a/")
+    expect(urls).toContain("https://levart.reload.co.jp/areas/fx-town/")
+    expect(urls).toContain(
+      "https://levart.reload.co.jp/articles/fx-article-published/"
+    )
+    expect(urls).not.toContain("https://levart.reload.co.jp/spots/fx-spot-c/") // draft
+    expect(urls).not.toContain("https://levart.reload.co.jp/areas/fx-empty/") // no content
+    expect(urls.some((u) => u.endsWith("/_/"))).toBe(false)
+    expect(new Set(urls).size).toBe(urls.length)
+  })
+})
+
+describe("link check", () => {
+  it("extracts root-relative targets only", () => {
+    expect(
+      extractInternalTargets(
+        '<a href="/spots/a/">x</a><a href="https://e.com/">y</a><img src="/images/b.jpg"><a href="//cdn/x">z</a><a href="/areas/c/#top">'
+      ).sort()
+    ).toEqual(["/areas/c/", "/images/b.jpg", "/spots/a/"])
+  })
+
+  it("reports missing pages", () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), "levart-out-"))
+    fs.mkdirSync(path.join(dir, "spots", "a"), { recursive: true })
+    fs.writeFileSync(path.join(dir, "spots", "a", "index.html"), "")
+    fs.writeFileSync(
+      path.join(dir, "index.html"),
+      '<a href="/spots/a/"></a><a href="/spots/b/"></a>'
+    )
+    expect(findBrokenLinks(dir)).toEqual([
+      { page: "index.html", target: "/spots/b/" },
+    ])
+    fs.rmSync(dir, { recursive: true })
+  })
+})

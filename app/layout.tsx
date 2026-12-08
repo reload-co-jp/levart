@@ -47,6 +47,10 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
           <p className={taglineClass}>{SITE_TAGLINE}</p>
           <nav aria-label="サイト内" className={navClass}>
             <Link href={paths.spots()}>スポット</Link>
+            <Link href={paths.areas()}>地域</Link>
+            <Link href={paths.themes()}>特集</Link>
+            <Link href={paths.articles()}>記事</Link>
+            <Link href={paths.routes()}>ルート</Link>
           </nav>
         </Header>
         <Main>{children}</Main>

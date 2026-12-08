@@ -58,8 +58,12 @@ export const footerInner = style({
 })
 
 export const nav = style({
-  marginLeft: "auto",
+  width: "100%",
   fontSize: vars.fontSize.sm,
   display: "flex",
-  gap: vars.space.md,
+  flexWrap: "wrap",
+  gap: `${vars.space.xs} ${vars.space.md}`,
+  "@media": {
+    [media.md]: { width: "auto", marginLeft: "auto" },
+  },
 })

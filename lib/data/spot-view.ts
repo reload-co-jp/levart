@@ -4,6 +4,7 @@ import {
   evidenceForSpot,
   factsForSpot,
 } from "./public-dataset"
+import { type NearbySpot, findNearbySpots } from "./geo"
 import { isFactShownAsCurrent } from "./spot-fact"
 import type {
   Area,
@@ -38,6 +39,8 @@ export type SpotView = {
   sources: Source[]
   articles: Article[]
   routes: Route[]
+  /** Other public spots within a straight-line radius. */
+  nearby: NearbySpot[]
   /** Latest check date across evidence, sources and shown facts. */
   lastCheckedAt: string | null
 }
@@ -98,6 +101,7 @@ export const buildSpotView = (
       a.spotRefs.some((r) => r.spotId === spot.id)
     ),
     routes: pub.routes.filter((r) => r.stops.some((s) => s.spotId === spot.id)),
+    nearby: findNearbySpots(spot, pub.spots),
     lastCheckedAt: latest([
       ...evidence.map((ev) => ev.checkedAt),
       ...sources.map((s) => s.checkedAt),
@@ -122,5 +126,13 @@ export const listSpotSummaries = (pub: PublicDataset) => {
         pub.areaTree.byId.get(spot.areaId),
       ].filter((a): a is Area => !!a),
       coverImage: pub.images.find((i) => i.id === spot.coverImageId) ?? null,
+      /** Experience values mentioned in this spot's public evidence. */
+      aspectTagIds: [
+        ...new Set(
+          evidenceForSpot(pub, spot.id).flatMap((ev) => ev.aspectTagIds)
+        ),
+      ],
     }))
 }
+
+export type SpotSummary = ReturnType<typeof listSpotSummaries>[number]

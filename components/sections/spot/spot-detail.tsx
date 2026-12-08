@@ -1,4 +1,13 @@
+import Link from "next/link"
 import { FC } from "react"
+import {
+  ArticleList,
+  RouteList,
+  SpotLinkList,
+} from "@/components/sections/lists/lists"
+import { PositionSketch } from "@/components/sections/map/position-sketch"
+import { mapLinks } from "@/lib/data/geo"
+import { paths } from "@/lib/routing"
 import { Section } from "@/components/elements/section"
 import * as page from "@/components/elements/page.css"
 import type { SpotView } from "@/lib/data/spot-view"
@@ -25,7 +34,9 @@ export const SpotDetail: FC<{ view: SpotView }> = ({ view }) => {
         {areaPath.length > 0 && (
           <ol className={s.breadcrumb} aria-label="所在地域">
             {areaPath.map((area) => (
-              <li key={area.id}>{area.name}</li>
+              <li key={area.id}>
+                <Link href={paths.area(area.slug)}>{area.name}</Link>
+              </li>
             ))}
           </ol>
         )}
@@ -45,7 +56,7 @@ export const SpotDetail: FC<{ view: SpotView }> = ({ view }) => {
           ))}
           {themes.map((t) => (
             <li key={t.id} className={s.tag}>
-              特集: {t.name}
+              <Link href={paths.theme(t.slug)}>特集: {t.name}</Link>
             </li>
           ))}
         </ul>
@@ -89,6 +100,24 @@ export const SpotDetail: FC<{ view: SpotView }> = ({ view }) => {
             </p>
           )}
           {spot.address && <p>所在地: {spot.address}</p>}
+          {spot.location && (
+            <p>
+              地図で見る:{" "}
+              <a
+                href={mapLinks(spot.location).openStreetMap}
+                rel="noopener noreferrer"
+              >
+                OpenStreetMap
+              </a>
+              {" ・ "}
+              <a
+                href={mapLinks(spot.location).googleMaps}
+                rel="noopener noreferrer"
+              >
+                Google マップ
+              </a>
+            </p>
+          )}
           {spot.officialUrl && (
             <p>
               <a href={spot.officialUrl} rel="noopener noreferrer">
@@ -101,6 +130,36 @@ export const SpotDetail: FC<{ view: SpotView }> = ({ view }) => {
           </p>
         </div>
       </Section>
+
+      {view.articles.length > 0 && (
+        <Section id="articles" title="この場所を扱う記事">
+          <ArticleList articles={view.articles} />
+        </Section>
+      )}
+
+      {view.routes.length > 0 && (
+        <Section id="routes" title="この場所を含むルート">
+          <RouteList routes={view.routes} />
+        </Section>
+      )}
+
+      {view.nearby.length > 0 && (
+        <Section id="nearby" title="周辺のスポット">
+          <div className={s.stack}>
+            <PositionSketch
+              spots={[spot, ...view.nearby.map((n) => n.spot)]}
+              highlightId={spot.id}
+              title={`${spot.name}と周辺スポットの位置関係`}
+            />
+            <SpotLinkList
+              spots={view.nearby.map((n) => ({
+                spot: n.spot,
+                note: `直線距離 約${n.distanceKm < 1 ? n.distanceKm.toFixed(1) : Math.round(n.distanceKm)}km`,
+              }))}
+            />
+          </div>
+        </Section>
+      )}
 
       <Section id="sources" title="出典と確認について">
         <div className={s.stack}>

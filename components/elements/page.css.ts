@@ -53,3 +53,16 @@ export const label = style({
 export const pagePad = style({
   paddingBlock: vars.space.xl,
 })
+
+export const stack = style({
+  display: "grid",
+  gap: vars.space.lg,
+})
+
+export const inlineList = style({
+  display: "flex",
+  flexWrap: "wrap",
+  gap: `${vars.space.xs} ${vars.space.md}`,
+  listStyle: "none",
+  padding: 0,
+})
