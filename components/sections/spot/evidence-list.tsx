@@ -6,6 +6,7 @@ import {
   formatDate,
   formatLanguage,
 } from "@/lib/format"
+import { PreviewBadge } from "@/components/elements/preview-badge"
 import { SourceLink } from "./source-link"
 import * as s from "./spot.css"
 
@@ -13,9 +14,11 @@ import * as s from "./spot.css"
  * What individual sources say about the spot. Each item is attributed to its
  * source and is not presented as verified fact or as a general opinion.
  */
-export const EvidenceList: FC<{ evidence: EvidenceView[] }> = ({
-  evidence,
-}) => (
+export const EvidenceList: FC<{
+  evidence: EvidenceView[]
+  /** Preview mode only: records that are not public yet. */
+  previewOnlyIds?: ReadonlySet<string>
+}> = ({ evidence, previewOnlyIds }) => (
   <ol className={s.evidenceList}>
     {evidence.map((ev) => {
       const details = [
@@ -26,6 +29,7 @@ export const EvidenceList: FC<{ evidence: EvidenceView[] }> = ({
       return (
         <li key={ev.id} className={s.evidence}>
           <p className={s.evidenceMeta}>
+            {previewOnlyIds?.has(ev.id) && <PreviewBadge>未承認</PreviewBadge>}
             {firsthandLabels[ev.firsthandStatus]}・
             {experienceTypeLabels[ev.experienceType]}
             {ev.experienceContext && `・${ev.experienceContext}`}

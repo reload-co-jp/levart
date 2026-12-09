@@ -46,6 +46,8 @@ export type SpotView = {
   nearby: NearbySpot[]
   /** Latest check date across evidence, sources and shown facts. */
   lastCheckedAt: string | null
+  /** Preview mode only: records on this page that are not public yet. */
+  previewOnlyIds: ReadonlySet<string>
 }
 
 const latest = (dates: (string | null)[]) =>
@@ -90,8 +92,11 @@ export const buildSpotView = (
       ])
     ).values(),
   ]
-  const facts = factsForSpot(pub, spot.id).filter((f) =>
-    isFactShownAsCurrent(f.status)
+  // Preview also lists facts that were never checked, marked as unverified.
+  const facts = factsForSpot(pub, spot.id).filter(
+    (f) =>
+      isFactShownAsCurrent(f.status) ||
+      (pub.preview !== null && f.status === "unverified")
   )
   const areaPath = [
     ...pub.areaTree.ancestorsOf(spot.areaId),
@@ -119,6 +124,7 @@ export const buildSpotView = (
       ...sources.map((s) => s.checkedAt),
       ...facts.map((f) => f.checkedAt),
     ]),
+    previewOnlyIds: pub.preview?.previewOnlyIds ?? new Set(),
   }
 }
 
@@ -138,6 +144,8 @@ export const listSpotSummaries = (pub: PublicDataset) => {
         pub.areaTree.byId.get(spot.areaId),
       ].filter((a): a is Area => !!a),
       coverImage: pub.images.find((i) => i.id === spot.coverImageId) ?? null,
+      /** Preview mode only: the spot is not public yet. */
+      previewOnly: pub.preview?.previewOnlyIds.has(spot.id) ?? false,
       /** Experience values mentioned in this spot's public evidence. */
       aspectTagIds: [
         ...new Set(

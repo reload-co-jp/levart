@@ -1,6 +1,7 @@
 import path from "node:path"
 import { type Dataset } from "./dataset"
 import { DataLoadError, type DatasetLocation, loadDataset } from "./load"
+import { isPreviewMode } from "./preview"
 import { createPublicDataset, type PublicDataset } from "./public-dataset"
 import { formatIssue, validateDataset } from "./validate"
 
@@ -27,8 +28,15 @@ export const getProductionDataset = (): Dataset => {
 
 let cachedPublic: PublicDataset | undefined
 
-/** Public view of production data, evaluated once per build. */
+/**
+ * Public view of production data, evaluated once per build. In preview mode
+ * (`pnpm dev`) it is rebuilt on every call so data edits show on reload.
+ */
 export const getPublicDataset = (now: Date = new Date()): PublicDataset => {
+  if (isPreviewMode()) {
+    cached = undefined
+    return createPublicDataset(getProductionDataset(), now, { preview: true })
+  }
   cachedPublic ??= createPublicDataset(getProductionDataset(), now)
   return cachedPublic
 }

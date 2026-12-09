@@ -9,6 +9,8 @@ import {
   taglineClass,
   titleLinkClass,
 } from "@/components/elements/layout"
+import { PreviewBanner } from "@/components/elements/preview-badge"
+import { isPreviewMode } from "@/lib/data/preview"
 import { paths } from "@/lib/routing"
 import {
   SITE_DESCRIPTION,
@@ -38,6 +40,7 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
   return (
     <html lang="ja">
       <body>
+        {isPreviewMode() && <PreviewBanner />}
         <Header>
           <Title>
             <Link href="/" className={titleLinkClass}>

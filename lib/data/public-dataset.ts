@@ -1,5 +1,6 @@
 import { type AreaTree, buildAreaTree } from "./area-tree"
 import { type Dataset, indexById } from "./dataset"
+import { toPreviewDataset } from "./preview"
 import { type FactStatus, getFactStatus } from "./spot-fact"
 import type {
   Area,
@@ -44,12 +45,56 @@ export type PublicDataset = {
   images: Image[]
   routes: Route[]
   articles: Article[]
+  /**
+   * Set only in preview mode (`pnpm dev`): IDs of records that are shown
+   * only because of preview and would not be public in production.
+   */
+  preview: { previewOnlyIds: ReadonlySet<string> } | null
+}
+
+export type PublicDatasetOptions = {
+  /** Also show unpublished and unreviewed records. Development only. */
+  preview?: boolean
 }
 
 const bySortOrder = <T extends { sortOrder: number }>(a: T, b: T) =>
   a.sortOrder - b.sortOrder
 
-export const createPublicDataset = (ds: Dataset, now: Date): PublicDataset => {
+export const createPublicDataset = (
+  ds: Dataset,
+  now: Date,
+  { preview = false }: PublicDatasetOptions = {}
+): PublicDataset => {
+  if (!preview) return buildPublicDataset(ds, now, false)
+  const production = buildPublicDataset(ds, now, false)
+  const previewed = buildPublicDataset(toPreviewDataset(ds), now, true)
+  const publicIds = new Set(collectIds(production))
+  return {
+    ...previewed,
+    preview: {
+      previewOnlyIds: new Set(
+        collectIds(previewed).filter((id) => !publicIds.has(id))
+      ),
+    },
+  }
+}
+
+const collectIds = (pub: PublicDataset) =>
+  [
+    pub.spots,
+    pub.spotFacts,
+    pub.sources,
+    pub.reviewEvidence,
+    pub.images,
+    pub.routes,
+    pub.articles,
+  ].flatMap((items: { id: string }[]) => items.map((item) => item.id))
+
+const buildPublicDataset = (
+  ds: Dataset,
+  now: Date,
+  preview: boolean
+): PublicDataset => {
   const spotsById = indexById(ds.spots)
   const sourcesById = indexById(ds.sources)
 
@@ -98,7 +143,12 @@ export const createPublicDataset = (ds: Dataset, now: Date): PublicDataset => {
       themeIds: r.themeIds.filter((id) => themeIds.has(id)),
     }))
 
-  const articles = ds.articles.filter(isArticlePublic).map((a) => ({
+  // In preview, articles whose commercial relationship is not yet recorded
+  // are shown too; they still cannot be published.
+  const articleVisible = preview
+    ? (a: Article) => a.publicationStatus === "published"
+    : isArticlePublic
+  const articles = ds.articles.filter(articleVisible).map((a) => ({
     ...a,
     spotRefs: a.spotRefs.filter((ref) => spotIds.has(ref.spotId)),
     themeIds: a.themeIds.filter((id) => themeIds.has(id)),
@@ -128,8 +178,13 @@ export const createPublicDataset = (ds: Dataset, now: Date): PublicDataset => {
     images: publicImages,
     routes,
     articles,
+    preview: null,
   }
 }
+
+/** Whether a record is shown only because of preview mode. */
+export const isPreviewOnly = (pub: PublicDataset, id: string) =>
+  pub.preview?.previewOnlyIds.has(id) ?? false
 
 // --- Queries used by pages ------------------------------------------------
 
