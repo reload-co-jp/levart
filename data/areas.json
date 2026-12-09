@@ -475,5 +475,14 @@
     "parentId": "area-tokushima",
     "description": null,
     "sortOrder": 0
+  },
+  {
+    "id": "area-nakatsugawa",
+    "slug": "nakatsugawa",
+    "name": "中津川市",
+    "areaType": "municipality",
+    "parentId": "area-gifu",
+    "description": null,
+    "sortOrder": 0
   }
 ]

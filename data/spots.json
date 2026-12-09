@@ -18,7 +18,7 @@
     "address": null,
     "location": null,
     "officialUrl": "https://nachikan.jp/spot/",
-    "coverImageId": null,
+    "coverImageId": "img-daimonzaka-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-09",
     "updatedAt": "2026-12-09"
@@ -42,7 +42,7 @@
     "address": null,
     "location": null,
     "officialUrl": "https://www.koyasan.or.jp/meguru/",
-    "coverImageId": null,
+    "coverImageId": "img-okunoin-1",
     "publicationStatus": "draft",
     "createdAt": "2026-12-09",
     "updatedAt": "2026-12-09"
@@ -70,7 +70,7 @@
     "address": null,
     "location": null,
     "officialUrl": "https://www.naraijuku.com/",
-    "coverImageId": null,
+    "coverImageId": "img-naraijuku-1",
     "publicationStatus": "draft",
     "createdAt": "2026-12-09",
     "updatedAt": "2026-12-09"
@@ -98,7 +98,7 @@
     "address": null,
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-tsumagojuku-1",
     "publicationStatus": "draft",
     "createdAt": "2026-12-09",
     "updatedAt": "2026-12-09"
@@ -122,7 +122,83 @@
     "address": "徳島県三好市西祖谷山村善徳162-2",
     "location": null,
     "officialUrl": "https://miyoshi-tourism.jp/spot/iyanokazurabashi/",
-    "coverImageId": null,
+    "coverImageId": "img-iya-kazurabashi-1",
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-09",
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "id": "spot-magomejuku",
+    "slug": "magomejuku",
+    "name": "馬籠宿",
+    "alternateNames": ["馬籠"],
+    "summary": "中山道の宿場町。石畳が敷かれた坂道に沿って家並みが続き、島崎藤村の生家跡がある。",
+    "overview": "中山道の宿場町。石畳が敷かれた坂に沿って町並みが続く（岐阜県観光公式サイト）。宿場の中ほどには島崎藤村の生家跡（本陣）があり、藤村記念館として資料を展示している。\n\n同サイトは、宿場を流れる水路で回る水車、下から見上げる石畳の坂道、恵那山を正面に望む見晴台を写真を撮る場所として紹介している。",
+    "editorialPerspective": "確認した記事の筆者は、妻籠から約3時間歩いて馬籠の北の入口に着き、展望台から眼下の森を見て、かつて木材のために伐採されたとは想像しにくいと書いている。別の筆者は、馬籠を板葺き屋根に石を載せた建物が並ぶ坂の町として描いている。\n\n馬籠を単独の観光地としてだけでなく、妻籠との間の山道を歩いた先にある宿場として捉えると、坂の多い地形や周囲の森との関係が見えてくる。",
+    "background": {
+      "body": "岐阜県観光公式サイトによると、島崎藤村の代表作『夜明け前』に登場する永昌寺や大黒屋が馬籠にある。2020年6月19日には、岐阜県指定史跡「島崎藤村宅（馬籠宿本陣）跡」が日本遺産「木曽路はすべて山の中～山を守り 山に生きる～」の構成文化財に追加認定された。",
+      "sourceIds": ["src-kankougifu-magomejuku"]
+    },
+    "spotType": "area",
+    "genreIds": [
+      "genre-history-culture-folklore",
+      "genre-architecture-art-design",
+      "genre-town-region-transport"
+    ],
+    "themeIds": [],
+    "areaId": "area-nakatsugawa",
+    "address": "岐阜県中津川市馬籠",
+    "location": null,
+    "officialUrl": null,
+    "coverImageId": "img-magomejuku-1",
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-09",
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "id": "spot-okuiya-nijukazurabashi",
+    "slug": "okuiya-nijukazurabashi",
+    "name": "奥祖谷二重かずら橋",
+    "alternateNames": ["二重かずら橋", "夫婦橋"],
+    "summary": "奥祖谷にある男橋（おばし）と女橋（めばし）の2本のかずら橋。12月〜3月は冬季休業。",
+    "overview": "三好市東祖谷の奥祖谷にあるかずら橋。男橋（おばし）と女橋（めばし）の2本があり、夫婦橋（めおとばし）とも呼ばれる（三好市公式観光サイト）。近くにはロープを引きながら渓流を渡る「野猿（やえん）」があるが、同サイトでは現在使用できないとしている。\n\n敷地の奥にはキャンプ場がある。予約はできず、場内にごみ捨て場はないため、ごみは持ち帰る必要がある。",
+    "editorialPerspective": "確認した記事の筆者は、同じ日に祖谷のかずら橋と合わせて3本の橋を渡り、小さい女橋が最も緊張せずに渡れたと書いている。橋ごとに渡る感覚が違うことがうかがえる。\n\n祖谷のかずら橋から山道をさらに奥へ進んだ場所にあり、2本の橋を渡り比べ、川辺で休む時間も含めて過ごす場所として見ることができる。",
+    "background": {
+      "body": "三好市公式観光サイトによると、平家一族が剣山の「平家の馬場」に通うために架けたといわれる橋である。",
+      "sourceIds": ["src-miyoshi-okuiya-nijukazurabashi"]
+    },
+    "spotType": "facility",
+    "genreIds": ["genre-history-culture-folklore", "genre-nature-scenery"],
+    "themeIds": [],
+    "areaId": "area-miyoshi-tokushima",
+    "address": "徳島県三好市東祖谷菅生620",
+    "location": null,
+    "officialUrl": "https://miyoshi-tourism.jp/spot/24353/",
+    "coverImageId": "img-okuiya-nijukazurabashi-1",
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-09",
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "id": "spot-nachinotaki",
+    "slug": "nachinotaki",
+    "name": "那智の滝",
+    "alternateNames": ["那智大滝", "那智御瀧", "飛瀧神社"],
+    "summary": "落差133mの滝。滝そのものを御神体とする熊野那智大社の別宮・飛瀧神社で、滝に向かって拝礼する。",
+    "overview": "熊野那智大社によると、高さ133m、滝口（銚子口）の幅13m、滝壺の深さ10mで、落下する水量は毎秒1トンほどともいわれる。上流の二の滝・三の滝と合わせた3つの滝が国の名勝に指定され、周辺の山は那智原始林として国の天然記念物になっている。\n\n熊野那智大社の別宮・飛瀧神社は滝そのものを御神体として祀り、社殿はない。参拝者は滝に向かって直接拝礼する。有料の御瀧拝所舞台では滝の正面近くまで進め、滝壺の水を飲むこともできる。",
+    "editorialPerspective": "確認したブログの筆者は、大門坂から歩いて青岸渡寺の三重塔と滝が並ぶ景色を眺めたあと、飛瀧神社まで下りている。有料の舞台には入らなかったが、それでも滝は十分近くに感じられたと書いている。\n\n三重塔と並ぶ構図は那智を代表する景色として知られる。一方、飛瀧神社では建物を介さずに滝そのものに向かって祈る。眺める景色としての滝と、拝む対象としての滝の両方の見方ができる場所である。",
+    "background": {
+      "body": "観光庁の多言語解説文によると、熊野には48の滝があるとされ、那智の滝は熊野信仰で最も重要な滝として「一の滝」とも呼ばれる。山伏の修行の場であり、平安時代には貴族や上皇もここで修行を行ったと伝わる。神武天皇が熊野の海岸で山中に光を見て、たどってこの滝を見つけたという伝承もある。熊野那智大社の祭神は、毎年7月14日の熊野那智大社の火祭の際にこの地に運ばれる。\n\n熊野那智大社によると、もとは飛瀧神社の場所で滝の神と熊野の神々が祀られており、仁徳天皇5年（317年）に熊野那智大社が造営されて現在の位置に遷ったと伝わる。",
+      "sourceIds": ["src-mlit-tagengo-nachi", "src-kumanonachitaisha-waterfall"]
+    },
+    "spotType": "naturalFeature",
+    "genreIds": ["genre-nature-scenery", "genre-history-culture-folklore"],
+    "themeIds": [],
+    "areaId": "area-nachikatsuura",
+    "address": null,
+    "location": null,
+    "officialUrl": "https://kumanonachitaisha.or.jp/pavilion/waterfall/",
+    "coverImageId": "img-nachinotaki-1",
     "publicationStatus": "draft",
     "createdAt": "2026-12-09",
     "updatedAt": "2026-12-09"
