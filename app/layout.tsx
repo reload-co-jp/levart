@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import Link from "next/link"
+import Script from "next/script"
 import {
   Footer,
   Header,
@@ -36,6 +37,8 @@ export const metadata: Metadata = {
   },
 }
 
+const GA_ID = "G-3ETCZEQKVB"
+
 const RootLayout = ({ children }: { children: React.ReactNode }) => {
   return (
     <html lang="ja">
@@ -60,6 +63,17 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
         <Footer>
           <p>&copy; {SITE_NAME}</p>
         </Footer>
+        {!isPreviewMode() && (
+          <>
+            <Script
+              src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
+              strategy="afterInteractive"
+            />
+            <Script id="ga" strategy="afterInteractive">
+              {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${GA_ID}');`}
+            </Script>
+          </>
+        )}
       </body>
     </html>
   )
