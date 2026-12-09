@@ -2,6 +2,7 @@ import Link from "next/link"
 import { StoredImage } from "@/components/elements/stored-image"
 import { FC, ReactNode } from "react"
 import * as page from "@/components/elements/page.css"
+import { PreviewPending } from "@/components/elements/preview-action"
 import { PageHeader } from "@/components/elements/page-header"
 import { Section } from "@/components/elements/section"
 import { AreaLinks, SpotLinkList } from "@/components/sections/lists/lists"
@@ -35,6 +36,17 @@ export const ArticleDetail: FC<{ view: ArticleView; body: ReactNode }> = ({
     : null
   return (
     <article className={page.container}>
+      {view.previewOnly && (
+        <p>
+          <PreviewPending
+            label="未公開"
+            action="publishArticle"
+            id={article.id}
+          >
+            公開する
+          </PreviewPending>
+        </p>
+      )}
       <PageHeader
         title={article.title}
         kicker={

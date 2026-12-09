@@ -6,7 +6,7 @@ import {
   formatDate,
   formatLanguage,
 } from "@/lib/format"
-import { PreviewBadge } from "@/components/elements/preview-badge"
+import { PreviewPending } from "@/components/elements/preview-action"
 import { SourceLink } from "./source-link"
 import * as s from "./spot.css"
 
@@ -29,7 +29,15 @@ export const EvidenceList: FC<{
       return (
         <li key={ev.id} className={s.evidence}>
           <p className={s.evidenceMeta}>
-            {previewOnlyIds?.has(ev.id) && <PreviewBadge>未承認</PreviewBadge>}
+            {previewOnlyIds?.has(ev.id) && (
+              <PreviewPending
+                label="未承認"
+                action="approveEvidence"
+                id={ev.id}
+              >
+                確認済みにする
+              </PreviewPending>
+            )}
             {firsthandLabels[ev.firsthandStatus]}・
             {experienceTypeLabels[ev.experienceType]}
             {ev.experienceContext && `・${ev.experienceContext}`}

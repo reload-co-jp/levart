@@ -239,7 +239,7 @@ pnpm build
 - 画像は権利確認が必要なため、プレビューでも本番と同じ条件で扱います。
 - 本番では表示されない内容には「未公開」「未承認」「未確認」「未確認の出典」の印が付き、画面上部に案内が出ます。
 - データはキャッシュしないため、JSON を編集したら再読み込みで反映されます。
-- Spot ページの「公開する」で Spot の `publicationStatus` を `published` に、「確認済みにする」で Source の `reviewStatus` を `approved`・`checkedAt` を当日にして `data/` の JSON を書き換えます。検証に通らない変更は元に戻し、理由を表示します。元ページの確認は済ませてから押してください。
+- 印の横のボタンでデータを書き換えられます。「公開する」は Spot・Route・Article の `publicationStatus` を `published` にします（Article は `publishedAt` が空なら当日を入れます）。「確認済みにする」は Source・ReviewEvidence・SpotFact の `reviewStatus` を `approved`、`checkedAt` を当日にします。検証に通らない変更は元に戻し、理由を表示します。元ページの確認は済ませてから押してください。
 
 ## 6. 公開されない主な理由
 

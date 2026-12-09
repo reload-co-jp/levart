@@ -1,6 +1,7 @@
 import Link from "next/link"
 import { FC } from "react"
 import * as page from "@/components/elements/page.css"
+import { PreviewPending } from "@/components/elements/preview-action"
 import { PageHeader } from "@/components/elements/page-header"
 import { Section } from "@/components/elements/section"
 import { AreaLinks } from "@/components/sections/lists/lists"
@@ -14,6 +15,13 @@ export const RouteDetail: FC<{ view: RouteView }> = ({ view }) => {
   const { route, stops } = view
   return (
     <article className={page.container}>
+      {view.previewOnly && (
+        <p>
+          <PreviewPending label="未公開" action="publishRoute" id={route.id}>
+            公開する
+          </PreviewPending>
+        </p>
+      )}
       <PageHeader
         title={route.title}
         kicker={<Link href={paths.routes()}>ルート</Link>}

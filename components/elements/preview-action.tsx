@@ -1,6 +1,7 @@
 "use client"
 import { FC, ReactNode, useState } from "react"
 import type { PreviewAction } from "@/app/api/preview/route.dev"
+import { PreviewBadge } from "./preview-badge"
 import * as s from "./preview-badge.css"
 
 /**
@@ -37,3 +38,16 @@ export const PreviewActionButton: FC<{
     </>
   )
 }
+
+/** A preview badge followed by the button that resolves it. */
+export const PreviewPending: FC<{
+  label: string
+  action: PreviewAction
+  id: string
+  children: ReactNode
+}> = ({ label, ...button }) => (
+  <>
+    <PreviewBadge>{label}</PreviewBadge>
+    <PreviewActionButton {...button} />
+  </>
+)

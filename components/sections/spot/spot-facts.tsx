@@ -1,5 +1,5 @@
 import { FC } from "react"
-import { PreviewBadge } from "@/components/elements/preview-badge"
+import { PreviewPending } from "@/components/elements/preview-action"
 import type { PublicSpotFact } from "@/lib/data/public-dataset"
 import { factTypeLabels, formatDate } from "@/lib/format"
 import * as s from "./spot.css"
@@ -19,10 +19,14 @@ export const SpotFacts: FC<{
       <div key={fact.id} className={s.row}>
         <dt className={s.detailTerm}>{factTypeLabels[fact.factType]}</dt>
         <dd className={s.factValue}>
-          {fact.status === "unverified" ? (
-            <PreviewBadge>未確認</PreviewBadge>
-          ) : (
-            previewOnlyIds?.has(fact.id) && <PreviewBadge>未承認</PreviewBadge>
+          {(fact.status === "unverified" || previewOnlyIds?.has(fact.id)) && (
+            <PreviewPending
+              label={fact.status === "unverified" ? "未確認" : "未承認"}
+              action="approveFact"
+              id={fact.id}
+            >
+              確認済みにする
+            </PreviewPending>
           )}
           {fact.status === "needsRecheck" && (
             <span className={s.recheck}>要再確認</span>
