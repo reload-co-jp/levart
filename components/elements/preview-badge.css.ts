@@ -24,3 +24,13 @@ export const banner = style({
   fontSize: vars.fontSize.sm,
   textAlign: "center",
 })
+
+export const action = style([
+  badge,
+  {
+    borderStyle: "solid",
+    cursor: "pointer",
+    font: "inherit",
+    fontSize: vars.fontSize.xs,
+  },
+])

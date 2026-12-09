@@ -3,6 +3,7 @@ import { StoredImage } from "@/components/elements/stored-image"
 import { FC } from "react"
 import { Paragraphs } from "@/components/elements/paragraphs"
 import { PreviewBadge } from "@/components/elements/preview-badge"
+import { PreviewActionButton } from "@/components/elements/preview-action"
 import {
   ArticleList,
   RouteList,
@@ -33,7 +34,14 @@ export const SpotDetail: FC<{ view: SpotView }> = ({ view }) => {
     previewOnlyIds,
   } = view
   const sourceBadge = (id: string) =>
-    previewOnlyIds.has(id) && <PreviewBadge>未確認の出典</PreviewBadge>
+    previewOnlyIds.has(id) && (
+      <>
+        <PreviewBadge>未確認の出典</PreviewBadge>
+        <PreviewActionButton action="approveSource" id={id}>
+          確認済みにする
+        </PreviewActionButton>
+      </>
+    )
   return (
     <article className={page.container}>
       <header className={s.header}>
@@ -47,7 +55,14 @@ export const SpotDetail: FC<{ view: SpotView }> = ({ view }) => {
           </ol>
         )}
         <h1 className={s.name}>
-          {previewOnlyIds.has(spot.id) && <PreviewBadge>未公開</PreviewBadge>}
+          {previewOnlyIds.has(spot.id) && (
+            <>
+              <PreviewBadge>未公開</PreviewBadge>
+              <PreviewActionButton action="publishSpot" id={spot.id}>
+                公開する
+              </PreviewActionButton>
+            </>
+          )}
           {spot.name}
         </h1>
         {spot.alternateNames.length > 0 && (
