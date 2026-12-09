@@ -3,6 +3,7 @@ import { vars } from "@/styles/tokens.css"
 
 export const header = style({
   paddingBlock: `${vars.space.xl} ${vars.space.lg}`,
+  textAlign: "center",
 })
 
 export const kicker = style({
@@ -12,14 +13,18 @@ export const kicker = style({
 })
 
 export const heading = style({
-  fontFamily: vars.font.serif,
-  fontSize: vars.fontSize.display,
-  fontWeight: 600,
-  lineHeight: 1.3,
+  fontFamily: vars.font.rounded,
+  fontSize: vars.fontSize.xl,
+  fontWeight: 500,
+  lineHeight: 1.4,
+  letterSpacing: "0.06em",
 })
 
 export const lead = style({
   marginTop: vars.space.md,
   maxWidth: vars.layout.readingWidth,
+  marginInline: "auto",
   color: vars.color.inkMuted,
+  fontSize: vars.fontSize.sm,
+  textAlign: "left",
 })

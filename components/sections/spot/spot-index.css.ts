@@ -10,7 +10,7 @@ export const item = style({
   display: "grid",
   gap: vars.space.md,
   paddingBlock: vars.space.lg,
-  borderTop: `1px solid ${vars.color.rule}`,
+  borderTop: `1px dashed ${vars.color.rule}`,
   selectors: { "&:first-child": { borderTop: "none", paddingTop: 0 } },
   "@media": {
     [media.md]: { gridTemplateColumns: "1fr 16rem", alignItems: "start" },
@@ -20,20 +20,26 @@ export const item = style({
 export const text = style({ minWidth: 0 })
 
 export const area = style({
-  color: vars.color.inkMuted,
+  display: "inline-block",
+  marginBottom: vars.space.xs,
+  padding: `2px ${vars.space.sm}`,
+  border: `1px solid ${vars.color.button}`,
+  borderRadius: vars.radius.pill,
+  color: vars.color.ink,
   fontSize: vars.fontSize.xs,
+  lineHeight: 1.4,
 })
 
 export const name = style({
-  fontFamily: vars.font.serif,
-  fontSize: vars.fontSize.xl,
-  fontWeight: 600,
+  fontFamily: vars.font.rounded,
+  fontSize: vars.fontSize.lg,
+  fontWeight: 500,
   lineHeight: 1.4,
 })
 
 export const link = style({
   textDecoration: "none",
-  ":hover": { textDecoration: "underline" },
+  ":hover": { color: vars.color.accent },
 })
 
 export const summary = style({
@@ -45,6 +51,9 @@ export const thumb = style({
   width: "100%",
   aspectRatio: "3 / 2",
   objectFit: "cover",
+  borderRadius: vars.radius.lg,
+  border: `1px solid ${vars.color.rule}`,
+  transition: "transform .3s, opacity .3s",
   "@media": {
     [media.md]: { gridRow: 1, gridColumn: 2 },
   },

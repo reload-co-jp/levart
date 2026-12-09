@@ -22,9 +22,9 @@ globalStyle(`${breadcrumb} > li + li::before`, {
 
 export const name = style({
   marginTop: vars.space.sm,
-  fontFamily: vars.font.serif,
+  fontFamily: vars.font.rounded,
   fontSize: vars.fontSize.display,
-  fontWeight: 600,
+  fontWeight: 500,
   lineHeight: 1.3,
 })
 
@@ -52,9 +52,9 @@ export const tags = style({
 })
 
 export const tag = style({
-  border: `1px solid ${vars.color.rule}`,
-  borderRadius: "999px",
-  padding: `0 ${vars.space.sm}`,
+  border: `1px solid ${vars.color.button}`,
+  borderRadius: vars.radius.pill,
+  padding: `2px ${vars.space.sm}`,
   background: vars.color.surface,
 })
 
@@ -66,6 +66,8 @@ export const image = style({
   width: "100%",
   aspectRatio: "3 / 2",
   objectFit: "cover",
+  borderRadius: vars.radius.lg,
+  border: `1px solid ${vars.color.rule}`,
   "@media": {
     [media.lg]: { aspectRatio: "21 / 9" },
   },
@@ -87,7 +89,7 @@ export const evidenceList = style({
 
 export const evidence = style({
   paddingLeft: vars.space.md,
-  borderLeft: `3px solid ${vars.color.accent}`,
+  borderLeft: `3px solid ${vars.color.accentSoft}`,
 })
 
 export const evidenceMeta = style({
@@ -138,6 +140,7 @@ export const recheck = style({
   marginRight: vars.space.sm,
   padding: `0 ${vars.space.xs}`,
   border: `1px solid ${vars.color.accent}`,
+  borderRadius: vars.radius.pill,
   color: vars.color.accent,
   fontSize: vars.fontSize.xs,
 })

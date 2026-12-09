@@ -24,7 +24,9 @@ const PILLARS = [
 
 const More: FC<{ href: string; children: string }> = ({ href, children }) => (
   <p className={s.more}>
-    <Link href={href}>{children}</Link>
+    <Link href={href} className={page.pillButton}>
+      {children}
+    </Link>
   </p>
 )
 
@@ -42,10 +44,13 @@ const Page: FC = () => {
         <p className={s.lead}>
           海外メディアや旅行者の体験、地域の歴史・文化・自然など複数の視点から、日本の場所や旅の価値を捉え直します。
         </p>
+        <span className={s.scroll} aria-hidden="true" lang="en">
+          SCROLL
+        </span>
       </section>
       <ul className={s.pillars}>
         {PILLARS.map((p) => (
-          <li key={p.name}>
+          <li key={p.name} className={s.pillar}>
             <p className={s.pillarName} lang="en">
               {p.name}
             </p>
@@ -63,7 +68,7 @@ const Page: FC = () => {
       {hasContent && (
         <div className={page.container}>
           {home.articles.length > 0 && (
-            <Section id="home-articles" title="新しい記事">
+            <Section centered id="home-articles" title="新しい記事">
               <ArticleList
                 previewOnlyIds={pub.preview?.previewOnlyIds}
                 articles={home.articles}
@@ -73,7 +78,7 @@ const Page: FC = () => {
             </Section>
           )}
           {spotItems.length > 0 && (
-            <Section id="home-spots" title="最近更新したスポット">
+            <Section centered id="home-spots" title="最近更新したスポット">
               <SpotIndex items={spotItems} headingLevel="h3" />
               <More href={paths.spots()}>
                 スポット一覧へ（ジャンル・体験価値で探す）
@@ -81,18 +86,18 @@ const Page: FC = () => {
             </Section>
           )}
           {home.themes.length > 0 && (
-            <Section id="home-themes" title="特集">
+            <Section centered id="home-themes" title="特集">
               <ThemeList themes={home.themes} />
             </Section>
           )}
           {home.areas.length > 0 && (
-            <Section id="home-areas" title="地域から探す">
+            <Section centered id="home-areas" title="地域から探す">
               <AreaLinks areas={home.areas} label="地域" />
               <More href={paths.areas()}>地域一覧へ</More>
             </Section>
           )}
           {home.routes.length > 0 && (
-            <Section id="home-routes" title="ルート">
+            <Section centered id="home-routes" title="ルート">
               <RouteList
                 previewOnlyIds={pub.preview?.previewOnlyIds}
                 routes={home.routes}

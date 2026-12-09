@@ -14,7 +14,7 @@ globalStyle("html", {
 globalStyle("body", {
   background: vars.color.paper,
   color: vars.color.ink,
-  fontFamily: vars.font.sans,
+  fontFamily: vars.font.rounded,
   fontSize: vars.fontSize.md,
   lineHeight: 1.8,
   textRendering: "optimizeLegibility",
@@ -34,6 +34,16 @@ globalStyle("img", {
 globalStyle("a", {
   color: "inherit",
   textUnderlineOffset: "0.2em",
+  transition: "color .3s",
+})
+
+globalStyle("a:hover", {
+  color: vars.color.accent,
+})
+
+globalStyle("::selection", {
+  backgroundColor: "#2d6191",
+  color: "#fff",
 })
 
 globalStyle(":focus-visible", {

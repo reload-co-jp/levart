@@ -1,4 +1,4 @@
-import { style } from "@vanilla-extract/css"
+import { globalStyle, style } from "@vanilla-extract/css"
 import { media, vars } from "@/styles/tokens.css"
 
 const container = {
@@ -8,25 +8,32 @@ const container = {
   paddingInline: vars.layout.gutter,
 }
 
+/** White bar fixed to the top, as on regional tourism portals. */
 export const header = style({
+  position: "sticky",
+  top: 0,
+  zIndex: 5,
   borderBottom: `1px solid ${vars.color.rule}`,
-  background: vars.color.paper,
+  background: vars.color.surface,
 })
 
 export const headerInner = style({
   ...container,
   display: "flex",
   flexWrap: "wrap",
-  alignItems: "baseline",
+  alignItems: "center",
   gap: `${vars.space.xs} ${vars.space.md}`,
-  paddingBlock: vars.space.md,
+  paddingBlock: vars.space.sm,
+  "@media": {
+    [media.md]: { paddingBlock: vars.space.md },
+  },
 })
 
 export const title = style({
-  fontFamily: vars.font.latin,
+  fontFamily: vars.font.rounded,
   fontSize: vars.fontSize.xl,
-  fontWeight: 400,
-  letterSpacing: "0.04em",
+  fontWeight: 500,
+  letterSpacing: "0.06em",
   lineHeight: 1.2,
 })
 
@@ -47,23 +54,52 @@ export const main = style({
 })
 
 export const footer = style({
+  marginTop: vars.space.xl,
+  background: vars.color.surface,
   borderTop: `1px solid ${vars.color.rule}`,
   color: vars.color.inkMuted,
   fontSize: vars.fontSize.xs,
+  textAlign: "center",
 })
 
 export const footerInner = style({
   ...container,
-  paddingBlock: vars.space.lg,
+  paddingBlock: vars.space.xl,
 })
 
+/** Text menu separated by thin vertical rules. */
 export const nav = style({
   width: "100%",
   fontSize: vars.fontSize.sm,
   display: "flex",
   flexWrap: "wrap",
-  gap: `${vars.space.xs} ${vars.space.md}`,
+  justifyContent: "center",
+  gap: `${vars.space.xs} 0`,
   "@media": {
-    [media.md]: { width: "auto", marginLeft: "auto" },
+    [media.md]: {
+      width: "auto",
+      marginLeft: "auto",
+      justifyContent: "flex-end",
+    },
   },
+})
+
+globalStyle(`${nav} > a`, {
+  position: "relative",
+  paddingInline: vars.space.md,
+  color: vars.color.ink,
+  textDecoration: "none",
+})
+
+globalStyle(`${nav} > a:hover`, { color: vars.color.accent })
+
+globalStyle(`${nav} > a + a::before`, {
+  content: '""',
+  position: "absolute",
+  left: 0,
+  top: "50%",
+  width: "1px",
+  height: "1em",
+  transform: "translateY(-50%)",
+  background: vars.color.rule,
 })

@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { Kiwi_Maru } from "next/font/google"
 import Link from "next/link"
 import Script from "next/script"
 import {
@@ -37,11 +38,20 @@ export const metadata: Metadata = {
   },
 }
 
+/** Rounded Japanese typeface; exposed as `--font-kiwi-maru` for tokens. */
+const kiwiMaru = Kiwi_Maru({
+  weight: ["400", "500"],
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-kiwi-maru",
+  preload: false,
+})
+
 const GA_ID = "G-3ETCZEQKVB"
 
 const RootLayout = ({ children }: { children: React.ReactNode }) => {
   return (
-    <html lang="ja">
+    <html lang="ja" className={kiwiMaru.variable}>
       <body>
         {isPreviewMode() && <PreviewBanner />}
         <Header>
