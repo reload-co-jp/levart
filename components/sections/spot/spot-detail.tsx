@@ -2,6 +2,7 @@ import Link from "next/link"
 import { StoredImage } from "@/components/elements/stored-image"
 import { FC } from "react"
 import { Paragraphs } from "@/components/elements/paragraphs"
+import { PreviewBadge } from "@/components/elements/preview-badge"
 import {
   ArticleList,
   RouteList,
@@ -29,7 +30,10 @@ export const SpotDetail: FC<{ view: SpotView }> = ({ view }) => {
     evidence,
     facts,
     sources,
+    previewOnlyIds,
   } = view
+  const sourceBadge = (id: string) =>
+    previewOnlyIds.has(id) && <PreviewBadge>未確認の出典</PreviewBadge>
   return (
     <article className={page.container}>
       <header className={s.header}>
@@ -42,7 +46,10 @@ export const SpotDetail: FC<{ view: SpotView }> = ({ view }) => {
             ))}
           </ol>
         )}
-        <h1 className={s.name}>{spot.name}</h1>
+        <h1 className={s.name}>
+          {previewOnlyIds.has(spot.id) && <PreviewBadge>未公開</PreviewBadge>}
+          {spot.name}
+        </h1>
         {spot.alternateNames.length > 0 && (
           <p className={s.alternateNames}>
             別名: {spot.alternateNames.join("、")}
@@ -84,7 +91,7 @@ export const SpotDetail: FC<{ view: SpotView }> = ({ view }) => {
           <p className={page.note}>
             公開されている投稿・記事のうち、場所と内容を確認できたものの要約です。いずれも個人の体験に基づく記述であり、旅行者全体の評価や人気を示すものではありません。
           </p>
-          <EvidenceList evidence={evidence} />
+          <EvidenceList evidence={evidence} previewOnlyIds={previewOnlyIds} />
         </Section>
       )}
 
@@ -109,6 +116,7 @@ export const SpotDetail: FC<{ view: SpotView }> = ({ view }) => {
                 <ol className={s.sourceList}>
                   {view.backgroundSources.map((source) => (
                     <li key={source.id}>
+                      {sourceBadge(source.id)}
                       <SourceLink source={source} />（{source.platform}）
                     </li>
                   ))}
@@ -122,7 +130,7 @@ export const SpotDetail: FC<{ view: SpotView }> = ({ view }) => {
       <Section id="visit" title="訪問のための情報">
         <div className={s.stack}>
           {facts.length > 0 ? (
-            <SpotFacts facts={facts} />
+            <SpotFacts facts={facts} previewOnlyIds={previewOnlyIds} />
           ) : (
             <p className={page.note}>
               公式情報で確認できた実用情報は、まだ掲載していません。
@@ -196,6 +204,7 @@ export const SpotDetail: FC<{ view: SpotView }> = ({ view }) => {
             <ol className={s.sourceList}>
               {sources.map((source) => (
                 <li key={source.id}>
+                  {sourceBadge(source.id)}
                   <SourceLink source={source} />（{source.platform}）
                 </li>
               ))}

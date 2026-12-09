@@ -1,25 +1,37 @@
 import { FC } from "react"
+import { PreviewBadge } from "@/components/elements/preview-badge"
 import type { PublicSpotFact } from "@/lib/data/public-dataset"
 import { factTypeLabels, formatDate } from "@/lib/format"
 import * as s from "./spot.css"
 
 /**
  * Practical information confirmed from official sources. `needsRecheck`
- * values are marked and never shown as settled facts.
+ * values are marked and never shown as settled facts. `unverified` values
+ * only reach this list in preview mode.
  */
-export const SpotFacts: FC<{ facts: PublicSpotFact[] }> = ({ facts }) => (
+export const SpotFacts: FC<{
+  facts: PublicSpotFact[]
+  /** Preview mode only: records that are not public yet. */
+  previewOnlyIds?: ReadonlySet<string>
+}> = ({ facts, previewOnlyIds }) => (
   <dl className={s.factList}>
     {facts.map((fact) => (
       <div key={fact.id} className={s.row}>
         <dt className={s.detailTerm}>{factTypeLabels[fact.factType]}</dt>
         <dd className={s.factValue}>
+          {fact.status === "unverified" ? (
+            <PreviewBadge>未確認</PreviewBadge>
+          ) : (
+            previewOnlyIds?.has(fact.id) && <PreviewBadge>未承認</PreviewBadge>
+          )}
           {fact.status === "needsRecheck" && (
             <span className={s.recheck}>要再確認</span>
           )}
           {fact.value}
           <small className={s.factSource}>
-            {fact.status === "needsRecheck" ? "最終確認" : "確認"}{" "}
-            {formatDate(fact.checkedAt!)}
+            {fact.checkedAt === null
+              ? "確認日なし"
+              : `${fact.status === "needsRecheck" ? "最終確認" : "確認"} ${formatDate(fact.checkedAt)}`}
             {fact.validUntil && `・${formatDate(fact.validUntil)}まで有効`}
             {fact.sourceUrl && (
               <>

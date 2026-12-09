@@ -210,10 +210,11 @@ pnpm data:status
 - Spot の不足項目（概要、承認済みの体験の記述、表示できるカバー画像）
 - 参照されている未確認の出典、商業的関係が未記入の記事
 
-2. 「編集ガイドライン」の公開前チェックリストを確認します。
-3. Source・ReviewEvidence・SpotFact・Image の `reviewStatus` を `approved` にします（確認日 `checkedAt` も記録）。
-4. Spot・Article・Route の `publicationStatus` を `published` にします。
-5. 次のコマンドで検証します。
+2. `pnpm dev` で表示を確認します。開発サーバーはプレビュー表示になり、公開・承認前のデータも表示します（下記「開発環境のプレビュー表示」）。
+3. 「編集ガイドライン」の公開前チェックリストを確認します。
+4. Source・ReviewEvidence・SpotFact・Image の `reviewStatus` を `approved` にします（確認日 `checkedAt` も記録）。
+5. Spot・Article・Route の `publicationStatus` を `published` にします。
+6. 次のコマンドで検証します。
 
 ```bash
 pnpm validate:data
@@ -226,7 +227,18 @@ pnpm build
 - `validate:data` はスキーマ、参照整合性、公開条件に関わるルールを検査します。エラーがあるとビルドも失敗します。警告は公開されない参照などを知らせるもので、内容を確認してください。
 - `build` は検証のあと静的書き出しを行い、内部リンク・画像の参照切れを検査します。
 
-6. プルリクエストを作成し、レビュー後に main へマージすると GitHub Pages に公開されます。
+7. プルリクエストを作成し、レビュー後に main へマージすると GitHub Pages に公開されます。
+
+### 開発環境のプレビュー表示
+
+`pnpm dev`（`NODE_ENV=development`）では、公開・承認の前の内容も画面で確認できます。`pnpm build` で書き出す本番のサイトとテストには影響しません。
+
+- `draft`・`inReview` の Spot・Article・Route を表示します。`archived` は表示しません。
+- `unreviewed` の Source・ReviewEvidence・SpotFact を承認済みとして扱います。`rejected` は表示しません。
+- 確認日がない実用情報（本番では非表示の `unverified`）も表示します。
+- 画像は権利確認が必要なため、プレビューでも本番と同じ条件で扱います。
+- 本番では表示されない内容には「未公開」「未承認」「未確認」「未確認の出典」の印が付き、画面上部に案内が出ます。
+- データはキャッシュしないため、JSON を編集したら再読み込みで反映されます。
 
 ## 6. 公開されない主な理由
 
