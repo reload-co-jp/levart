@@ -134,6 +134,20 @@ export const validateDataset = (
       ref("spots", spot.id, "themeIds", themes, t, active)
     )
     ref("spots", spot.id, "coverImageId", images, spot.coverImageId)
+    if (isSpotPublic(spot) && spot.overview === null) {
+      error("spots", spot.id, "公開する Spot には overview（概要）が必要です")
+    }
+    for (const sourceId of spot.background?.sourceIds ?? []) {
+      ref("spots", spot.id, "background.sourceIds", sources, sourceId)
+      const source = sources.get(sourceId)
+      if (isSpotPublic(spot) && source && !isSourceUsable(source)) {
+        warn(
+          "spots",
+          spot.id,
+          `背景の出典 "${sourceId}" は未確認のため表示されません`
+        )
+      }
+    }
   }
 
   // --- SpotFacts ----------------------------------------------------------
@@ -213,6 +227,27 @@ export const validateDataset = (
         error("images", image.id, "cleared には license が必要です")
       if (image.creditText === null)
         error("images", image.id, "cleared には creditText が必要です")
+    }
+    if (image.reviewStatus === "approved" && image.alt.trim() === "") {
+      error(
+        "images",
+        image.id,
+        "approved の画像には alt（代替テキスト）が必要です"
+      )
+    }
+    if ((image.width === null) !== (image.height === null)) {
+      error(
+        "images",
+        image.id,
+        "width と height は両方指定するか、両方 null にしてください"
+      )
+    }
+    if (image.rightsStatus === "cleared" && image.width === null) {
+      warn(
+        "images",
+        image.id,
+        "width・height が未設定です（表示時にレイアウトがずれる場合があります）"
+      )
     }
     if (localImageExists && !localImageExists(image.file.path)) {
       error(

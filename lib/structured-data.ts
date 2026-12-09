@@ -66,3 +66,19 @@ export const articleJsonLd = (view: ArticleView, siteUrl?: string) => {
       })),
   }
 }
+
+export type Crumb = { name: string; path: string }
+
+/** schema.org BreadcrumbList; the home page is always the first item. */
+export const breadcrumbJsonLd = (crumbs: Crumb[], siteUrl?: string) => ({
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [{ name: SITE_NAME, path: paths.home() }, ...crumbs].map(
+    (c, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: c.name,
+      item: absoluteUrl(c.path, siteUrl),
+    })
+  ),
+})

@@ -1,13 +1,14 @@
-name: Lint
+name: CI
 
 on:
   push:
     branches:
       - main
+  pull_request:
 
 jobs:
-  Test:
-    name: Run linter and formatter
+  check:
+    name: Lint, format, typecheck, test and build
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -15,8 +16,16 @@ jobs:
         with:
           node-version: "24"
       - uses: pnpm/action-setup@v4
-      - run: pnpm i
-      - name: Run linter
+      - run: pnpm install --frozen-lockfile
+      - name: Lint
         run: pnpm lint
-      - name: Run formatter
-        run: pnpm format
+      - name: Check formatting
+        run: pnpm format:check
+      - name: Test
+        run: pnpm test
+      # Build validates data, exports the site and checks internal links.
+      - name: Build
+        run: pnpm build
+      # Run after build so that next-env.d.ts and route types exist.
+      - name: Typecheck
+        run: pnpm typecheck

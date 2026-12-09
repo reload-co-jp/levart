@@ -6,7 +6,7 @@ import { renderMdx } from "@/lib/mdx"
 import { getPublicDataset } from "@/lib/data/production"
 import { buildArticleView } from "@/lib/data/views"
 import { paths, staticSlugParams } from "@/lib/routing"
-import { articleJsonLd } from "@/lib/structured-data"
+import { articleJsonLd, breadcrumbJsonLd } from "@/lib/structured-data"
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -45,6 +45,12 @@ const Page = async ({ params }: Props) => {
   return (
     <>
       <JsonLd data={articleJsonLd(view)} />
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "記事", path: paths.articles() },
+          { name: view.article.title, path: paths.article(view.article.slug) },
+        ])}
+      />
       <ArticleDetail view={view} body={await renderMdx(view.article.body)} />
     </>
   )

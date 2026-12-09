@@ -73,6 +73,10 @@ export const createPublicDataset = (ds: Dataset, now: Date): PublicDataset => {
     genreIds: spot.genreIds.filter((id) => genreIds.has(id)),
     themeIds: spot.themeIds.filter((id) => themeIds.has(id)),
     coverImageId: keepImage(spot.coverImageId),
+    background: spot.background && {
+      ...spot.background,
+      sourceIds: spot.background.sourceIds.filter((id) => sourceIds.has(id)),
+    },
   }))
   const spotIds = new Set(spots.map((s) => s.id))
 

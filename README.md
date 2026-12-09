@@ -30,6 +30,7 @@ levart（travel の逆読み）は、海外メディアや旅行者の体験、�
 | [データモデル仕様](data-model.md)           | Spot / Source / ReviewEvidence などの概念・属性・関連、ステータスと公開条件 |
 | [編集ガイドライン](editorial-guidelines.md) | 事実確認、レビューの扱い、表現、出典、公開基準                              |
 | [レビュー調査資料](review-research.md)      | 調査対象、既存の試行結果、レビューから抽出する観点、制約                    |
+| [データ登録手順](data-entry.md)             | 本番データの登録手順、JSON・MDX のフォーマット、公開前の確認                |
 | [調査計画・運用手順](research-plan.md)      | 調査プロセス、情報源、記録方法、品質管理、初期検証                          |
 
 ## コンテンツの基本単位
@@ -71,7 +72,7 @@ levart（travel の逆読み）は、海外メディアや旅行者の体験、�
 
 ### P1 — 発見体験の拡張
 
-- 地図、周辺スポット、徒歩ルート
+- 周辺スポット、徒歩ルート（地図ライブラリによる地図表示は将来対応）
 - 季節・訪問状況・体験文脈による絞り込み
 - 出典・根拠の編集レビュー画面
 - 言語や媒体ごとの評価観点の比較
@@ -87,7 +88,7 @@ levart（travel の逆読み）は、海外メディアや旅行者の体験、�
 ### 技術スタック
 
 - Next.js（App Router、静的書き出し）/ React / TypeScript
-- スタイリング: vanilla-extract（`*.css.ts`）
+- スタイリング: vanilla-extract（`*.css.ts`）。フォントは Web フォントを使わず OS 標準フォントのスタックを使用
 - データ: リポジトリ内の JSON（`data/`）と MDX（`content/articles/`）。zod でスキーマを検証
 - テスト: Vitest / Testing Library
 - 公開: GitHub Pages（本番ドメイン `https://levart.reload.co.jp`、ルート直下で公開）

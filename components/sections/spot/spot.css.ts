@@ -162,3 +162,8 @@ export const stack = style({
 
 /** Groups a dt/dd pair without affecting the grid layout. */
 export const row = style({ display: "contents" })
+
+export const prose = style({
+  display: "grid",
+  gap: vars.space.md,
+})

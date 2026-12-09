@@ -12,11 +12,20 @@ export const vars = createGlobalTheme(":root", {
     accentInk: "#ffffff",
   },
   font: {
+    /**
+     * OS fonts only (no web fonts). Latin glyphs come from the platform UI
+     * font; Japanese falls through to Hiragino / Noto / Yu Gothic / Meiryo.
+     * `system-ui` is avoided: on some locales it renders kanji with
+     * non-Japanese glyph shapes.
+     */
+    sans: '-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic UI", "Yu Gothic", YuGothic, Meiryo, sans-serif',
     serif:
-      '"Hiragino Mincho ProN", "Yu Mincho", YuMincho, "Noto Serif JP", serif',
-    sans: '"Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", YuGothic, "Noto Sans JP", system-ui, sans-serif',
-    latin: '"Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif',
+      '"Hiragino Mincho ProN", "Yu Mincho", YuMincho, "Noto Serif JP", "Source Han Serif JP", "BIZ UDPMincho", serif',
+    /** Latin display text (site name, section labels in English). */
+    latin:
+      '"Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Hiragino Mincho ProN", "Yu Mincho", serif',
   },
+
   fontSize: {
     xs: "0.75rem",
     sm: "0.875rem",

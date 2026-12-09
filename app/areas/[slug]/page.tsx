@@ -12,6 +12,8 @@ import { areasWithContent } from "@/lib/data/public-dataset"
 import { listSpotSummaries } from "@/lib/data/spot-view"
 import { buildAreaView } from "@/lib/data/views"
 import { paths, staticSlugParams } from "@/lib/routing"
+import { JsonLd } from "@/components/elements/json-ld"
+import { breadcrumbJsonLd } from "@/lib/structured-data"
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -43,6 +45,14 @@ const Page = async ({ params }: Props) => {
   const items = listSpotSummaries(pub).filter((i) => spotIds.has(i.spot.id))
   return (
     <div className={page.container}>
+      <JsonLd
+        data={breadcrumbJsonLd(
+          [...view.linkedAncestors, view.area].map((a) => ({
+            name: a.name,
+            path: paths.area(a.slug),
+          }))
+        )}
+      />
       <PageHeader
         title={view.area.name}
         kicker={

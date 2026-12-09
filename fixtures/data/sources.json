@@ -36,5 +36,24 @@
     "duplicateGroupId": null,
     "reviewStatus": "unreviewed",
     "notes": null
+  },
+  {
+    "id": "fx-src-official",
+    "url": "https://example.com/fx-src-official",
+    "canonicalUrl": null,
+    "title": "【架空】自治体の資料",
+    "platform": "【架空】テスト市",
+    "sourceType": "official",
+    "language": "ja",
+    "publishedAt": "2025-04-01",
+    "collectedAt": "2026-01-01",
+    "checkedAt": "2026-02-01",
+    "authorContext": null,
+    "authorIdentifierHash": null,
+    "usageRightsStatus": "permitted",
+    "availability": "available",
+    "duplicateGroupId": null,
+    "reviewStatus": "approved",
+    "notes": null
   }
 ]

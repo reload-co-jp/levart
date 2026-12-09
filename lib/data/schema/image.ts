@@ -29,6 +29,9 @@ export const imageSchema = z.strictObject({
   id: idSchema,
   file: imageFileSchema,
   alt: z.string(),
+  /** Intrinsic pixel size; lets pages reserve space before the image loads. */
+  width: z.number().int().positive().nullable(),
+  height: z.number().int().positive().nullable(),
   spotIds: z.array(idSchema),
   articleIds: z.array(idSchema),
   sourceUrl: urlSchema.nullable(),

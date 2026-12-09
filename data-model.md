@@ -128,24 +128,41 @@ Spot の場所・対象のジャンル。固定の列挙値ではなくマスタ
 
 紹介対象となる場所・施設・地域・体験。
 
-| 属性                  | 意味                                                            |
-| --------------------- | --------------------------------------------------------------- |
-| id                    | 一意なID                                                        |
-| slug                  | URL用識別子                                                     |
-| name                  | 表示名                                                          |
-| alternateNames        | 別名・表記揺れ                                                  |
-| summary               | 簡潔な概要                                                      |
-| description           | 編集部による説明                                                |
-| spotType              | `facility` / `naturalFeature` / `area` / `experience` / `other` |
-| genreIds              | Genre への参照（複数可）                                        |
-| themeIds              | Theme への参照（複数可）                                        |
-| areaId                | 所属 Area（最も具体的なもの）                                   |
-| address               | 住所                                                            |
-| location              | `{ latitude, longitude }`。未確認は `null`                      |
-| officialUrl           | 公式URL                                                         |
-| coverImageId          | 代表画像（Image への参照）                                      |
-| publicationStatus     | 公開状態                                                        |
-| createdAt / updatedAt | 作成・更新日時                                                  |
+| 属性                  | 意味                                                             |
+| --------------------- | ---------------------------------------------------------------- |
+| id                    | 一意なID                                                         |
+| slug                  | URL用識別子                                                      |
+| name                  | 表示名                                                           |
+| alternateNames        | 別名・表記揺れ                                                   |
+| summary               | 一覧・メタディスクリプション用の1〜2文の要約                     |
+| overview              | スポットの基本的な概要（編集部の記述）。公開時は必須             |
+| editorialPerspective  | 日本の読者にとっての新しい見方・再発見のポイント（編集部の解釈） |
+| background            | 歴史・文化・自然・地域などの背景情報。`{ body, sourceIds }`      |
+| spotType              | `facility` / `naturalFeature` / `area` / `experience` / `other`  |
+| genreIds              | Genre への参照（複数可）                                         |
+| themeIds              | Theme への参照（複数可）                                         |
+| areaId                | 所属 Area（最も具体的なもの）                                    |
+| address               | 住所                                                             |
+| location              | `{ latitude, longitude }`。未確認は `null`                       |
+| officialUrl           | 公式URL                                                          |
+| coverImageId          | 代表画像（Image への参照）                                       |
+| publicationStatus     | 公開状態                                                         |
+| createdAt / updatedAt | 作成・更新日時                                                   |
+
+#### Spot の編集情報
+
+`overview`・`editorialPerspective`・`background` は編集部による記述であり、旅行者のレビュー（ReviewEvidence）や確認済みの事実（SpotFact）とは別に管理・表示する。
+
+| 項目                   | 情報の区分（編集ガイドライン 2章）     | 書き方                                                           |
+| ---------------------- | -------------------------------------- | ---------------------------------------------------------------- |
+| `overview`             | 確認済み事実を中心とした編集部の説明   | 場所が何であるかを簡潔に。レビュー由来の評価を書かない           |
+| `editorialPerspective` | 編集部の解釈                           | 「〜という見方もできる」のように解釈であることが伝わる表現にする |
+| `background`           | 確認済み事実（出典つき）と編集部の解釈 | 根拠とした資料を `sourceIds` で Source に紐付ける                |
+
+- 本文はプレーンテキストで、空行で段落を区切る。マークアップは解釈しない。
+- `background.sourceIds` には、公式・公的資料や記事などの Source を指定する。`approved` の Source のみ表示される。
+- 体験の記述は ReviewEvidence、実用情報は SpotFact、詳しい読み物は Article として管理し、これらの項目に転記しない。
+- `location` は地図ライブラリに依存しない緯度・経度（WGS84）として保持する。
 
 ### 4.4 SpotFact（変動情報）
 
@@ -254,22 +271,25 @@ Theme マスターは空で開始する。追加例:「日本の原風景を訪�
 
 画像を独立したデータとして管理する。
 
-| 属性                 | 意味                                                                  |
-| -------------------- | --------------------------------------------------------------------- |
-| id                   | 画像ID                                                                |
-| file                 | 画像の格納先。初期は `{ storage: "local", path: "/images/..." }` のみ |
-| alt                  | 代替テキスト                                                          |
-| spotIds / articleIds | 関連する Spot / Article                                               |
-| sourceUrl            | 取得元・出典URL                                                       |
-| creator              | 撮影者・著作者                                                        |
-| creditText           | クレジット表記                                                        |
-| license              | ライセンス・利用許諾の種別（例: `CC BY 4.0`、個別許諾）               |
-| licenseUrl           | ライセンス・許諾内容のURL                                             |
-| usageTerms           | 利用条件                                                              |
-| rightsStatus         | 権利確認状態: `unconfirmed` / `cleared` / `denied`                    |
-| reviewStatus         | 編集・検証状態                                                        |
-| checkedAt            | 確認日                                                                |
+| 属性                 | 意味                                                                          |
+| -------------------- | ----------------------------------------------------------------------------- |
+| id                   | 画像ID                                                                        |
+| file                 | 画像の格納先。初期は `{ storage: "local", path: "/images/..." }` のみ         |
+| alt                  | 代替テキスト                                                                  |
+| width / height       | 画像の幅・高さ（ピクセル）。表示時の領域確保に使用。両方指定するか両方 `null` |
+| spotIds / articleIds | 関連する Spot / Article                                                       |
+| sourceUrl            | 取得元・出典URL                                                               |
+| creator              | 撮影者・著作者                                                                |
+| creditText           | クレジット表記                                                                |
+| license              | ライセンス・利用許諾の種別（例: `CC BY 4.0`、個別許諾）                       |
+| licenseUrl           | ライセンス・許諾内容のURL                                                     |
+| usageTerms           | 利用条件                                                                      |
+| rightsStatus         | 権利確認状態: `unconfirmed` / `cleared` / `denied`                            |
+| reviewStatus         | 編集・検証状態                                                                |
+| checkedAt            | 確認日                                                                        |
 
+- `width`・`height` は画像ファイルの実寸（ピクセル）を記録する。表示時はこの縦横比で領域を確保し、読み込み時のレイアウトのずれ（CLS）を防ぐ。未設定の場合は 3:2 の領域を確保して表示する。
+- `alt` には画像の内容を説明する代替テキストを記述する（`approved` では必須）。クレジットや「画像」などの語だけにしない。
 - 初期実装では `public/images/` 配下に配置した画像のみを許可する。外部URLからの画像表示・ホットリンクは行わない。
 - ローカルに配置したこと自体は利用許諾を意味しない。権利関係が確認できない画像（`rightsStatus` が `cleared` 以外）は公開しない。
 - `file` は格納方式（`storage`）で区別する構造とし、将来の画像ストレージ変更時に種別を追加できるようにする。
@@ -413,6 +433,10 @@ commercialDisclosure: null
 - `approved` の SpotFact に `sourceUrl` がない
 - `cleared` の Image に `license` または `creditText` がない
 - Image の `file.path` が `/images/` 配下でない
+- Image の `width` と `height` の一方だけが指定されている
+- `approved` の Image の `alt` が空
+- 公開する Spot に `overview` がない
+- Spot の `background.sourceIds` が存在しない Source を参照している
 - 同一 Spot に同じ factType の SpotFact が複数ある（`other` を除く）
 - `published` の Article の `commercialDisclosure` が `null`
 - Article の slug とファイル名の不一致
@@ -424,6 +448,8 @@ commercialDisclosure: null
 
 - `firsthand` の Evidence の参照先 Source が `approved` でない
 - 公開中の Spot・Article から、非公開の Spot や利用できない Source を参照している
+- 権利確認済み（`cleared`）の Image に `width`・`height` がない
+- 公開する Spot の背景の出典が `approved` でない
 
 ## 10. 将来の拡張
 

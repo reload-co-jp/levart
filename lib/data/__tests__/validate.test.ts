@@ -154,3 +154,46 @@ describe("article body", () => {
     expect(errorsOf(ds).some((e) => e.includes("h1"))).toBe(true)
   })
 })
+
+describe("image size", () => {
+  it("requires width and height together and warns when missing on cleared images", () => {
+    const ds = loadFixtures()
+    ds.images[0].height = null
+    expect(errorsOf(ds).some((e) => e.includes("width と height"))).toBe(true)
+    ds.images[0].width = null
+    const { warnings } = validateDataset(ds, { production: false })
+    expect(
+      warnings.some(
+        (w) => w.id === "fx-img-cleared" && w.message.includes("width")
+      )
+    ).toBe(true)
+  })
+})
+
+describe("spot editorial text", () => {
+  it("requires an overview to publish", () => {
+    const ds = loadFixtures()
+    ds.spots[0].overview = null
+    ds.spots[2].overview = null // draft: allowed
+    const errors = errorsOf(ds).filter((e) => e.includes("overview"))
+    expect(errors).toEqual([
+      "fx-spot-published: 公開する Spot には overview（概要）が必要です",
+    ])
+  })
+
+  it("checks background source references", () => {
+    const ds = loadFixtures()
+    ds.spots[0].background!.sourceIds = ["missing-src", "fx-src-unreviewed"]
+    const { errors, warnings } = validateDataset(ds, { production: false })
+    expect(errors.map((e) => e.message)).toContain(
+      'background.sourceIds が存在しない ID "missing-src" を参照しています'
+    )
+    expect(warnings.some((w) => w.message.includes("背景の出典"))).toBe(true)
+  })
+
+  it("requires alt text on approved images", () => {
+    const ds = loadFixtures()
+    ds.images[0].alt = " "
+    expect(errorsOf(ds).some((e) => e.includes("alt"))).toBe(true)
+  })
+})

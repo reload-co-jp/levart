@@ -49,3 +49,27 @@ describe("link check", () => {
     fs.rmSync(dir, { recursive: true })
   })
 })
+
+describe("breadcrumbJsonLd", () => {
+  it("starts at the home page with absolute URLs", async () => {
+    const { breadcrumbJsonLd } = await import("./structured-data")
+    const data = breadcrumbJsonLd(
+      [{ name: "記事", path: "/articles/" }],
+      "https://levart.reload.co.jp"
+    )
+    expect(data.itemListElement).toEqual([
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "levart",
+        item: "https://levart.reload.co.jp/",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "記事",
+        item: "https://levart.reload.co.jp/articles/",
+      },
+    ])
+  })
+})

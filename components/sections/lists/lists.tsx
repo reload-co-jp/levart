@@ -1,4 +1,5 @@
 import Link from "next/link"
+import { StoredImage } from "@/components/elements/stored-image"
 import { FC } from "react"
 import type { Area, Article, Image, Route, Spot } from "@/lib/data/schema"
 import { formatDate } from "@/lib/format"
@@ -7,12 +8,7 @@ import * as s from "./lists.css"
 
 const Thumb: FC<{ image: Image | null }> = ({ image }) =>
   image ? (
-    <img
-      src={image.file.path}
-      alt={image.alt}
-      className={s.thumb}
-      loading="lazy"
-    />
+    <StoredImage image={image} className={s.thumb} loading="lazy" />
   ) : null
 
 export const ArticleList: FC<{
