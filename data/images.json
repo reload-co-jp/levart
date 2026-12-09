@@ -1,7 +1,10 @@
 [
   {
     "id": "img-daimonzaka-1",
-    "file": { "storage": "local", "path": "/images/daimonzaka-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/daimonzaka-1.jpg"
+    },
     "alt": "木々に覆われた中を上っていく大門坂の石畳と石段",
     "width": 1600,
     "height": 1200,
@@ -19,7 +22,10 @@
   },
   {
     "id": "img-daimonzaka-2",
-    "file": { "storage": "local", "path": "/images/daimonzaka-2.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/daimonzaka-2.jpg"
+    },
     "alt": "杉の大木の根元を通って続く大門坂の石段",
     "width": 1200,
     "height": 1600,
@@ -37,12 +43,15 @@
   },
   {
     "id": "img-okunoin-1",
-    "file": { "storage": "local", "path": "/images/okunoin-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/okunoin-1.jpg"
+    },
     "alt": "杉木立の中にある、苔むした石の欄干の小さな橋（高野山奥之院）",
     "width": 1600,
     "height": 1063,
     "spotIds": ["spot-okunoin"],
-    "articleIds": [],
+    "articleIds": ["art-koyasan-okunoin-at-night"],
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:OKU_-_Stone_bridge_in_Okunoin_Cemetery,_Koyasan,_Japan,_2015.jpg",
     "creator": "Josep M. Gracia",
     "creditText": "写真: Josep M. Gracia（Wikimedia Commons）",
@@ -55,12 +64,15 @@
   },
   {
     "id": "img-okunoin-2",
-    "file": { "storage": "local", "path": "/images/okunoin-2.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/okunoin-2.jpg"
+    },
     "alt": "赤い前掛けを着けた多数の地蔵と小さな供養塔が段状に積まれた奥之院の一角",
     "width": 1600,
     "height": 1063,
     "spotIds": ["spot-okunoin"],
-    "articleIds": [],
+    "articleIds": ["art-koyasan-okunoin-at-night"],
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:OKU_-_Jizo_statues_and_memorials_at_Okunoin_Cemetery,_Koyasan,_Japan,_2015.jpg",
     "creator": "Josep M. Gracia",
     "creditText": "写真: Josep M. Gracia（Wikimedia Commons）",
@@ -73,12 +85,15 @@
   },
   {
     "id": "img-naraijuku-1",
-    "file": { "storage": "local", "path": "/images/naraijuku-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/naraijuku-1.jpg"
+    },
     "alt": "紅葉した山を背に、木造2階建ての町家が両側に続く奈良井宿の通り",
     "width": 1600,
     "height": 1067,
     "spotIds": ["spot-naraijuku"],
-    "articleIds": [],
+    "articleIds": ["art-naraijuku-crafts-and-townscape"],
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Narai-juku-facing-south-west-2019-Luka-Peternel.jpg",
     "creator": "Luka Peternel",
     "creditText": "写真: Luka Peternel（Wikimedia Commons）",
@@ -91,12 +106,15 @@
   },
   {
     "id": "img-naraijuku-2",
-    "file": { "storage": "local", "path": "/images/naraijuku-2.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/naraijuku-2.jpg"
+    },
     "alt": "緑の山を背に、木造の町家が両側に並ぶ夏の奈良井宿の通り",
     "width": 1600,
     "height": 1067,
     "spotIds": ["spot-naraijuku"],
-    "articleIds": [],
+    "articleIds": ["art-naraijuku-crafts-and-townscape"],
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:220729_Nakasendo_Narai-juku_Shiojiri_Nagano_pref_Japan05s3.jpg",
     "creator": "663highland",
     "creditText": "写真: 663highland（Wikimedia Commons）",
@@ -109,7 +127,10 @@
   },
   {
     "id": "img-tsumagojuku-1",
-    "file": { "storage": "local", "path": "/images/tsumagojuku-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/tsumagojuku-1.jpg"
+    },
     "alt": "白壁と木造の建物が並ぶ妻籠宿中心部の中山道。坂の上に向かって見た通り",
     "width": 1600,
     "height": 1064,
@@ -127,7 +148,10 @@
   },
   {
     "id": "img-tsumagojuku-2",
-    "file": { "storage": "local", "path": "/images/tsumagojuku-2.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/tsumagojuku-2.jpg"
+    },
     "alt": "妻籠宿と馬籠宿の間にある、木造の古い茶屋の建物と土の道",
     "width": 1600,
     "height": 983,
@@ -145,7 +169,10 @@
   },
   {
     "id": "img-nakasendo-1",
-    "file": { "storage": "local", "path": "/images/nakasendo-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/nakasendo-1.jpg"
+    },
     "alt": "杉林の中を続く、石が敷かれた中山道の山道",
     "width": 1064,
     "height": 1600,
@@ -163,7 +190,10 @@
   },
   {
     "id": "img-iya-kazurabashi-1",
-    "file": { "storage": "local", "path": "/images/iya-kazurabashi-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/iya-kazurabashi-1.jpg"
+    },
     "alt": "新緑の渓谷に架かる祖谷のかずら橋を上流側の高い位置から見下ろした景色",
     "width": 1600,
     "height": 1063,
@@ -181,7 +211,10 @@
   },
   {
     "id": "img-iya-kazurabashi-2",
-    "file": { "storage": "local", "path": "/images/iya-kazurabashi-2.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/iya-kazurabashi-2.jpg"
+    },
     "alt": "かずら橋の足元。編まれたかずらと板の隙間から、下を流れる川が見える",
     "width": 1600,
     "height": 1063,
@@ -199,7 +232,10 @@
   },
   {
     "id": "img-magomejuku-1",
-    "file": { "storage": "local", "path": "/images/magomejuku-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/magomejuku-1.jpg"
+    },
     "alt": "桜の咲く春、石畳の坂道に沿って土産物店や木造の建物が並ぶ馬籠宿",
     "width": 1600,
     "height": 1200,
@@ -217,7 +253,10 @@
   },
   {
     "id": "img-magomejuku-2",
-    "file": { "storage": "local", "path": "/images/magomejuku-2.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/magomejuku-2.jpg"
+    },
     "alt": "新緑の木々の間を上っていく馬籠宿の石畳の坂道と、両側に並ぶ店",
     "width": 960,
     "height": 640,
@@ -277,7 +316,10 @@
   },
   {
     "id": "img-nachinotaki-1",
-    "file": { "storage": "local", "path": "/images/nachinotaki-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/nachinotaki-1.jpg"
+    },
     "alt": "森に囲まれた岩壁を一筋に落ちる那智の滝。飛瀧神社の参道付近から見上げた景色",
     "width": 1600,
     "height": 1200,
@@ -295,7 +337,10 @@
   },
   {
     "id": "img-nachinotaki-2",
-    "file": { "storage": "local", "path": "/images/nachinotaki-2.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/nachinotaki-2.jpg"
+    },
     "alt": "那智の滝と、手前の森の中に見える朱塗りの建物",
     "width": 1600,
     "height": 1200,
