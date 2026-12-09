@@ -95,14 +95,16 @@ levart（travel の逆読み）は、海外メディアや旅行者の体験、�
 
 ### コマンド
 
-| コマンド                       | 内容                                                           |
-| ------------------------------ | -------------------------------------------------------------- |
-| `pnpm dev`                     | 開発サーバー                                                   |
-| `pnpm build`                   | データ検証 → 静的書き出し（`out/`）→ 内部リンク検査            |
-| `pnpm validate:data`           | `data/` と `content/` のスキーマ・参照整合性・業務ルールを検証 |
-| `pnpm check:links`             | 書き出し済みの `out/` で内部リンク・画像の参照切れを検査       |
-| `pnpm test`                    | テスト                                                         |
-| `pnpm typecheck` / `pnpm lint` | 型チェック / Lint                                              |
+| コマンド                       | 内容                                                             |
+| ------------------------------ | ---------------------------------------------------------------- |
+| `pnpm dev`                     | 開発サーバー                                                     |
+| `pnpm build`                   | データ検証 → 静的書き出し（`out/`）→ 内部リンク検査              |
+| `pnpm validate:data`           | `data/` と `content/` のスキーマ・参照整合性・業務ルールを検証   |
+| `pnpm check:links`             | 書き出し済みの `out/` で内部リンク・画像の参照切れを検査         |
+| `pnpm images:size`             | 画像の width・height を実寸と照合（`--write` で記入・修正）      |
+| `pnpm data:status`             | 状態ごとの件数と要対応の項目（再確認が必要な実用情報など）を表示 |
+| `pnpm test`                    | テスト                                                           |
+| `pnpm typecheck` / `pnpm lint` | 型チェック / Lint                                                |
 
 ### ディレクトリ
 
@@ -115,6 +117,7 @@ levart（travel の逆読み）は、海外メディアや旅行者の体験、�
 | `lib/data/`         | スキーマ、読み込み、バリデーション、公開条件、表示用データの組み立て |
 | `components/`       | UI コンポーネント（`elements/` 汎用、`sections/` ドメイン別）        |
 | `app/`              | ページ（App Router）                                                 |
+| `scripts/`          | データ検証・リンク検査・画像サイズ照合・状態レポートのコマンド       |
 | `styles/`           | デザイントークンとグローバルスタイル                                 |
 
 サイトの絶対URLは環境変数 `NEXT_PUBLIC_SITE_URL` で上書きできる。未指定の場合、本番ビルドでは `https://levart.reload.co.jp`、開発時は `http://localhost:3000` を使用する。

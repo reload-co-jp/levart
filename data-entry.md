@@ -178,7 +178,15 @@ levart の本番データ（`data/` と `content/articles/`）を登録・更新
 
 - 画像ファイルは `public/images/` に置き、`file.path` は `/images/` から始めます。外部 URL は使えません。
 - ローカルに置いたこと自体は利用許諾を意味しません。利用許諾・ライセンスを確認してから `rightsStatus: "cleared"` にします。
-- `width`・`height` は画像ファイルの実寸（ピクセル）です。macOS では `sips -g pixelWidth -g pixelHeight ファイル名`、ImageMagick がある環境では `identify ファイル名` で確認できます。
+- `width`・`height` は画像ファイルの実寸（ピクセル）です。手で調べる必要はありません。`null` のまま登録し、次のコマンドで画像ファイルから読み取って書き込みます（PNG・JPEG・GIF・WebP に対応。JPEG は EXIF の回転情報を反映した表示上の縦横を記録します）。
+
+```bash
+pnpm images:size --write
+```
+
+- 引数なしの `pnpm images:size` は確認だけを行い、未設定・不一致・読み取れないファイルがあれば終了コード 1 で終わります。
+- 記録した値が実寸と異なる場合、`pnpm validate:data` もエラーにします。画像を差し替えたときは `--write` で更新してください。
+- 対応形式以外（AVIF など）は自動で読み取れないため、実寸を手で記入します。
 - `alt` は「何が写っているか」を具体的に書きます。
 
 ### 4.6 Article
@@ -190,10 +198,22 @@ levart の本番データ（`data/` と `content/articles/`）を登録・更新
 
 ## 5. 公開する
 
-1. 「編集ガイドライン」の公開前チェックリストを確認します。
-2. Source・ReviewEvidence・SpotFact・Image の `reviewStatus` を `approved` にします（確認日 `checkedAt` も記録）。
-3. Spot・Article・Route の `publicationStatus` を `published` にします。
-4. 次のコマンドで検証します。
+1. 次のコマンドで現在の状態と要対応の項目を確認します。データは変更しません。
+
+```bash
+pnpm data:status
+```
+
+- 状態ごとの件数（実用情報は表示上の状態：current・needsRecheck・unverified・notYetValid・expired）
+- 再確認が必要・期限切れの実用情報
+- 出典が未承認のため表示されない体験の記述
+- Spot の不足項目（概要、承認済みの体験の記述、表示できるカバー画像）
+- 参照されている未確認の出典、商業的関係が未記入の記事
+
+2. 「編集ガイドライン」の公開前チェックリストを確認します。
+3. Source・ReviewEvidence・SpotFact・Image の `reviewStatus` を `approved` にします（確認日 `checkedAt` も記録）。
+4. Spot・Article・Route の `publicationStatus` を `published` にします。
+5. 次のコマンドで検証します。
 
 ```bash
 pnpm validate:data
@@ -206,7 +226,7 @@ pnpm build
 - `validate:data` はスキーマ、参照整合性、公開条件に関わるルールを検査します。エラーがあるとビルドも失敗します。警告は公開されない参照などを知らせるもので、内容を確認してください。
 - `build` は検証のあと静的書き出しを行い、内部リンク・画像の参照切れを検査します。
 
-5. プルリクエストを作成し、レビュー後に main へマージすると GitHub Pages に公開されます。
+6. プルリクエストを作成し、レビュー後に main へマージすると GitHub Pages に公開されます。
 
 ## 6. 公開されない主な理由
 

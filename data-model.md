@@ -288,7 +288,7 @@ Theme マスターは空で開始する。追加例:「日本の原風景を訪�
 | reviewStatus         | 編集・検証状態                                                                |
 | checkedAt            | 確認日                                                                        |
 
-- `width`・`height` は画像ファイルの実寸（ピクセル）を記録する。表示時はこの縦横比で領域を確保し、読み込み時のレイアウトのずれ（CLS）を防ぐ。未設定の場合は 3:2 の領域を確保して表示する。
+- `width`・`height` は画像ファイルの実寸（ピクセル）を記録する。表示時はこの縦横比で領域を確保し、読み込み時のレイアウトのずれ（CLS）を防ぐ。未設定の場合は 3:2 の領域を確保して表示する。値は `pnpm images:size --write` で画像ファイルから記入できる。
 - `alt` には画像の内容を説明する代替テキストを記述する（`approved` では必須）。クレジットや「画像」などの語だけにしない。
 - 初期実装では `public/images/` 配下に配置した画像のみを許可する。外部URLからの画像表示・ホットリンクは行わない。
 - ローカルに配置したこと自体は利用許諾を意味しない。権利関係が確認できない画像（`rightsStatus` が `cleared` 以外）は公開しない。
@@ -434,6 +434,7 @@ commercialDisclosure: null
 - `cleared` の Image に `license` または `creditText` がない
 - Image の `file.path` が `/images/` 配下でない
 - Image の `width` と `height` の一方だけが指定されている
+- Image の `width`・`height` が画像ファイルの実寸と異なる（`pnpm validate:data` で読み取れる形式の場合）
 - `approved` の Image の `alt` が空
 - 公開する Spot に `overview` がない
 - Spot の `background.sourceIds` が存在しない Source を参照している
