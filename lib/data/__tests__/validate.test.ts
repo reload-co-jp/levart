@@ -113,6 +113,21 @@ describe("validateDataset", () => {
     expect(errors.map((e) => e.id)).toEqual(["fx-img-unconfirmed"])
   })
 
+  it("checks recorded image sizes against the files when asked", () => {
+    const sizeOf = (width: number, height: number) => () => ({ width, height })
+    const check = (size: () => { width: number; height: number } | null) =>
+      validateDataset(loadFixtures(), {
+        production: false,
+        localImageSize: size,
+      }).errors.map((e) => e.message)
+
+    expect(check(sizeOf(1200, 800))).toEqual([])
+    expect(check(() => null)).toEqual([])
+    expect(check(sizeOf(800, 1200))).toEqual([
+      expect.stringContaining("（1200×800）が画像ファイルの実寸（800×1200）"),
+    ])
+  })
+
   it("keeps one fact per spot and type, except other", () => {
     const ds = loadFixtures()
     ds.spotFacts[1].factType = "openingHours"

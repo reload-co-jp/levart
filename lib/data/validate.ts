@@ -20,6 +20,13 @@ export type ValidateOptions = {
   production: boolean
   /** When given, local image files must exist (checked by validate:data). */
   localImageExists?: (publicPath: string) => boolean
+  /**
+   * When given, recorded width/height must match the file. Returns null
+   * when the file is missing or its format cannot be read.
+   */
+  localImageSize?: (
+    publicPath: string
+  ) => { width: number; height: number } | null
 }
 
 export const formatIssue = (issue: ValidationIssue) =>
@@ -31,7 +38,7 @@ export const formatIssue = (issue: ValidationIssue) =>
  */
 export const validateDataset = (
   ds: Dataset,
-  { production, localImageExists }: ValidateOptions
+  { production, localImageExists, localImageSize }: ValidateOptions
 ): ValidationResult => {
   const errors: ValidationIssue[] = []
   const warnings: ValidationIssue[] = []
@@ -246,7 +253,7 @@ export const validateDataset = (
       warn(
         "images",
         image.id,
-        "width・height が未設定です（表示時にレイアウトがずれる場合があります）"
+        "width・height が未設定です（表示時にレイアウトがずれる場合があります。pnpm images:size --write で設定できます）"
       )
     }
     if (localImageExists && !localImageExists(image.file.path)) {
@@ -254,6 +261,19 @@ export const validateDataset = (
         "images",
         image.id,
         `画像ファイル public${image.file.path} がありません`
+      )
+    }
+    const actual = localImageSize?.(image.file.path) ?? null
+    if (
+      actual &&
+      image.width !== null &&
+      image.height !== null &&
+      (actual.width !== image.width || actual.height !== image.height)
+    ) {
+      error(
+        "images",
+        image.id,
+        `width・height（${image.width}×${image.height}）が画像ファイルの実寸（${actual.width}×${actual.height}）と異なります（pnpm images:size --write で修正できます）`
       )
     }
     if (image.reviewStatus === "approved" && image.checkedAt === null) {

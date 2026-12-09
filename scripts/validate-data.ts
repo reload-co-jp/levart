@@ -2,10 +2,9 @@
  * Validates production data (data/ and content/articles/).
  * Exits with code 1 on any error. Run by `pnpm build` before `next build`.
  */
-import fs from "node:fs"
-import path from "node:path"
 import { checkArticleBodies } from "../lib/data/mdx"
 import { DataLoadError, loadDataset } from "../lib/data/load"
+import { localImageExists, readLocalImageSize } from "../lib/data/local-image"
 import { PRODUCTION_LOCATION } from "../lib/data/production"
 import { formatIssue, validateDataset } from "../lib/data/validate"
 
@@ -23,8 +22,8 @@ const main = async () => {
 
   const { errors, warnings } = validateDataset(dataset, {
     production: true,
-    localImageExists: (publicPath) =>
-      fs.existsSync(path.join(process.cwd(), "public", publicPath)),
+    localImageExists: (publicPath) => localImageExists(publicPath),
+    localImageSize: (publicPath) => readLocalImageSize(publicPath),
   })
   const mdxErrors = await checkArticleBodies(dataset.articles)
 
