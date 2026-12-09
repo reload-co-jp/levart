@@ -430,5 +430,50 @@
     "parentId": "area-japan",
     "description": null,
     "sortOrder": 47
+  },
+  {
+    "id": "area-nachikatsuura",
+    "slug": "nachikatsuura",
+    "name": "那智勝浦町",
+    "areaType": "municipality",
+    "parentId": "area-wakayama",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-koya",
+    "slug": "koya",
+    "name": "高野町",
+    "areaType": "municipality",
+    "parentId": "area-wakayama",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-shiojiri",
+    "slug": "shiojiri",
+    "name": "塩尻市",
+    "areaType": "municipality",
+    "parentId": "area-nagano",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-nagiso",
+    "slug": "nagiso",
+    "name": "南木曽町",
+    "areaType": "municipality",
+    "parentId": "area-nagano",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-miyoshi-tokushima",
+    "slug": "miyoshi-tokushima",
+    "name": "三好市",
+    "areaType": "municipality",
+    "parentId": "area-tokushima",
+    "description": null,
+    "sortOrder": 0
   }
 ]
