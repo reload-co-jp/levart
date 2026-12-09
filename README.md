@@ -88,7 +88,7 @@ levart（travel の逆読み）は、海外メディアや旅行者の体験、�
 ### 技術スタック
 
 - Next.js（App Router、静的書き出し）/ React / TypeScript
-- スタイリング: vanilla-extract（`*.css.ts`）。フォントは Web フォントを使わず OS 標準フォントのスタックを使用
+- スタイリング: vanilla-extract（`*.css.ts`）。フォントは丸ゴシック系の Web フォント「Kiwi Maru」（`next/font/google` でビルド時に取り込み、自己ホスト）を使用し、OS 標準フォントをフォールバックに指定
 - データ: リポジトリ内の JSON（`data/`）と MDX（`content/articles/`）。zod でスキーマを検証
 - テスト: Vitest / Testing Library
 - 公開: GitHub Pages（本番ドメイン `https://levart.reload.co.jp`、ルート直下で公開）
