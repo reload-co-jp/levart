@@ -56,7 +56,11 @@ const Page = async ({ params }: Props) => {
       />
       {view.articles.length > 0 && (
         <Section id="articles" title="記事">
-          <ArticleList articles={view.articles} images={pub.images} />
+          <ArticleList
+            previewOnlyIds={pub.preview?.previewOnlyIds}
+            articles={view.articles}
+            images={pub.images}
+          />
         </Section>
       )}
       {items.length > 0 && (
@@ -66,7 +70,10 @@ const Page = async ({ params }: Props) => {
       )}
       {view.routes.length > 0 && (
         <Section id="routes" title="ルート">
-          <RouteList routes={view.routes} />
+          <RouteList
+            previewOnlyIds={pub.preview?.previewOnlyIds}
+            routes={view.routes}
+          />
         </Section>
       )}
     </div>

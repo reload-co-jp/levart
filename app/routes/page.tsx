@@ -12,12 +12,16 @@ export const metadata: Metadata = {
 }
 
 const Page = () => {
-  const { routes } = getPublicDataset()
+  const { routes, preview } = getPublicDataset()
   return (
     <div className={page.container}>
       <PageHeader title="ルート" />
       {routes.length > 0 ? (
-        <RouteList routes={routes} headingLevel="h2" />
+        <RouteList
+          routes={routes}
+          headingLevel="h2"
+          previewOnlyIds={preview?.previewOnlyIds}
+        />
       ) : (
         <p className={page.note}>現在、公開中のルートはありません。</p>
       )}

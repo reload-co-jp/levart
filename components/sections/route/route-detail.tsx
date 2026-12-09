@@ -15,7 +15,7 @@ export const RouteDetail: FC<{ view: RouteView }> = ({ view }) => {
   const { route, stops } = view
   return (
     <article className={page.container}>
-      {view.previewOnly && (
+      {view.previewOnlyIds.has(route.id) && (
         <p>
           <PreviewPending label="未公開" action="publishRoute" id={route.id}>
             公開する
@@ -41,6 +41,15 @@ export const RouteDetail: FC<{ view: RouteView }> = ({ view }) => {
                   {i + 1}
                 </span>
                 <h3 className={list.title}>
+                  {view.previewOnlyIds.has(st.spot.id) && (
+                    <PreviewPending
+                      label="未公開"
+                      action="publishSpot"
+                      id={st.spot.id}
+                    >
+                      公開する
+                    </PreviewPending>
+                  )}
                   <Link href={paths.spot(st.spot.slug)} className={list.link}>
                     {st.spot.name}
                   </Link>

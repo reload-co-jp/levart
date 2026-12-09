@@ -6,7 +6,6 @@ import {
   articlesInArea,
   articlesWithTheme,
   areasWithContent,
-  isPreviewOnly,
   spotsInArea,
   spotsWithTheme,
   themesWithContent,
@@ -123,7 +122,7 @@ export const buildArticleView = (pub: PublicDataset, slug: string) => {
   const themeIds = themePageIds(pub)
   return {
     article,
-    previewOnly: isPreviewOnly(pub, article.id),
+    previewOnlyIds: pub.preview?.previewOnlyIds ?? new Set<string>(),
     coverImage: imageById(pub, article.coverImageId),
     spotRefs: article.spotRefs.map((ref) => ({
       ...ref,
@@ -153,7 +152,7 @@ export const buildRouteView = (pub: PublicDataset, slug: string) => {
   const themeIds = themePageIds(pub)
   return {
     route,
-    previewOnly: isPreviewOnly(pub, route.id),
+    previewOnlyIds: pub.preview?.previewOnlyIds ?? new Set<string>(),
     stops: [...route.stops]
       .sort((a, b) => a.order - b.order)
       .map((stop) => ({ ...stop, spot: spotsById.get(stop.spotId)! })),

@@ -36,7 +36,7 @@ export const ArticleDetail: FC<{ view: ArticleView; body: ReactNode }> = ({
     : null
   return (
     <article className={page.container}>
-      {view.previewOnly && (
+      {view.previewOnlyIds.has(article.id) && (
         <p>
           <PreviewPending
             label="未公開"
@@ -80,6 +80,7 @@ export const ArticleDetail: FC<{ view: ArticleView; body: ReactNode }> = ({
       {view.spotRefs.length > 0 && (
         <Section id="spots" title="この記事のスポット">
           <SpotLinkList
+            previewOnlyIds={view.previewOnlyIds}
             spots={view.spotRefs.map((r) => ({
               spot: r.spot,
               note: roleLabel[r.role],
@@ -93,6 +94,15 @@ export const ArticleDetail: FC<{ view: ArticleView; body: ReactNode }> = ({
           <ol className={spot.sourceList}>
             {view.sources.map((source) => (
               <li key={source.id}>
+                {view.previewOnlyIds.has(source.id) && (
+                  <PreviewPending
+                    label="未確認の出典"
+                    action="approveSource"
+                    id={source.id}
+                  >
+                    確認済みにする
+                  </PreviewPending>
+                )}
                 <SourceLink source={source} />（{source.platform}
                 {source.checkedAt && `、確認 ${formatDate(source.checkedAt)}`}）
               </li>

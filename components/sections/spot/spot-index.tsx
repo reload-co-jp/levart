@@ -2,7 +2,7 @@ import Link from "next/link"
 import { StoredImage } from "@/components/elements/stored-image"
 import { FC } from "react"
 import * as page from "@/components/elements/page.css"
-import { PreviewBadge } from "@/components/elements/preview-badge"
+import { PreviewPending } from "@/components/elements/preview-action"
 import type { listSpotSummaries } from "@/lib/data/spot-view"
 import { paths } from "@/lib/routing"
 import * as s from "./spot-index.css"
@@ -28,7 +28,15 @@ export const SpotIndex: FC<{ items: Item[]; headingLevel?: "h2" | "h3" }> = ({
           <div className={s.text}>
             <p className={s.area}>{areaPath.map((a) => a.name).join(" / ")}</p>
             <H className={s.name}>
-              {previewOnly && <PreviewBadge>未公開</PreviewBadge>}
+              {previewOnly && (
+                <PreviewPending
+                  label="未公開"
+                  action="publishSpot"
+                  id={spot.id}
+                >
+                  公開する
+                </PreviewPending>
+              )}
               <Link href={paths.spot(spot.slug)} className={s.link}>
                 {spot.name}
               </Link>

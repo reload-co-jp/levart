@@ -185,13 +185,16 @@ export const SpotDetail: FC<{ view: SpotView }> = ({ view }) => {
 
       {view.articles.length > 0 && (
         <Section id="articles" title="この場所を扱う記事">
-          <ArticleList articles={view.articles} />
+          <ArticleList
+            articles={view.articles}
+            previewOnlyIds={previewOnlyIds}
+          />
         </Section>
       )}
 
       {view.routes.length > 0 && (
         <Section id="routes" title="この場所を含むルート">
-          <RouteList routes={view.routes} />
+          <RouteList routes={view.routes} previewOnlyIds={previewOnlyIds} />
         </Section>
       )}
 
@@ -204,6 +207,7 @@ export const SpotDetail: FC<{ view: SpotView }> = ({ view }) => {
               title={`${spot.name}と周辺スポットの位置関係`}
             />
             <SpotLinkList
+              previewOnlyIds={previewOnlyIds}
               spots={view.nearby.map((n) => ({
                 spot: n.spot,
                 note: `直線距離 約${n.distanceKm < 1 ? n.distanceKm.toFixed(1) : Math.round(n.distanceKm)}km`,

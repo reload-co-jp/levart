@@ -64,7 +64,11 @@ const Page: FC = () => {
         <div className={page.container}>
           {home.articles.length > 0 && (
             <Section id="home-articles" title="新しい記事">
-              <ArticleList articles={home.articles} images={pub.images} />
+              <ArticleList
+                previewOnlyIds={pub.preview?.previewOnlyIds}
+                articles={home.articles}
+                images={pub.images}
+              />
               <More href={paths.articles()}>記事一覧へ</More>
             </Section>
           )}
@@ -89,7 +93,10 @@ const Page: FC = () => {
           )}
           {home.routes.length > 0 && (
             <Section id="home-routes" title="ルート">
-              <RouteList routes={home.routes} />
+              <RouteList
+                previewOnlyIds={pub.preview?.previewOnlyIds}
+                routes={home.routes}
+              />
             </Section>
           )}
         </div>

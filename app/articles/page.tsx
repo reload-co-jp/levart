@@ -23,6 +23,7 @@ const Page = () => {
         <ArticleList
           articles={articles}
           images={pub.images}
+          previewOnlyIds={pub.preview?.previewOnlyIds}
           headingLevel="h2"
         />
       ) : (
