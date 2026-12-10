@@ -933,5 +933,22 @@
     "spotMatchConfidence": "high",
     "reviewStatus": "unreviewed",
     "checkedAt": null
+  },
+  {
+    "id": "ev-gyubadoji-1",
+    "sourceId": "src-4travel-gyuba-tomochan",
+    "spotId": "spot-gyubadoji",
+    "firsthandStatus": "firsthand",
+    "experienceType": "visit",
+    "experienceContext": "車の旅の途中、道の駅に止めて古道を歩く。紅葉の時期",
+    "aspectTagIds": ["walkability", "natureConnection", "historyMyth"],
+    "sentiment": "positive",
+    "evidenceSummary": "道の駅に車を止め、牛馬童子まで熊野古道を歩くことにしたと記述。紅葉がきれいで、紅葉のトンネルや樹木の間の細い古道を通ったとしている。牛馬童子と役行者の石像は高さ50cm程度で、牛と馬の背に乗るのは花山法皇といわれると説明している。その後、近露の集落と近露王子を訪れている。",
+    "expectationGap": null,
+    "caveats": null,
+    "effortReward": null,
+    "spotMatchConfidence": "high",
+    "reviewStatus": "unreviewed",
+    "checkedAt": null
   }
 ]

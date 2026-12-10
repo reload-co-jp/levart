@@ -1272,5 +1272,18 @@
     "needsRecheck": false,
     "reviewStatus": "unreviewed",
     "notes": "2026-12-10 取得。藤村記念館公式サイトの料金表。団体料金の区分（人数）は表から読み取れなかった。"
+  },
+  {
+    "id": "fact-gyubadoji-access",
+    "spotId": "spot-gyubadoji",
+    "factType": "access",
+    "value": "最寄りの道の駅「熊野古道中辺路 牛馬童子ふれあいパーキング」（田辺市中辺路町近露2474-1）から熊野古道を歩いて向かう。道の駅は阪和自動車道 南紀田辺ICから約33km、車で約50分。",
+    "sourceUrl": "https://www.pref.wakayama.lg.jp/prefg/070300/syokuiku1/tyokubaijyojyouhou/gyumadousi.html",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。道の駅の住所とアクセスは和歌山県のページ。道の駅から歩いた点はフォートラベルの旅行記。道の駅から像までの所要時間は未確認。"
   }
 ]

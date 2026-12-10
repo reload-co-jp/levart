@@ -1114,5 +1114,26 @@
     "publicationStatus": "draft",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-gyubadoji",
+    "slug": "gyuba-doji",
+    "name": "牛馬童子像",
+    "alternateNames": ["牛馬童子"],
+    "summary": "熊野古道中辺路の箸折峠近くに立つ、高さ50cmほどの小さな石像。牛と馬にまたがる姿で、花山法皇の旅姿を模したといわれる。",
+    "overview": "和歌山県の広報誌によると、熊野古道にひっそりと立つ高さわずか50cmの像で、花山法皇の旅姿を模しているといわれる。所在地は田辺市中辺路町近露の山中。\n\n近くに道の駅「熊野古道中辺路 牛馬童子ふれあいパーキング」があり、確認した旅行記の筆者はここに車を止めて古道を歩いて像まで行っている。",
+    "editorialPerspective": "確認した旅行記の筆者は、紅葉の時期に道の駅から細い古道を歩き、牛馬童子と役行者の石像を見たあと、近露の集落を経て近露王子まで足を延ばしている。\n\n小さな像そのものより、像に会うためにわずかな区間だけでも古道を歩くことに意味がある。車で中辺路を通るなら、ここで一度降りて自分の足で峠を越えてみたい。",
+    "background": null,
+    "spotType": "other",
+    "genreIds": ["genre-history-culture-folklore", "genre-experience-activity"],
+    "themeIds": [],
+    "areaId": "area-tanabe",
+    "address": null,
+    "location": null,
+    "officialUrl": null,
+    "coverImageId": null,
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
   }
 ]
