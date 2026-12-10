@@ -906,7 +906,7 @@
     "address": null,
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-fudarakusanji-1",
     "publicationStatus": "draft",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
@@ -930,7 +930,7 @@
     "address": null,
     "location": null,
     "officialUrl": "https://www.koyasan.or.jp/meguru/",
-    "coverImageId": null,
+    "coverImageId": "img-nyonindo-1",
     "publicationStatus": "draft",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
