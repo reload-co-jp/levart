@@ -1,7 +1,10 @@
 [
   {
     "id": "img-daimonzaka-1",
-    "file": { "storage": "local", "path": "/images/daimonzaka-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/daimonzaka-1.jpg"
+    },
     "alt": "木々に覆われた中を上っていく大門坂の石畳と石段",
     "width": 1600,
     "height": 1200,
@@ -19,7 +22,10 @@
   },
   {
     "id": "img-daimonzaka-2",
-    "file": { "storage": "local", "path": "/images/daimonzaka-2.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/daimonzaka-2.jpg"
+    },
     "alt": "杉の大木の根元を通って続く大門坂の石段",
     "width": 1200,
     "height": 1600,
@@ -37,7 +43,10 @@
   },
   {
     "id": "img-okunoin-1",
-    "file": { "storage": "local", "path": "/images/okunoin-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/okunoin-1.jpg"
+    },
     "alt": "杉木立の中にある、苔むした石の欄干の小さな橋（高野山奥之院）",
     "width": 1600,
     "height": 1063,
@@ -55,7 +64,10 @@
   },
   {
     "id": "img-okunoin-2",
-    "file": { "storage": "local", "path": "/images/okunoin-2.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/okunoin-2.jpg"
+    },
     "alt": "赤い前掛けを着けた多数の地蔵と小さな供養塔が段状に積まれた奥之院の一角",
     "width": 1600,
     "height": 1063,
@@ -73,7 +85,10 @@
   },
   {
     "id": "img-naraijuku-1",
-    "file": { "storage": "local", "path": "/images/naraijuku-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/naraijuku-1.jpg"
+    },
     "alt": "紅葉した山を背に、木造2階建ての町家が両側に続く奈良井宿の通り",
     "width": 1600,
     "height": 1067,
@@ -91,7 +106,10 @@
   },
   {
     "id": "img-naraijuku-2",
-    "file": { "storage": "local", "path": "/images/naraijuku-2.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/naraijuku-2.jpg"
+    },
     "alt": "緑の山を背に、木造の町家が両側に並ぶ夏の奈良井宿の通り",
     "width": 1600,
     "height": 1067,
@@ -109,7 +127,10 @@
   },
   {
     "id": "img-tsumagojuku-1",
-    "file": { "storage": "local", "path": "/images/tsumagojuku-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/tsumagojuku-1.jpg"
+    },
     "alt": "白壁と木造の建物が並ぶ妻籠宿中心部の中山道。坂の上に向かって見た通り",
     "width": 1600,
     "height": 1064,
@@ -127,7 +148,10 @@
   },
   {
     "id": "img-tsumagojuku-2",
-    "file": { "storage": "local", "path": "/images/tsumagojuku-2.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/tsumagojuku-2.jpg"
+    },
     "alt": "妻籠宿と馬籠宿の間にある、木造の古い茶屋の建物と土の道",
     "width": 1600,
     "height": 983,
@@ -145,7 +169,10 @@
   },
   {
     "id": "img-nakasendo-1",
-    "file": { "storage": "local", "path": "/images/nakasendo-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/nakasendo-1.jpg"
+    },
     "alt": "杉林の中を続く、石が敷かれた中山道の山道",
     "width": 1064,
     "height": 1600,
@@ -163,7 +190,10 @@
   },
   {
     "id": "img-iya-kazurabashi-1",
-    "file": { "storage": "local", "path": "/images/iya-kazurabashi-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/iya-kazurabashi-1.jpg"
+    },
     "alt": "新緑の渓谷に架かる祖谷のかずら橋を上流側の高い位置から見下ろした景色",
     "width": 1600,
     "height": 1063,
@@ -181,7 +211,10 @@
   },
   {
     "id": "img-iya-kazurabashi-2",
-    "file": { "storage": "local", "path": "/images/iya-kazurabashi-2.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/iya-kazurabashi-2.jpg"
+    },
     "alt": "かずら橋の足元。編まれたかずらと板の隙間から、下を流れる川が見える",
     "width": 1600,
     "height": 1063,
@@ -199,7 +232,10 @@
   },
   {
     "id": "img-magomejuku-1",
-    "file": { "storage": "local", "path": "/images/magomejuku-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/magomejuku-1.jpg"
+    },
     "alt": "桜の咲く春、石畳の坂道に沿って土産物店や木造の建物が並ぶ馬籠宿",
     "width": 1600,
     "height": 1200,
@@ -217,7 +253,10 @@
   },
   {
     "id": "img-magomejuku-2",
-    "file": { "storage": "local", "path": "/images/magomejuku-2.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/magomejuku-2.jpg"
+    },
     "alt": "新緑の木々の間を上っていく馬籠宿の石畳の坂道と、両側に並ぶ店",
     "width": 960,
     "height": 640,
@@ -277,7 +316,10 @@
   },
   {
     "id": "img-nachinotaki-1",
-    "file": { "storage": "local", "path": "/images/nachinotaki-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/nachinotaki-1.jpg"
+    },
     "alt": "森に囲まれた岩壁を一筋に落ちる那智の滝。飛瀧神社の参道付近から見上げた景色",
     "width": 1600,
     "height": 1200,
@@ -295,7 +337,10 @@
   },
   {
     "id": "img-nachinotaki-2",
-    "file": { "storage": "local", "path": "/images/nachinotaki-2.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/nachinotaki-2.jpg"
+    },
     "alt": "那智の滝と、手前の森の中に見える朱塗りの建物",
     "width": 1600,
     "height": 1200,
@@ -313,7 +358,10 @@
   },
   {
     "id": "img-ochiai-1",
-    "file": { "storage": "local", "path": "/images/ochiai-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/ochiai-1.jpg"
+    },
     "alt": "山の斜面に段々に家と畑が広がる落合集落。秋の木々の色づきが見える",
     "width": 1600,
     "height": 1067,
@@ -331,7 +379,10 @@
   },
   {
     "id": "img-oboke-1",
-    "file": { "storage": "local", "path": "/images/oboke-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/oboke-1.jpg"
+    },
     "alt": "切り立った白い岩壁の間を流れる緑色の吉野川と、遊覧船の乗り場から出る船",
     "width": 1600,
     "height": 1200,
@@ -349,7 +400,10 @@
   },
   {
     "id": "img-danjogaran-1",
-    "file": { "storage": "local", "path": "/images/danjogaran-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/danjogaran-1.jpg"
+    },
     "alt": "朱色の2層の根本大塔と、前に立つ灯籠",
     "width": 1600,
     "height": 1067,
@@ -367,7 +421,10 @@
   },
   {
     "id": "img-kumanohongutaisha-1",
-    "file": { "storage": "local", "path": "/images/kumanohongutaisha-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/kumanohongutaisha-1.jpg"
+    },
     "alt": "森を背に並ぶ熊野本宮大社の社殿と瑞垣",
     "width": 1600,
     "height": 1053,
@@ -385,7 +442,10 @@
   },
   {
     "id": "img-oyunohara-1",
-    "file": { "storage": "local", "path": "/images/oyunohara-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/oyunohara-1.jpg"
+    },
     "alt": "冬枯れの田の向こうに立つ大斎原の大鳥居と周囲の山並み",
     "width": 1600,
     "height": 1200,
@@ -403,7 +463,10 @@
   },
   {
     "id": "img-seigantoji-1",
-    "file": { "storage": "local", "path": "/images/seigantoji-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/seigantoji-1.jpg"
+    },
     "alt": "緑の山を背にした朱色の三重塔と、その右奥に落ちる那智の滝",
     "width": 1600,
     "height": 1080,
@@ -421,7 +484,10 @@
   },
   {
     "id": "img-kumanonachitaisha-1",
-    "file": { "storage": "local", "path": "/images/kumanonachitaisha-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/kumanonachitaisha-1.jpg"
+    },
     "alt": "石段の上に建つ熊野那智大社の朱塗りの門と、両脇の石灯籠",
     "width": 1600,
     "height": 1200,
@@ -439,7 +505,10 @@
   },
   {
     "id": "img-tsurugisan-1",
-    "file": { "storage": "local", "path": "/images/tsurugisan-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/tsurugisan-1.jpg"
+    },
     "alt": "剣山の山頂部。笹原の中に木道が延び、奥の高まりにアンテナが見える",
     "width": 1600,
     "height": 1199,
@@ -457,7 +526,10 @@
   },
   {
     "id": "img-tsurugisan-2",
-    "file": { "storage": "local", "path": "/images/tsurugisan-2.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/tsurugisan-2.jpg"
+    },
     "alt": "剣山から望む次郎笈。笹に覆われた稜線が山頂へ続く",
     "width": 1600,
     "height": 1200,
@@ -475,7 +547,10 @@
   },
   {
     "id": "img-nezamenotoko-1",
-    "file": { "storage": "local", "path": "/images/nezamenotoko-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/nezamenotoko-1.jpg"
+    },
     "alt": "木曽川の緑がかった水面と、角ばった白い岩が連なる寝覚の床",
     "width": 1600,
     "height": 1067,
@@ -493,7 +568,10 @@
   },
   {
     "id": "img-nezamenotoko-2",
-    "file": { "storage": "local", "path": "/images/nezamenotoko-2.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/nezamenotoko-2.jpg"
+    },
     "alt": "縦に割れ目の入った白い岩の間を流れる木曽川",
     "width": 1600,
     "height": 1095,
@@ -511,7 +589,10 @@
   },
   {
     "id": "img-tsuboyu-1",
-    "file": { "storage": "local", "path": "/images/tsuboyu-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/tsuboyu-1.jpg"
+    },
     "alt": "岩に囲まれた小さな湯船に青白い湯が張られたつぼ湯の内部",
     "width": 1600,
     "height": 1200,
@@ -529,7 +610,10 @@
   },
   {
     "id": "img-kamikurajinja-1",
-    "file": { "storage": "local", "path": "/images/kamikurajinja-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/kamikurajinja-1.jpg"
+    },
     "alt": "巨大なゴトビキ岩の下、石垣の上に建つ朱塗りの神倉神社の社殿",
     "width": 1600,
     "height": 1064,
@@ -547,7 +631,10 @@
   },
   {
     "id": "img-kamikurajinja-2",
-    "file": { "storage": "local", "path": "/images/kamikurajinja-2.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/kamikurajinja-2.jpg"
+    },
     "alt": "朱塗りの鳥居の先に、自然石を積んだ急な石段が続く神倉神社の参道",
     "width": 960,
     "height": 1280,
@@ -586,7 +673,10 @@
   },
   {
     "id": "img-kongobuji-1",
-    "file": { "storage": "local", "path": "/images/kongobuji-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/kongobuji-1.jpg"
+    },
     "alt": "大きな屋根が重なる金剛峯寺の主殿と、手前の広い前庭",
     "width": 1600,
     "height": 988,
@@ -604,7 +694,10 @@
   },
   {
     "id": "img-kongobuji-2",
-    "file": { "storage": "local", "path": "/images/kongobuji-2.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/kongobuji-2.jpg"
+    },
     "alt": "白砂の上に大小の岩を配した蟠龍庭。奥に紅葉した木々が見える",
     "width": 1600,
     "height": 1067,
@@ -622,7 +715,10 @@
   },
   {
     "id": "img-takijirioji-1",
-    "file": { "storage": "local", "path": "/images/takijirioji-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/takijirioji-1.jpg"
+    },
     "alt": "木立の中に建つ滝尻王子の小さな社殿と石段",
     "width": 960,
     "height": 720,
@@ -640,7 +736,10 @@
   },
   {
     "id": "img-takijirioji-2",
-    "file": { "storage": "local", "path": "/images/takijirioji-2.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/takijirioji-2.jpg"
+    },
     "alt": "杉林の中を続く熊野古道中辺路の山道",
     "width": 1600,
     "height": 1200,
@@ -658,7 +757,10 @@
   },
   {
     "id": "img-tsugizakuraoji-1",
-    "file": { "storage": "local", "path": "/images/tsugizakuraoji-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/tsugizakuraoji-1.jpg"
+    },
     "alt": "巨大な杉の幹の間に立つ継桜王子の木の鳥居と石段",
     "width": 960,
     "height": 720,
@@ -676,7 +778,10 @@
   },
   {
     "id": "img-tsugizakuraoji-2",
-    "file": { "storage": "local", "path": "/images/tsugizakuraoji-2.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/tsugizakuraoji-2.jpg"
+    },
     "alt": "石積みの壁の下に水がたまる野中の清水",
     "width": 1600,
     "height": 1200,
@@ -694,7 +799,10 @@
   },
   {
     "id": "img-hosshinmonoji-1",
-    "file": { "storage": "local", "path": "/images/hosshinmonoji-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/hosshinmonoji-1.jpg"
+    },
     "alt": "森の中に建つ朱塗りの発心門王子の社殿",
     "width": 960,
     "height": 720,
@@ -712,7 +820,10 @@
   },
   {
     "id": "img-yunomineonsen-1",
-    "file": { "storage": "local", "path": "/images/yunomineonsen-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/yunomineonsen-1.jpg"
+    },
     "alt": "谷川沿いに宿が並び、湯気が立ちのぼる湯の峰温泉の温泉街",
     "width": 1600,
     "height": 1200,
@@ -730,7 +841,10 @@
   },
   {
     "id": "img-kawayuonsen-1",
-    "file": { "storage": "local", "path": "/images/kawayuonsen-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/kawayuonsen-1.jpg"
+    },
     "alt": "川湯温泉の河原につくられた石組みの湯だまりと、湯気の上がる大塔川",
     "width": 1600,
     "height": 1200,
@@ -748,7 +862,10 @@
   },
   {
     "id": "img-akasawa-1",
-    "file": { "storage": "local", "path": "/images/akasawa-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/akasawa-1.jpg"
+    },
     "alt": "まっすぐに伸びる木々の間に下草が茂る赤沢自然休養林の森",
     "width": 1600,
     "height": 1064,
@@ -766,7 +883,10 @@
   },
   {
     "id": "img-akasawa-2",
-    "file": { "storage": "local", "path": "/images/akasawa-2.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/akasawa-2.jpg"
+    },
     "alt": "赤沢森林鉄道の小型ディーゼル機関車",
     "width": 1600,
     "height": 1200,
@@ -784,7 +904,10 @@
   },
   {
     "id": "img-fukushimasekisho-1",
-    "file": { "storage": "local", "path": "/images/fukushimasekisho-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/fukushimasekisho-1.jpg"
+    },
     "alt": "松の木の奥に建つ、白壁と板張りの福島関所の建物",
     "width": 1600,
     "height": 1064,
@@ -802,7 +925,10 @@
   },
   {
     "id": "img-fukushimasekisho-2",
-    "file": { "storage": "local", "path": "/images/fukushimasekisho-2.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/fukushimasekisho-2.jpg"
+    },
     "alt": "畳敷きの番所の内部。壁際に道具が並び、壁に大きな図が掛けられている",
     "width": 1600,
     "height": 1064,
@@ -820,7 +946,10 @@
   },
   {
     "id": "img-yamamuradaikan-1",
-    "file": { "storage": "local", "path": "/images/yamamuradaikan-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/yamamuradaikan-1.jpg"
+    },
     "alt": "石段の上に門と塀を構えた山村代官屋敷の入口",
     "width": 1600,
     "height": 1200,
@@ -838,7 +967,10 @@
   },
   {
     "id": "img-yamamuradaikan-2",
-    "file": { "storage": "local", "path": "/images/yamamuradaikan-2.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/yamamuradaikan-2.jpg"
+    },
     "alt": "座敷の格子窓越しに見る山村代官屋敷の庭園",
     "width": 1600,
     "height": 1200,
@@ -856,7 +988,10 @@
   },
   {
     "id": "img-kumanogawa-1",
-    "file": { "storage": "local", "path": "/images/kumanogawa-1.jpg" },
+    "file": {
+      "storage": "local",
+      "path": "/images/kumanogawa-1.jpg"
+    },
     "alt": "山あいを流れる熊野川の河原に寄せられた木造の舟",
     "width": 1600,
     "height": 1067,

@@ -814,5 +814,22 @@
     "spotMatchConfidence": "high",
     "reviewStatus": "unreviewed",
     "checkedAt": null
+  },
+  {
+    "id": "ev-toriitoge-1",
+    "sourceId": "src-bepal-toriitoge",
+    "spotId": "spot-toriitoge",
+    "firsthandStatus": "firsthand",
+    "experienceType": "visit",
+    "experienceContext": "中山道を歩く旅の途中、奈良井宿に泊まった翌朝に峠を越えて薮原宿へ。冬枯れの時期",
+    "aspectTagIds": ["natureConnection", "effortReward", "historyMyth"],
+    "sentiment": "positive",
+    "evidenceSummary": "旧街道を丁寧に辿ると低山ハイキングになると記述。展望台と名付けられた箇所はそれほど展望に優れているとは思えなかったとする一方、頂上付近では手の届く枝に霧氷がつき、峠を過ぎた御嶽神社では石像群の向こうに中山道の旅で初めて御嶽山が見えたと書いている。",
+    "expectationGap": null,
+    "caveats": "霧氷は冬の朝の気象条件による。歩いた年は明記なし。",
+    "effortReward": null,
+    "spotMatchConfidence": "high",
+    "reviewStatus": "unreviewed",
+    "checkedAt": null
   }
 ]

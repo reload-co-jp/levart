@@ -1064,5 +1064,70 @@
     "needsRecheck": false,
     "reviewStatus": "unreviewed",
     "notes": "2026-12-10 取得。乗下船地は和歌山県のページ、バスは田辺市熊野ツーリズムビューローのページ。"
+  },
+  {
+    "id": "fact-toriitoge-access",
+    "spotId": "spot-toriitoge",
+    "factType": "access",
+    "value": "JR中央本線 奈良井駅から奈良井宿を抜けて峠を越え、藪原駅まで歩くコース。寄り道をしても7km弱、所要約3時間。薮原・奈良井どちら側からも約260mの上り。",
+    "sourceUrl": "https://www.yamakei-online.com/yama-ya/detail.php?id=2801",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。距離と所要時間は山と溪谷オンラインのコースガイド、標高差は塩尻市観光協会の散策マップ。"
+  },
+  {
+    "id": "fact-toriitoge-other",
+    "spotId": "spot-toriitoge",
+    "factType": "other",
+    "value": "2026年3月2日〜4月24日、奈良井宿側の遊歩道の橋（2か所）の工事で全面通行止め（迂回路あり）と告知された。期間後の状況は公式告知で確認できていない。問い合わせ先は塩尻市建設課（0263-52-0280）。",
+    "sourceUrl": "https://digitalpr.jp/r/129367",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": true,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。塩尻市観光協会の告知。工事の進捗で期間変更の可能性あり。現在の通行可否は未確認。"
+  },
+  {
+    "id": "fact-fudarakusanji-other",
+    "spotId": "spot-fudarakusanji",
+    "factType": "other",
+    "value": "本尊の千手観音像は、年3回（1月27日、5月17日、7月10日）の法要の間だけ一般に公開される。",
+    "sourceUrl": "https://www.mlit.go.jp/tagengo-db/R2-00229.html",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。観光庁 多言語解説文データベース。拝観時間・料金は確認した資料に記載がない。"
+  },
+  {
+    "id": "fact-nyonindo-openinghours",
+    "spotId": "spot-nyonindo",
+    "factType": "openingHours",
+    "value": "開堂時間 9:00〜16:30（受付16:10まで）。",
+    "sourceUrl": "https://www.koyasan.or.jp/kongobuji/charges/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。金剛峯寺関係各所料金表。"
+  },
+  {
+    "id": "fact-nyonindo-fee",
+    "spotId": "spot-nyonindo",
+    "factType": "fee",
+    "value": "拝観料無料。",
+    "sourceUrl": "https://www.koyasan.or.jp/kongobuji/charges/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。金剛峯寺関係各所料金表。"
   }
 ]
