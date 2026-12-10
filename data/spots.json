@@ -549,5 +549,131 @@
     "publicationStatus": "draft",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-kongobuji",
+    "slug": "koyasan-kongobuji",
+    "name": "高野山 金剛峯寺",
+    "alternateNames": ["金剛峯寺", "金剛峯寺 主殿", "蟠龍庭"],
+    "summary": "高野山真言宗の総本山。主殿には襖絵の並ぶ部屋や大きな台所があり、日本最大級の石庭「蟠龍庭」がある。",
+    "overview": "高野山真言宗の総本山。観光庁の多言語解説文によると、日本中の約3,600の末寺を統括している。境内には襖絵の数々や、一度に2,000人分の食事を用意できたという台所、日本最大の石庭とされる蟠龍庭がある。\n\n金剛峯寺によると、「総本山金剛峯寺」という場合は金剛峯寺だけでなく高野山全体を指す。高野山は「一山境内地」と呼ばれ、山内の至る所が寺の境内地とされる。",
+    "editorialPerspective": "確認した記事の筆者は、主殿の襖絵や部屋の由来を紹介したうえで、最も長く時間を過ごしたのは台所だったと書いている。大きな水槽やかまど、火災に備えた煙突、ねずみ除けの紙など、食に関わる設えの細やかさに目を留めている。別の記事の筆者は、紅葉の盛りの正門前は写真を撮る人の流れが絶えなかったと記している。\n\n石庭や襖絵だけでなく、大勢の僧の暮らしを支えた台所のような生活の場にも目を向けると、高野山の寺の姿が立体的に見えてくる。",
+    "background": {
+      "body": "観光庁の多言語解説文によると、1593年に豊臣秀吉が母を弔うために寺を建て直し、青巌寺と名付けた。建物は1863年に再建され、1869年に隣接する寺と合併した後に金剛峯寺と名付けられた。秀吉の建てた正門や、豊臣家の桐の紋を描いた提灯が今も残る。",
+      "sourceIds": ["src-mlit-tagengo-kongobuji"]
+    },
+    "spotType": "facility",
+    "genreIds": [
+      "genre-history-culture-folklore",
+      "genre-architecture-art-design"
+    ],
+    "themeIds": [],
+    "areaId": "area-koya",
+    "address": "和歌山県伊都郡高野町高野山132",
+    "location": null,
+    "officialUrl": "https://www.koyasan.or.jp/kongobuji/",
+    "coverImageId": "img-kongobuji-1",
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-takijirioji",
+    "slug": "takijiri-oji",
+    "name": "滝尻王子",
+    "alternateNames": ["瀧尻王子宮", "滝尻王子社"],
+    "summary": "熊野古道中辺路の山道の起点にある王子社。五体王子の一つで、ここから熊野の霊域に入るとされた。",
+    "overview": "熊野古道中辺路にある王子社。田辺市熊野ツーリズムビューローによると、熊野の神々の御子神を祀る王子社のうち特に格式の高い「五体王子」の一つで、熊野の霊域への入口とされる。\n\n滝尻王子から近露を経て継桜王子へ向かう約17kmの1日コースの起点で、多日程で中辺路を歩く人の出発地として人気がある。熊野古道館が隣接し、ルートの紹介展示がある。",
+    "editorialPerspective": "確認した記事では、ある筆者グループが社殿のすぐ裏から始まる登山道を歩き、剣ノ山までの約1.5kmは急な登りが続く初日で最も厳しい区間だったと書いている。途中の岩の間をくぐる「胎内くぐり」にも触れている。別の筆者は、ガイドの案内で滝尻から高原まで約4kmを歩き、距離は短いがとても急で、上からの眺めがよかったと記している。\n\n歩き始めてすぐに急な登りが来るため、古道の最初の印象はここで決まる。王子社と熊野古道館で由緒を知ってから登り始めると、霊域の入口という位置づけを感じやすい。",
+    "background": {
+      "body": "田辺市熊野ツーリズムビューローによると、かつては広い社殿や湯屋、巡礼者の宿坊、神職や僧の住まいがあった。熊野御幸が盛んだった12〜13世紀には、参拝の前に身を清める水垢離がここで繰り返し行われた。「滝尻」は「滝の下」を意味し、近くの富田川（岩田川）と石船川の合流点を指すという。",
+      "sourceIds": ["src-tbkumano-oji"]
+    },
+    "spotType": "facility",
+    "genreIds": ["genre-history-culture-folklore", "genre-experience-activity"],
+    "themeIds": [],
+    "areaId": "area-tanabe",
+    "address": null,
+    "location": null,
+    "officialUrl": "https://www.tb-kumano.jp/en/?p=230",
+    "coverImageId": "img-takijirioji-1",
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-chikatsuyuoji",
+    "slug": "chikatsuyu-oji",
+    "name": "近露王子",
+    "alternateNames": ["近露王子跡", "近露"],
+    "summary": "熊野古道中辺路のほぼ中間、日置川沿いの近露の里にある王子跡。最古級の王子の一つとされる。",
+    "overview": "熊野古道中辺路の王子跡。田辺市熊野ツーリズムビューローによると、日置川が南北に流れる標高約300mの山間の盆地にあり、滝尻王子と熊野本宮大社のほぼ中間に位置する。最古級の王子の一つで、中辺路の主要な地点とされる。\n\n近露から継桜王子までの約4kmは、高尾山の南側の旧街道を200m余り上っていく短めのコースとして紹介されている。",
+    "editorialPerspective": "確認したブログの筆者は、高原から山道を歩いた後、道路沿いに近露の集落へ下りたとき、その眺めを大都市とは対照的だと感じたと書いている。\n\n王子跡そのものより、山道を抜けて開けた里に出る場面として記憶される場所といえる。",
+    "background": {
+      "body": "田辺市熊野ツーリズムビューローによると、熊野御幸が最も盛んだった900年以上前には、最大300人の一行がこの一帯に宿泊し、参拝前に川で水垢離をした。近くからは13世紀の宗教遺物が出土している。1906年まで大きな社殿があったが、神社合祀の勅令により取り壊された。",
+      "sourceIds": ["src-tbkumano-oji"]
+    },
+    "spotType": "other",
+    "genreIds": [
+      "genre-history-culture-folklore",
+      "genre-town-region-transport"
+    ],
+    "themeIds": [],
+    "areaId": "area-tanabe",
+    "address": null,
+    "location": null,
+    "officialUrl": "https://www.tb-kumano.jp/en/?p=230",
+    "coverImageId": null,
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-tsugizakuraoji",
+    "slug": "tsugizakura-oji",
+    "name": "継桜王子",
+    "alternateNames": ["野中の一方杉", "野中の清水"],
+    "summary": "熊野古道中辺路の野中にある王子社。枝が南へ向く巨杉「一方杉」が社叢に立ち、すぐ下に野中の清水が湧く。",
+    "overview": "熊野古道中辺路の王子社。田辺市熊野ツーリズムビューローによると、社叢には「野中の一方杉」と呼ばれる巨大な杉が立つ。周囲8mに及び、樹齢800年ともいわれる杉もあり、枝がみな南の那智の方角を向いていることからこの名がある。\n\n社のすぐ下には日本名水百選の一つ「野中の清水」が湧き、隣にはとがの木茶屋がある。",
+    "editorialPerspective": "確認したブログの筆者は、宿のチェックインまでの時間に、同じ道を歩いてきた人たちと継桜王子まで歩き、とても大きく古い木々の隣にある社だったと書いている。\n\n巨杉が残っているのは、神社合祀に反対した人がいたからでもある。木の大きさに驚くだけでなく、守られてきた経緯を知って見上げたい場所。",
+    "background": {
+      "body": "田辺市熊野ツーリズムビューローによると、1109年に藤原宗忠が日記に「道の左に檜に接いだ桜の木があり、実に珍しい」と記しており、これが「継桜」の名の由来とされる。社と社叢は1906年、国の神社合祀政策で取り壊される予定だったが、南方熊楠（1867〜1941）が反対して守られた。",
+      "sourceIds": ["src-tbkumano-oji", "src-tbkumano-chikatsuyu-tsugizakura"]
+    },
+    "spotType": "facility",
+    "genreIds": ["genre-history-culture-folklore", "genre-nature-scenery"],
+    "themeIds": [],
+    "areaId": "area-tanabe",
+    "address": null,
+    "location": null,
+    "officialUrl": "https://www.tb-kumano.jp/en/?p=230",
+    "coverImageId": "img-tsugizakuraoji-1",
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-hosshinmonoji",
+    "slug": "hosshinmon-oji",
+    "name": "発心門王子",
+    "alternateNames": ["発心門"],
+    "summary": "熊野本宮大社の神域の入口とされた王子社。五体王子の一つで、本宮大社までの約7kmは人気の半日コース。",
+    "overview": "熊野古道中辺路の王子社。田辺市熊野ツーリズムビューローによると、五体王子の一つで、熊野本宮大社の神域の最も外側の入口とされる。\n\n発心門王子から熊野本宮大社までの約7kmは、山道と集落の舗装路を交互に歩く人気の半日コースとして紹介されている。発心門王子に宿泊施設はなく、近くの休憩所にバス停がある。",
+    "editorialPerspective": "確認したブログの筆者は、雨の中を小広王子から歩き、発心門王子からは舗装路の下り坂になって雨も上がり、雨具を脱いだと書いている。\n\n中辺路を通して歩かなくても、ここから本宮大社までの区間だけで、「門」をくぐって神域に入る道のりをたどることができる。",
+    "background": {
+      "body": "田辺市熊野ツーリズムビューローによると、「発心」は悟りを求める心、「門」は門を意味する。熊野古道にはかつて宗教儀礼の段階を示す門がいくつもあり、この門をくぐることは、死と再生を経て浄土に生まれ変わる通過儀礼とされた。",
+      "sourceIds": ["src-tbkumano-oji"]
+    },
+    "spotType": "facility",
+    "genreIds": ["genre-history-culture-folklore", "genre-experience-activity"],
+    "themeIds": [],
+    "areaId": "area-tanabe",
+    "address": null,
+    "location": null,
+    "officialUrl": "https://www.tb-kumano.jp/en/?p=230",
+    "coverImageId": "img-hosshinmonoji-1",
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
   }
 ]

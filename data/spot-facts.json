@@ -726,5 +726,83 @@
     "needsRecheck": false,
     "reviewStatus": "unreviewed",
     "notes": "2026-12-10 取得。熊野速玉大社の公式サイト。"
+  },
+  {
+    "id": "fact-kongobuji-fee",
+    "spotId": "spot-kongobuji",
+    "factType": "fee",
+    "value": "中学生以上1,000円、小学生300円、未就学児無料。団体割引・障害者手帳提示による割引あり。",
+    "sourceUrl": "https://www.koyasan.or.jp/kongobuji/charges/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。金剛峯寺の料金表。年末年始は別の案内あり。"
+  },
+  {
+    "id": "fact-kongobuji-openinghours",
+    "spotId": "spot-kongobuji",
+    "factType": "openingHours",
+    "value": "8:30〜17:00（受付16:30まで）。",
+    "sourceUrl": "https://www.koyasan.or.jp/kongobuji/charges/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。金剛峯寺の料金表。"
+  },
+  {
+    "id": "fact-takijirioji-access",
+    "spotId": "spot-takijirioji",
+    "factType": "access",
+    "value": "最寄りのバス停は「滝尻」。紀伊田辺・白浜から近露方面へバスが運行（田辺市熊野ツーリズムビューローの時刻表 #1・#2）。",
+    "sourceUrl": "https://www.tb-kumano.jp/en/?p=247",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。所要時間・運賃は未確認。"
+  },
+  {
+    "id": "fact-chikatsuyuoji-access",
+    "spotId": "spot-chikatsuyuoji",
+    "factType": "access",
+    "value": "紀伊田辺・白浜から近露へバスが運行。最寄りのバス停は「近露王子」。",
+    "sourceUrl": "https://www.tb-kumano.jp/en/?p=3972",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。多くのバスは国道311号を通るため時刻表の確認を勧めている。"
+  },
+  {
+    "id": "fact-tsugizakuraoji-access",
+    "spotId": "spot-tsugizakuraoji",
+    "factType": "access",
+    "value": "継桜王子に直接行くバスはない。最寄りのバス停は国道311号の「野中一方杉」で、徒歩約20〜30分。",
+    "sourceUrl": "https://www.tb-kumano.jp/en/?p=247",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": true,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。同じ田辺市熊野ツーリズムビューローでも、徒歩約20分（Takijiri-oji to Tsugizakura-oji のページ）と約30分（Tsugizakura-oji to Hosshinmon-oji のページ）の記載がある。"
+  },
+  {
+    "id": "fact-hosshinmonoji-access",
+    "spotId": "spot-hosshinmonoji",
+    "factType": "access",
+    "value": "バス停は発心門王子の東約300mの休憩所にある。紀伊田辺から湯の峰温泉・川湯温泉を経由する路線の終点（田辺市熊野ツーリズムビューローの時刻表 #6）。",
+    "sourceUrl": "https://www.tb-kumano.jp/en/?p=4041",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。発心門王子に宿泊施設はないため、最終バスの時刻に注意するよう案内している。"
   }
 ]
