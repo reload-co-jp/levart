@@ -511,5 +511,14 @@
     "parentId": "area-wakayama",
     "description": null,
     "sortOrder": 0
+  },
+  {
+    "id": "area-kiso-machi",
+    "slug": "kiso-machi",
+    "name": "木曽町",
+    "areaType": "municipality",
+    "parentId": "area-nagano",
+    "description": null,
+    "sortOrder": 0
   }
 ]

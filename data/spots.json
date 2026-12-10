@@ -779,5 +779,84 @@
     "publicationStatus": "draft",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-fukushimasekisho",
+    "slug": "fukushima-sekisho",
+    "name": "福島関所跡",
+    "alternateNames": ["福島関跡", "福島関所資料館"],
+    "summary": "中山道の木曽谷に置かれた関所の跡。箱根・新居・碓氷と並ぶ重要な関所で、国の史跡。資料館で古文書や用具を展示する。",
+    "overview": "木曽町によると、中山道の要衝として約270年間「入鉄砲・出女」などを取り締まった関所で、箱根・新居・碓氷と並び天下の四大関所の一つに数えられる。国の史跡に指定され、隣接する福島関所資料館で関連する古文書や用具を展示している。\n\n文化遺産オンラインによると、関所跡は木曽谷のほぼ中央、木曽川に迫る関山の麓の崖上にある。国道の改修や鉄道の開通で往時の面影はほとんど失われたが、国道から西門跡へ上る急な小道に旧中山道の面影が残る。",
+    "editorialPerspective": "確認した記事の筆者は、中山道を歩いて福島宿に入った日は疲れて関所跡を素通りし、翌朝に戻って資料館を見学したと書いている。展示に想像を超えるものは見当たらなかったが、受付の人が町の歴史や木曽代官の山村家について熱心に話してくれ、展示を読むよりはるかに役立ったと記している。\n\n展示そのものより、宿場や代官屋敷とあわせて、谷の最も狭い場所に関所が置かれた理由を地形から読み取ると、この場所の意味が見えてくる。",
+    "background": {
+      "body": "文化遺産オンラインによると、福島関の創設年は明らかでないが、関ヶ原の戦いの後、五街道の整備とともに幕府の木曽谷防衛の関門として重要な関所となった。京都と江戸のほぼ中間にあり、木曽谷の流域で両岸が最も狭い地形であることから、幕府がこの地に関所を設けた意図が推測されるという。寛文8年（1668年）頃の古絵図をもとにした発掘調査で、番所や塀、西門周辺の遺構が確認されている。",
+      "sourceIds": ["src-bunka-fukushimaseki"]
+    },
+    "spotType": "facility",
+    "genreIds": [
+      "genre-history-culture-folklore",
+      "genre-town-region-transport"
+    ],
+    "themeIds": [],
+    "areaId": "area-kiso-machi",
+    "address": "長野県木曽郡木曽町福島5031-1",
+    "location": null,
+    "officialUrl": "https://www.town-kiso.com/facility/100024/",
+    "coverImageId": "img-fukushimasekisho-1",
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-yamamuradaikan",
+    "slug": "yamamura-daikan-yashiki",
+    "name": "山村代官屋敷",
+    "alternateNames": ["山村代官屋敷跡", "翠山楼"],
+    "summary": "江戸時代に木曽谷を治め、福島関所の関守を世襲した山村家の屋敷跡。下屋敷の一部と庭園が残る。",
+    "overview": "木曽町によると、山村家は江戸時代を通じて木曽谷の支配と福島関所の関守を世襲し、かつては広大な邸宅を構えていた。現在は享保年間以降に再建された下屋敷の一部と、築山泉水式の庭園が残る。山村家ゆかりの書画や調度品、復元された饗応料理のレプリカを展示している。\n\n山村家の儒臣だった石作駒石の書斎「翠山楼」も移築・公開されている。",
+    "editorialPerspective": "確認した記事の筆者は、関所資料館の受付の人に勧められて訪れ、展示に想像を超えるものはなかったとしつつ、大名をもてなした饗応料理のレプリカに目を留めている。居合わせた人から、参勤交代の大名にはお金を使わせるため料理が豪華だったと聞いたと書いている。\n\n関所資料館と共通券で回れる。関所を預かった家の暮らしと、関所の仕組みを続けて見ると、福島宿の成り立ちが分かりやすい。",
+    "background": null,
+    "spotType": "facility",
+    "genreIds": [
+      "genre-history-culture-folklore",
+      "genre-architecture-art-design"
+    ],
+    "themeIds": [],
+    "areaId": "area-kiso-machi",
+    "address": null,
+    "location": null,
+    "officialUrl": "https://www.town-kiso.com/facility/100025/",
+    "coverImageId": "img-yamamuradaikan-1",
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-kumanogawakawabune",
+    "slug": "kumanogawa-kawabune",
+    "name": "熊野川 川舟下り",
+    "alternateNames": ["熊野川川舟センター", "川の参詣道"],
+    "summary": "熊野本宮大社から熊野速玉大社へ向かう「川の参詣道」を、木造の川舟で約16km下る。3月〜11月に運航。",
+    "overview": "和歌山県によると、熊野川川舟センターでは「川の参詣道」である熊野川の川舟下りを体験できる。毎年3月〜11月、道の駅「瀞峡街道熊野川」付近から熊野速玉大社横の川原まで約16kmを下る川舟が運航され、語り部が同乗してガイドをする。\n\n田辺市熊野ツーリズムビューローによると、熊野川はその霊的な性格と中辺路の一部としての役割から、世界遺産「紀伊山地の霊場と参詣道」に含まれている。",
+    "editorialPerspective": "確認した記事は、川舟は8人ほどが乗れる木造船で、船頭が舟を操り、「語り部」が約1時間半の間、川にまつわる話をすると説明している。いまの乗客のほとんどは巡礼者ではないが、歩かずに熊野の一部を見られる楽しい方法だとしている。\n\n歩いて本宮に着いた後、川を下って新宮の速玉大社へ向かえば、かつての巡拝の順路を一部たどることになる。",
+    "background": {
+      "body": "和歌山県によると、熊野三山を巡拝する人々は、熊野本宮大社に詣でた後、川舟で新宮・那智をめざした。熊野川流域の木材や木炭は江戸時代から昭和初期にかけて全国に流通し、多くの農林産物が川舟で河口の新宮へ運ばれた。",
+      "sourceIds": ["src-wakayama-kawabune"]
+    },
+    "spotType": "experience",
+    "genreIds": [
+      "genre-experience-activity",
+      "genre-history-culture-folklore",
+      "genre-nature-scenery"
+    ],
+    "themeIds": [],
+    "areaId": "area-shingu",
+    "address": null,
+    "location": null,
+    "officialUrl": "https://www.pref.wakayama.lg.jp/prefg/081300/d00214779.html",
+    "coverImageId": "img-kumanogawa-1",
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
   }
 ]
