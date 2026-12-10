@@ -1155,5 +1155,70 @@
     "needsRecheck": false,
     "reviewStatus": "unreviewed",
     "notes": "2026-12-10 取得。金剛峯寺関係各所料金表。共通内拝券（中学生以上2,500円）の対象。"
+  },
+  {
+    "id": "fact-reihokan-openinghours",
+    "spotId": "spot-reihokan",
+    "factType": "openingHours",
+    "value": "通年 9:00〜17:00（入館は閉館の30分前まで）。",
+    "sourceUrl": "https://reihokan.or.jp/pages/149/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。高野山霊宝館の利用案内。旅行情報サイトには季節で閉館時刻が異なる記載もあるが、公式の記載を採用。"
+  },
+  {
+    "id": "fact-reihokan-closeddays",
+    "spotId": "spot-reihokan",
+    "factType": "closedDays",
+    "value": "年末年始。展示替えのための臨時休館日あり。",
+    "sourceUrl": "https://reihokan.or.jp/pages/149/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。高野山霊宝館の利用案内。"
+  },
+  {
+    "id": "fact-reihokan-fee",
+    "spotId": "spot-reihokan",
+    "factType": "fee",
+    "value": "一般1,300円、高校生・大学生800円（学生証提示）、小学生・中学生600円。団体料金あり。",
+    "sourceUrl": "https://reihokan.or.jp/pages/149/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。高野山霊宝館の利用案内。"
+  },
+  {
+    "id": "fact-reihokan-access",
+    "spotId": "spot-reihokan",
+    "factType": "access",
+    "value": "高野山駅から南海りんかんバス大門行きで「霊宝館前」下車。または奥の院行きで「千手院橋」下車、徒歩10分。",
+    "sourceUrl": "https://reihokan.or.jp/pages/149/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。高野山霊宝館の利用案内。"
+  },
+  {
+    "id": "fact-kongosanmaiin-seasonal",
+    "spotId": "spot-kongosanmaiin",
+    "factType": "seasonalOperation",
+    "value": "境内の石楠花（天然記念物）は5月上旬頃に開花。",
+    "sourceUrl": "https://www.kongosanmaiin.or.jp/attractive/rhododendron",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。金剛三昧院公式サイト。開花時期は年により異なる。"
   }
 ]

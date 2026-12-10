@@ -1013,5 +1013,57 @@
     "publicationStatus": "draft",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-reihokan",
+    "slug": "koyasan-reihokan",
+    "name": "高野山霊宝館",
+    "alternateNames": ["霊宝館"],
+    "summary": "高野山内の文化財を保存・展示する博物館。1921年開館。国宝21件、重要文化財148件を含む約2万8千点を収蔵し、本館は登録有形文化財。",
+    "overview": "高野山霊宝館によると、高野山内の文化遺産を保存・展観する施設として、大正10年（1921年）に有志者の寄付と金剛峯寺によって開設された。開館時に建てられた本館は平成10年（1998年）に登録有形文化財となった。昭和36年（1961年）に大宝蔵を増設している。\n\n国宝21件、重要文化財148件、和歌山県指定文化財17件、重要美術品2件の合計188件、約2万8千点を収蔵し、未指定品を含めると約10万点に及ぶ。夏期特別展のほか、年間を通じて企画展や特別陳列、常設展示を行っている。",
+    "editorialPerspective": "霊宝館のよくある質問によると、八大童子をはじめ国宝・重要文化財は常に展示されているわけではない。目当ての作品がある場合は、展覧会の会期と展示内容を事前に確かめたい。本館は古い建物で、階段や段差がある。\n\n壇上伽藍や奥之院で目にする堂や塔の内側に、どれほどの信仰と美術が蓄えられてきたかを知る場所。山内を歩く前に寄ると、その後の見え方が変わる。",
+    "background": null,
+    "spotType": "facility",
+    "genreIds": [
+      "genre-history-culture-folklore",
+      "genre-architecture-art-design"
+    ],
+    "themeIds": [],
+    "areaId": "area-koya",
+    "address": "和歌山県伊都郡高野町高野山306",
+    "location": null,
+    "officialUrl": "https://reihokan.or.jp/",
+    "coverImageId": null,
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-kongosanmaiin",
+    "slug": "kongosanmaiin",
+    "name": "金剛三昧院",
+    "alternateNames": ["高野山 金剛三昧院"],
+    "summary": "北条政子が1211年に創建した高野山の寺院で、宿坊を営む。1223年建立の国宝・多宝塔は高野山に現存する最古の建物とされる。",
+    "overview": "金剛三昧院によると、建暦元年（1211年）、北条政子が源頼朝の菩提を弔うために創建し、はじめは禅定院と称した。承久元年（1219年）、源実朝の逝去にともないその遺骨を納め、金剛三昧院と改めた。のちに密教・禅・律の三宗兼学の道場となった。\n\n境内の多宝塔は貞応2年（1223年）の建立で国宝。高さはおよそ15メートル。寺によると高野山で現存するもっとも古い建物で、運慶作と伝えられる五智如来像（重要文化財）が安置されている。世界遺産「紀伊山地の霊場と参詣道」の構成資産の一つ。",
+    "editorialPerspective": "確認したクチコミでは、国宝の多宝塔があることを理由にこの宿坊を選んだ人が、とても静かな環境で朝のお勤めに参加し、心洗われる体験ができたと書いている。一方で、写経は部屋の座卓に道具が置かれているだけで素っ気ない感じがしたという声や、2食付きの料金に対して精進料理が期待外れだったという声もある。精進料理を豪華でおいしかったと評価するクチコミもあり、評価は分かれる。\n\n泊まるかどうかにかかわらず、杉木立の奥に建つ鎌倉時代の塔を見るために、通りから少し入ったこの寺へ足を延ばす価値はある。",
+    "background": {
+      "body": "金剛三昧院によると、境内の石楠花は天然記念物に指定されている。高野山の麓の大滝地区に住む信者が寄進したのがはじまりで、一番古いものは樹齢450年ともいわれ、5月上旬頃に花を咲かせる。",
+      "sourceIds": ["src-kongosanmaiin-shakunage"]
+    },
+    "spotType": "facility",
+    "genreIds": [
+      "genre-history-culture-folklore",
+      "genre-architecture-art-design",
+      "genre-onsen-stay"
+    ],
+    "themeIds": [],
+    "areaId": "area-koya",
+    "address": null,
+    "location": null,
+    "officialUrl": "https://www.kongosanmaiin.or.jp/",
+    "coverImageId": null,
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
   }
 ]
