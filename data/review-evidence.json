@@ -950,5 +950,22 @@
     "spotMatchConfidence": "high",
     "reviewStatus": "unreviewed",
     "checkedAt": null
+  },
+  {
+    "id": "ev-iyakei-shonbenkozo-1",
+    "sourceId": "src-japantravel-iyakei",
+    "spotId": "spot-iyakei-shonbenkozo",
+    "firsthandStatus": "firsthand",
+    "experienceType": "visit",
+    "experienceContext": "2011年11月3日、紅葉の時期に祖谷渓と石積みの集落を訪問",
+    "aspectTagIds": ["natureConnection", "effortReward"],
+    "sentiment": "positive",
+    "evidenceSummary": "渓谷の名物として断崖絶壁に立つ小便小僧を紹介。コメント欄で、像の近くに車を2〜3台止められるスペースがあり、像のすぐ近くはスリル満点、同じ位置までは行けなかったが近くまで行って撮影したと返信。「明石大橋」よりはるかに恐怖感があったと書いている。",
+    "expectationGap": null,
+    "caveats": "本文の渓谷描写は三好市公式観光サイトと同じ表現で、筆者自身の記述ではない可能性がある。体験に関する記述の多くはコメント欄の筆者の返信。",
+    "effortReward": null,
+    "spotMatchConfidence": "high",
+    "reviewStatus": "unreviewed",
+    "checkedAt": null
   }
 ]

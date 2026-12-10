@@ -1285,5 +1285,44 @@
     "needsRecheck": false,
     "reviewStatus": "unreviewed",
     "notes": "2026-12-10 取得。道の駅の住所とアクセスは和歌山県のページ。道の駅から歩いた点はフォートラベルの旅行記。道の駅から像までの所要時間は未確認。"
+  },
+  {
+    "id": "fact-iyakei-shonbenkozo-access",
+    "spotId": "spot-iyakei-shonbenkozo",
+    "factType": "access",
+    "value": "車: 井川池田ICから国道32号線・県道32号線経由で約50分。バス: JR大歩危駅から四国交通バス（かずら橋夢舞台行き）で「祖谷温泉前」下車、徒歩約5分（ひの字渓谷は「国ヶ滝」下車）。",
+    "sourceUrl": "https://miyoshi-tourism.jp/spot/65/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。三好市公式観光サイト。路線バスの運行状況は四国交通（0883-72-1231）へ。"
+  },
+  {
+    "id": "fact-iyakei-shonbenkozo-fee",
+    "spotId": "spot-iyakei-shonbenkozo",
+    "factType": "fee",
+    "value": "無料。",
+    "sourceUrl": "https://miyoshi-tourism.jp/spot/65/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。三好市公式観光サイト。"
+  },
+  {
+    "id": "fact-iyakei-shonbenkozo-closeddays",
+    "spotId": "spot-iyakei-shonbenkozo",
+    "factType": "closedDays",
+    "value": "なし。",
+    "sourceUrl": "https://miyoshi-tourism.jp/spot/65/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。三好市公式観光サイト。"
   }
 ]

@@ -1135,5 +1135,26 @@
     "publicationStatus": "draft",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-iyakei-shonbenkozo",
+    "slug": "iyakei-shonben-kozo",
+    "name": "祖谷渓・小便小僧",
+    "alternateNames": ["祖谷渓", "ひの字渓谷", "小便小僧の像"],
+    "summary": "祖谷川が刻んだV字谷の断崖に、街道工事で残った岩が突き出し、その先に小便小僧の像が立つ。秋は谷底から峰まで紅葉する。",
+    "overview": "三好市公式観光サイトによると、祖谷渓は深く切り込んだV字型の渓谷で、エメラルドグリーンの祖谷川が流れ、上から覗き込むと目がくらむほどはるか下に川が見える。秋には谷底から峰まで全山が紅葉し、車やバスからも眺められる。\n\n祖谷川沿いの断崖には、祖谷街道の開設工事で残った岩が突き出ている。岩の上には、かつて地元の子どもたちや旅人が度胸試しをしたという逸話をもとにつくられた小便小僧が立つ。",
+    "editorialPerspective": "確認した記事の筆者は、紅葉の時期に祖谷渓を訪れ、小便小僧の近くまで行って撮影したが、同じ位置まではさすがに行けなかったと書いている。近くには車を2〜3台止められる待避所のような場所があり、像のすぐ近くはスリル満点で、「明石大橋」よりもはるかに恐怖感があったとしている。\n\nかずら橋や落合集落へ向かう道中で、祖谷の地形の険しさを最も端的に見せる場所。景色を楽しむ一方で、狭い道での駐停車には注意したい。",
+    "background": null,
+    "spotType": "naturalFeature",
+    "genreIds": ["genre-nature-scenery"],
+    "themeIds": [],
+    "areaId": "area-miyoshi-tokushima",
+    "address": null,
+    "location": null,
+    "officialUrl": "https://miyoshi-tourism.jp/spot/65/",
+    "coverImageId": null,
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
   }
 ]

@@ -1860,5 +1860,43 @@
     "duplicateGroupId": null,
     "reviewStatus": "unreviewed",
     "notes": "2026-12-10 取得。ページ上の日付表示は2022/11/27。投稿日か旅行日かは確認していない。"
+  },
+  {
+    "id": "src-miyoshi-iyakei",
+    "url": "https://miyoshi-tourism.jp/spot/65/",
+    "canonicalUrl": null,
+    "title": "祖谷渓・小便小僧・ひの字渓谷 | 大歩危祖谷ナビ＜三好市公式観光サイト＞",
+    "platform": "大歩危祖谷ナビ（三好市公式観光サイト）",
+    "sourceType": "official",
+    "language": "ja",
+    "publishedAt": null,
+    "collectedAt": "2026-12-10",
+    "checkedAt": null,
+    "authorContext": null,
+    "authorIdentifierHash": null,
+    "usageRightsStatus": "unconfirmed",
+    "availability": "available",
+    "duplicateGroupId": null,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。所在地・定休日・交通・料金の記載あり。"
+  },
+  {
+    "id": "src-japantravel-iyakei",
+    "url": "https://id.japantravel.com/photostory/%E7%88%BD%E5%BF%AB%E6%84%9F%E3%81%8B%E6%81%90%E6%80%96%E6%84%9F%E3%81%8B/16743",
+    "canonicalUrl": null,
+    "title": "爽快感？それとも恐怖感？ 祖谷渓の小便小僧と天空の里",
+    "platform": "Japan Travel（フォトストーリー）",
+    "sourceType": "article",
+    "language": "ja",
+    "publishedAt": null,
+    "collectedAt": "2026-12-10",
+    "checkedAt": null,
+    "authorContext": "筆者が2011年11月3日に祖谷渓の紅葉と石積みの集落を訪れたと記述。コメント欄で筆者が小便小僧の近くまで行って撮影したと返信している。",
+    "authorIdentifierHash": null,
+    "usageRightsStatus": "unconfirmed",
+    "availability": "available",
+    "duplicateGroupId": null,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。本文の一部は三好市公式観光サイトの紹介文と同じ表現。投稿日は確認できなかった。"
   }
 ]
