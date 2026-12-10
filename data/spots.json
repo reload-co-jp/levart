@@ -1065,5 +1065,54 @@
     "publicationStatus": "draft",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-momosukebashi",
+    "slug": "momosuke-bashi",
+    "name": "桃介橋",
+    "alternateNames": ["読書発電所施設 桃介橋"],
+    "summary": "木曽川に架かる全長247mの木造吊り橋。1922年に読書発電所の資材運搬用に架けられ、1993年に復原。国の重要文化財で、今も徒歩で渡れる。",
+    "overview": "観光庁の多言語解説文によると、桃介橋は1922年に竣工し、約1km下流の読書発電所の建設資材を運ぶために架けられた。全長247mで、3基の石造橋脚に支えられた4径間の木造吊り橋。木材が朽ちて1978年に一般の立ち入りが禁止されたが、2年間の復原作業を経て1993年に再び開通した。復原後の橋は地元産のサワラとヒノキでつくられている。\n\n長野県公式観光サイトによると、橋は国指定重要文化財で、建設資材の運搬路から村の生活道路となった。近くには福沢桃介が木曽の拠点とした別荘が残り、記念館として公開されている。",
+    "editorialPerspective": "観光庁の解説によると、川幅の狭い下流に架ければ費用を抑えられたが、桃介は見た目の優雅さを重んじ、川幅の広いこの場所を選んだという。中央の橋脚からは、川の神を祀る祠のある砂州へ階段が下りている。\n\n妻籠宿や馬籠宿の江戸の景観を歩いたあとに渡ると、木曽谷が近代に電力の谷へ変わった時代の痕跡に出会える。",
+    "background": {
+      "body": "長野県公式観光サイトによると、福沢桃介は木曽川を水力発電の適地と考え、1921年に読書発電所の建設に着工した。一方で、水利権が企業に渡ることで木材輸送の「川狩り」や漁業が成り立たなくなることなどをめぐり、大同電力と地元の間で激しい対立も起きた。",
+      "sourceIds": ["src-gonagano-momosuke"]
+    },
+    "spotType": "facility",
+    "genreIds": [
+      "genre-history-culture-folklore",
+      "genre-architecture-art-design",
+      "genre-town-region-transport"
+    ],
+    "themeIds": [],
+    "areaId": "area-nagiso",
+    "address": null,
+    "location": null,
+    "officialUrl": null,
+    "coverImageId": null,
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-tosonkinenkan",
+    "slug": "toson-kinenkan",
+    "name": "藤村記念館",
+    "alternateNames": ["島崎藤村記念館"],
+    "summary": "馬籠宿にある島崎藤村の生家跡に建つ文学館。『夜明け前』などの原稿や遺愛品など約6千点を所蔵する。",
+    "overview": "藤村記念館によると、文豪・島崎藤村の出身地で、木曽谷の最南端にある馬籠の生家跡に建つ文学館。『夜明け前』『嵐』などの作品原稿、遺愛品、周辺資料、明治・大正の詩書の稀覯本コレクションなど約6千点を所蔵する。\n\n藤村記念館（藤村宅跡と隠居所）は2020年6月19日、文化庁の日本遺産の構成文化財に認定された。",
+    "editorialPerspective": "馬籠宿の坂道を歩いたあとに、ここで原稿や遺愛品と向き合う順番がよい。宿場の町並みを観光地として眺めるだけでなく、この土地から出た作家が故郷と街道をどう書いたかに触れる入口になる。",
+    "background": null,
+    "spotType": "facility",
+    "genreIds": ["genre-history-culture-folklore"],
+    "themeIds": [],
+    "areaId": "area-nakatsugawa",
+    "address": "岐阜県中津川市馬籠4256-1",
+    "location": null,
+    "officialUrl": "http://toson.jp/",
+    "coverImageId": null,
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
   }
 ]

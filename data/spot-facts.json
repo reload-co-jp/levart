@@ -1220,5 +1220,57 @@
     "needsRecheck": false,
     "reviewStatus": "unreviewed",
     "notes": "2026-12-10 取得。金剛三昧院公式サイト。開花時期は年により異なる。"
+  },
+  {
+    "id": "fact-momosukebashi-other",
+    "spotId": "spot-momosukebashi",
+    "factType": "other",
+    "value": "全長247m、4径間の木造吊り橋。現在も徒歩で渡ることができる。",
+    "sourceUrl": "https://www.mlit.go.jp/tagengo-db/R1-01503.html",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。規模は観光庁の多言語解説文。生活道路として使われている点は長野県公式観光サイト。"
+  },
+  {
+    "id": "fact-tosonkinenkan-openinghours",
+    "spotId": "spot-tosonkinenkan",
+    "factType": "openingHours",
+    "value": "9:00〜17:00（12月〜3月は16:00まで）。入館は閉館の15分前まで。",
+    "sourceUrl": "http://toson.jp/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。藤村記念館公式サイト。"
+  },
+  {
+    "id": "fact-tosonkinenkan-closeddays",
+    "spotId": "spot-tosonkinenkan",
+    "factType": "closedDays",
+    "value": "12月〜2月の毎週水曜日。",
+    "sourceUrl": "http://toson.jp/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。藤村記念館公式サイト。"
+  },
+  {
+    "id": "fact-tosonkinenkan-fee",
+    "spotId": "spot-tosonkinenkan",
+    "factType": "fee",
+    "value": "大人500円、学生400円、小中学生100円（個人）。団体料金あり。",
+    "sourceUrl": "http://toson.jp/publics/index/19/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。藤村記念館公式サイトの料金表。団体料金の区分（人数）は表から読み取れなかった。"
   }
 ]
