@@ -484,5 +484,14 @@
     "parentId": "area-gifu",
     "description": null,
     "sortOrder": 0
+  },
+  {
+    "id": "area-tanabe",
+    "slug": "tanabe",
+    "name": "田辺市",
+    "areaType": "municipality",
+    "parentId": "area-wakayama",
+    "description": null,
+    "sortOrder": 0
   }
 ]
