@@ -934,5 +934,84 @@
     "publicationStatus": "draft",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-koyasan-daimon",
+    "slug": "koyasan-daimon",
+    "name": "高野山 大門",
+    "alternateNames": ["大門"],
+    "summary": "高野山の西の入口に建つ一山の総門。1705年再建、高さ25.1mの二階二層門で、左右に大きな金剛力士像が立つ。",
+    "overview": "高野山真言宗総本山金剛峯寺によると、大門は高野山の入口にそびえる一山の総門。開創当時は少し下った九十九折谷に鳥居を建てて総門としていたが、山火事や落雷で焼失し、現在の建物は1705年に再建された。五間三戸の二階二層門で、高さは25.1メートル。左右の金剛力士像は東大寺南大門の仁王像に次ぐ大きさといわれ、江戸中期の仏師・運長と康意の作とされる。\n\n観光庁の多言語解説文によると、多くの寺の大門が南を向くのに対し、高野山の大門は西を向いている。西は西方浄土の方角であり、弘法大師が密教を学んだ唐の方角でもあるという。",
+    "editorialPerspective": "確認したクチコミには、かつて女人禁制だった高野山の入口であるこの門で、お遍路姿のカップルが記念写真を撮っていて微笑ましかったという声がある。一方、門は大きく車通りも多いので、正面から撮るときは車やバイクに注意が必要だという指摘もある。\n\nバスで山内の中心へ直行すると通らずに済んでしまう場所でもある。壇上伽藍から歩いて往復し、門が西の山並みを向いていることを確かめたい。",
+    "background": {
+      "body": "観光庁の多言語解説文によると、上段の3つの扁額は合わせて「高野山」の文字を示し、上段を飾る波の描写には、大門と高野山が二度と火災で失われないようにという願いが込められている。",
+      "sourceIds": ["src-mlit-koyasan-daimon"]
+    },
+    "spotType": "facility",
+    "genreIds": [
+      "genre-history-culture-folklore",
+      "genre-architecture-art-design"
+    ],
+    "themeIds": [],
+    "areaId": "area-koya",
+    "address": null,
+    "location": null,
+    "officialUrl": "https://www.koyasan.or.jp/meguru/",
+    "coverImageId": null,
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-tokugawa-reidai",
+    "slug": "koyasan-tokugawa-reidai",
+    "name": "徳川家霊台",
+    "alternateNames": [],
+    "summary": "三代将軍家光が1643年に建立した、家康と秀忠の霊屋。同じ形の二棟が並ぶ重要文化財。",
+    "overview": "高野山真言宗総本山金剛峯寺によると、徳川家霊台は寛永20年（1643年）に三代将軍・家光によって建立された。一重宝形造りの建物が二つ並び、向かって右が東照宮家康公霊舎、左が台徳院秀忠公霊舎で、重要文化財に指定されている。\n\n境内の東端には三代将軍以下と御三家の尊牌堂があったが、明治21年（1888年）に焼失した。",
+    "editorialPerspective": "拝観は有料。奥之院に並ぶ大名家の墓所とあわせて見ると、高野山が武家とどう結びついてきたかを考える手がかりになる。",
+    "background": null,
+    "spotType": "facility",
+    "genreIds": [
+      "genre-history-culture-folklore",
+      "genre-architecture-art-design"
+    ],
+    "themeIds": [],
+    "areaId": "area-koya",
+    "address": null,
+    "location": null,
+    "officialUrl": "https://www.koyasan.or.jp/meguru/",
+    "coverImageId": null,
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-kisohirasawa",
+    "slug": "kiso-hirasawa",
+    "name": "木曾平沢",
+    "alternateNames": ["木曽平沢", "漆器の町 平沢"],
+    "summary": "奈良井宿の北にある漆器の町。中山道沿いに漆器店が並び、主屋の奥に塗蔵を構える町家が残る重要伝統的建造物群保存地区。",
+    "overview": "塩尻市の資料によると、木曾平沢は江戸時代から日常什器を主とした漆器業で栄え、今も日本有数の漆器産地。中山道沿いに漆器店が軒を連ね、街路に面した主屋の奥に中庭を挟んで漆塗りの作業場「塗蔵」を配する町並みが残る。平成18年（2006年）7月5日に重要伝統的建造物群保存地区（漆工町）に選定された。面積は約12.5ha。\n\n長野県公式観光サイトによると、集落の成り立ちは慶長3年（1598年）に奈良井川左岸の道が右岸へ付け替えられたことにさかのぼる。中山道を受け継ぐ本通りには店を備えた主屋が、並行する金西町には職人の住まいが多く建つ。",
+    "editorialPerspective": "長野県公式観光サイトの取材記事は、漆工房で塗りや蒔絵の仕事を見せてもらい、漆器を使うそば店で食事をした様子を伝えている。店先で器を眺めるだけでは気づけない手仕事の奥行きがあるとし、器を選ぶときは使い方や手入れ、傷んだときの修理についても尋ねてみたいとしている。\n\n奈良井宿と比べると「見せる宿場」ではなく「つくる町」で、通りから小路をのぞくと、店と住まいと仕事場が奥へ続く構成が見えてくる。",
+    "background": {
+      "body": "塩尻市の資料によると、地区内の旧中村家住宅が令和2年度（2020年度）に国の重要文化財に指定された。保存会が手書きの「木曾平沢てくてくマップ」を作成し、無料で配布している。",
+      "sourceIds": ["src-shiojiri-hozonchiku-gaiyo"]
+    },
+    "spotType": "area",
+    "genreIds": [
+      "genre-architecture-art-design",
+      "genre-town-region-transport",
+      "genre-food-sake-local-products"
+    ],
+    "themeIds": [],
+    "areaId": "area-shiojiri",
+    "address": null,
+    "location": null,
+    "officialUrl": null,
+    "coverImageId": null,
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
   }
 ]

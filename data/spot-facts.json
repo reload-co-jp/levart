@@ -1129,5 +1129,31 @@
     "needsRecheck": false,
     "reviewStatus": "unreviewed",
     "notes": "2026-12-10 取得。金剛峯寺関係各所料金表。"
+  },
+  {
+    "id": "fact-tokugawa-reidai-openinghours",
+    "spotId": "spot-tokugawa-reidai",
+    "factType": "openingHours",
+    "value": "9:00〜16:30（受付16:10まで）。",
+    "sourceUrl": "https://www.koyasan.or.jp/kongobuji/charges/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。金剛峯寺関係各所料金表。"
+  },
+  {
+    "id": "fact-tokugawa-reidai-fee",
+    "spotId": "spot-tokugawa-reidai",
+    "factType": "fee",
+    "value": "中学生以上200円、小学生以下無料。団体割引あり。",
+    "sourceUrl": "https://www.koyasan.or.jp/kongobuji/charges/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。金剛峯寺関係各所料金表。共通内拝券（中学生以上2,500円）の対象。"
   }
 ]
