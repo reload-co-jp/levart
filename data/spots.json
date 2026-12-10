@@ -1033,7 +1033,7 @@
     "address": "和歌山県伊都郡高野町高野山306",
     "location": null,
     "officialUrl": "https://reihokan.or.jp/",
-    "coverImageId": null,
+    "coverImageId": "img-reihokan-1",
     "publicationStatus": "draft",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
@@ -1061,7 +1061,7 @@
     "address": null,
     "location": null,
     "officialUrl": "https://www.kongosanmaiin.or.jp/",
-    "coverImageId": null,
+    "coverImageId": "img-kongosanmaiin-1",
     "publicationStatus": "draft",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
@@ -1089,7 +1089,7 @@
     "address": null,
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-momosukebashi-1",
     "publicationStatus": "draft",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
@@ -1131,7 +1131,7 @@
     "address": null,
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-gyubadoji-1",
     "publicationStatus": "draft",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
