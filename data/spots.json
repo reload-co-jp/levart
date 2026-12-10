@@ -675,5 +675,109 @@
     "publicationStatus": "draft",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-fushiogamioji",
+    "slug": "fushiogami-oji",
+    "name": "伏拝王子",
+    "alternateNames": ["伏拝"],
+    "summary": "熊野古道中辺路で、巡礼者が初めて熊野本宮大社の方角を望んだとされる王子跡。和泉式部の伝承が残る。",
+    "overview": "熊野古道中辺路の王子跡。田辺市熊野ツーリズムビューローによると、巡礼者はこの見晴らし台で初めて目的地の熊野本宮大社を目にし、ひざまずいて拝んだことから「伏拝」の名があるとされる。谷底には、1889年の水害まで熊野本宮大社が建っていた大斎原が見える。\n\n発心門王子から熊野本宮大社へ向かう約7kmの道の途中にある。",
+    "editorialPerspective": "確認したブログの筆者は、茶畑や段々畑が広がる伏拝の集落を抜けた先で伏拝王子に着き、谷の向こうに小さく見える本宮大社を写真に収めている。王子のそばでは地元の人が営む茶店で温泉水で淹れたコーヒーを飲み、持参の弁当を食べさせてもらったと書いている。別の筆者は、発心門王子からここまでの約2時間で、車1台と巡礼者1人にしか会わなかったと記している。\n\n巡礼者が何日も歩いた末に目的地を初めて見た場所、という意味を知って立つと、遠くに見える本宮の小ささがかえって印象に残る。",
+    "background": {
+      "body": "田辺市熊野ツーリズムビューローによると、約1000年前、歌人の和泉式部が参詣の途中、伏拝王子で月の障りとなり、参拝できないことを嘆く歌を詠んだ。その夜、熊野の神が夢に現れ、神は不浄を嫌わないと歌で答えたと伝えられる。熊野が身分や性別を問わず人々を受け入れてきたことを示す話とされ、見晴らし台には和泉式部の供養塔がある。",
+      "sourceIds": ["src-tbkumano-oji"]
+    },
+    "spotType": "other",
+    "genreIds": ["genre-history-culture-folklore", "genre-nature-scenery"],
+    "themeIds": [],
+    "areaId": "area-tanabe",
+    "address": null,
+    "location": null,
+    "officialUrl": "https://www.tb-kumano.jp/en/?p=230",
+    "coverImageId": null,
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-yunomineonsen",
+    "slug": "yunomine-onsen",
+    "name": "湯の峰温泉",
+    "alternateNames": ["湯の峯温泉", "湯筒"],
+    "summary": "熊野の山あいの谷に宿が集まる温泉地。約1,800年前に発見されたといわれ、巡礼者が本宮参拝前に湯垢離をした。",
+    "overview": "熊野の山あいの小さな谷に宿が集まる温泉地。田辺市熊野ツーリズムビューローによると、約1,800年前に発見されたといわれ、日本最古の温泉の一つと考えられている。湯の色が一日に七回変わるともいわれる。\n\n世界遺産のつぼ湯のほか、公衆浴場として「くすり湯」と「一般湯」がある。温泉街の中心には公共の湯釜「湯筒」があり、温泉卵を作ることができる。熊野古道の赤木越と大日越の起点でもあり、歩く人の宿泊地として人気がある。",
+    "editorialPerspective": "確認したブログの筆者は、熊野古道を歩いた後に湯の峰温泉の古い旅館に泊まり、宿の温泉に入ったと書いている。夜に温泉街を歩くと、湯筒で家族連れが魚や野菜、卵を調理しており、話しかけられて料理を分けてもらったと記している。\n\nつぼ湯に入るために立ち寄るだけでなく、泊まって湯筒のまわりで過ごす時間に、この温泉地らしさがあるといえる。",
+    "background": {
+      "body": "田辺市熊野ツーリズムビューローによると、湯の峰温泉は1000年以上続く熊野詣の一部で、巡礼者は長い道のりの後、熊野本宮大社に参拝する前にここで湯垢離をした。熊野本宮大社の春の例大祭では、今も湯の峰で湯垢離の神事が行われる。湯の峰王子はかつて東光寺の境内にあり、東光寺は温泉の成分が固まってできた薬師如来を本尊とする。",
+      "sourceIds": ["src-tbkumano-yunomine", "src-tbkumano-oji"]
+    },
+    "spotType": "area",
+    "genreIds": ["genre-onsen-stay", "genre-history-culture-folklore"],
+    "themeIds": [],
+    "areaId": "area-tanabe",
+    "address": null,
+    "location": null,
+    "officialUrl": "https://www.tb-kumano.jp/en/?p=347",
+    "coverImageId": "img-yunomineonsen-1",
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-kawayuonsen",
+    "slug": "kawayu-onsen",
+    "name": "川湯温泉",
+    "alternateNames": ["仙人風呂", "川湯"],
+    "summary": "大塔川の河原から温泉が湧く温泉地。河原を掘ると湯だまりができ、冬は川をせき止めた大露天風呂「仙人風呂」が現れる。",
+    "overview": "熊野川の支流、大塔川沿いの温泉地。田辺市熊野ツーリズムビューローによると、川底から温泉が湧き出しており、河原の砂利を掘ると温泉がしみ出して湯だまりができる。川の水を引き込んで温度を調整する。\n\n12月から2月には、川をせき止めた約40m×15m、深さ約60cmの大露天風呂「仙人風呂」が設けられる。源泉は73℃で、川の水で約40℃に冷まされる。入浴は無料で、水着やタオルを巻いての入浴もできる。",
+    "editorialPerspective": "確認した記事の筆者は、11月下旬に熊手を持って河原で足湯を掘ろうとしたが、仙人風呂の準備工事で川の流れが変わり、湯がたまらず断念したと書いている。最後は近くの人が掘った湯だまりを借りて足をつけ、次は着替えを持ってくると記している。\n\n思いどおりの湯船になるとは限らない。自分で掘る過程も含めて楽しむ温泉といえる。",
+    "background": {
+      "body": "田辺市熊野ツーリズムビューローによると、川湯温泉の記録は1630年にさかのぼる。両岸に険しい山が迫り人が住んでいなかったが、道が整備されて1720年に最初の旅館ができた。1800年から1955年までは、温泉水を酒樽に詰めて熊野川を新宮まで下り、大阪へ出荷していた。",
+      "sourceIds": ["src-tbkumano-kawayu"]
+    },
+    "spotType": "area",
+    "genreIds": [
+      "genre-onsen-stay",
+      "genre-experience-activity",
+      "genre-nature-scenery"
+    ],
+    "themeIds": [],
+    "areaId": "area-tanabe",
+    "address": null,
+    "location": null,
+    "officialUrl": "https://www.tb-kumano.jp/en/?p=345",
+    "coverImageId": "img-kawayuonsen-1",
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-akasawa",
+    "slug": "akasawa-shizenkyuyorin",
+    "name": "赤沢自然休養林",
+    "alternateNames": ["赤沢森林鉄道", "赤沢"],
+    "summary": "樹齢300年を超える木曽ヒノキの森。全国初の自然休養林で、森林浴発祥の地とされる。森林鉄道に乗ることもできる。",
+    "overview": "長野県上松町の国有林。林野庁によると、標高900〜1,388mに広がり、日本三大美林の一つとされる樹齢300年以上の木曽ヒノキを中心に、木曽五木（ヒノキ、サワラ、アスナロ、コウヤマキ、ネズコ）が林立する。1969年に全国初の自然休養林に指定され、森林浴発祥の地としても知られる。\n\n車椅子で歩けるコースを含む8つの散策コースがある。かつて木曽地域で使われた森林鉄道の車両が保存・展示されているほか、ディーゼル機関車が引く赤沢森林鉄道に乗ることができる。入園は無料で、開園は春から秋（林野庁の記載では4月29日〜11月7日）。",
+    "editorialPerspective": null,
+    "background": {
+      "body": "林野庁によると、豊臣秀吉は木曽の木材資源を高く評価して木曽谷を直轄領とし、江戸時代には城下町の繁栄とともに大量の木が切り出された。山が荒れたことを危惧した尾張藩は「木一本、首一つ」という厳しいおふれを出して森を守り、今日の木曽の山がよみがえった。明治時代から木曽の山の大部分は皇室の財産「御料林」となり、戦後は国有林として管理されている。",
+      "sourceIds": ["src-rinya-akasawa"]
+    },
+    "spotType": "naturalFeature",
+    "genreIds": [
+      "genre-nature-scenery",
+      "genre-experience-activity",
+      "genre-town-region-transport"
+    ],
+    "themeIds": [],
+    "areaId": "area-agematsu",
+    "address": "長野県木曽郡上松町赤沢自然休養林",
+    "location": null,
+    "officialUrl": "https://www.rinya.maff.go.jp/j/kokuyu_rinya/kokumin_mori/katuyo/reku/rekumori/akasawa.html",
+    "coverImageId": "img-akasawa-1",
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
   }
 ]
