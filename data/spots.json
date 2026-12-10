@@ -401,5 +401,153 @@
     "publicationStatus": "draft",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-tsurugisan",
+    "slug": "tsurugisan",
+    "name": "剣山",
+    "alternateNames": ["剣山（徳島県）", "つるぎさん"],
+    "summary": "西日本で2番目に高い標高1,955mの山。日本百名山の一つで、登山リフトを使って山頂を目指すこともできる。",
+    "overview": "三好市公式観光サイトによると、西日本第二の高峰（標高1,955m）で、日本百名山の一つ。雲海や、紀州・瀬戸内海・足摺岬まで見渡せる眺望で知られる。登山リフトを利用すれば山頂までの山登りを気軽に楽しめ、山登りの初心者にも勧められている。山頂には宿泊施設がある。\n\n入山は無料で、登山リフトは有料。リフトは12月1日から4月中旬まで冬季休業となる。",
+    "editorialPerspective": "確認した登山ガイドの筆者は、登山リフトや山頂の建物・アンテナを除けば、亜高山帯の森と眺望がすばらしい山だと書いている。リフト沿いの登山道ではリフトの場内放送が聞こえるとしつつ、山頂部は植生保護のための木道が整い、隣の次郎笈まで足を延ばす周回を勧めている。\n\nリフトで手軽に上がれる山と、稜線を歩き継ぐ山の両方の顔を持つ。どこまで歩くかで印象が大きく変わる場所といえる。",
+    "background": {
+      "body": "三好市公式観光サイトによると、平家伝説ゆかりの山でもあり、安徳天皇の剣を山中に隠したという伝説からこの名が付いたとされる。山岳信仰の霊山としても知られる。",
+      "sourceIds": ["src-miyoshi-tsurugisan"]
+    },
+    "spotType": "naturalFeature",
+    "genreIds": [
+      "genre-nature-scenery",
+      "genre-experience-activity",
+      "genre-history-culture-folklore"
+    ],
+    "themeIds": [],
+    "areaId": "area-miyoshi-tokushima",
+    "address": "徳島県三好市東祖谷菅生",
+    "location": null,
+    "officialUrl": "https://miyoshi-tourism.jp/spot/117/",
+    "coverImageId": "img-tsurugisan-1",
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-asake-jutaku",
+    "slug": "heike-yashiki-asake",
+    "name": "平家屋敷 阿佐家住宅",
+    "alternateNames": ["阿佐家住宅", "平家屋敷"],
+    "summary": "屋島の戦いに敗れた平家の落人・平国盛が住みついたと紹介される屋敷。徳島県の有形文化財。",
+    "overview": "三好市東祖谷阿佐にある屋敷。三好市公式観光サイトは、屋島の戦いに敗れた平家の落人・平国盛が住みついた平家屋敷と紹介している。建築様式が全国でも珍しいとされ、2000年（平成12年）3月21日付で徳島県の有形文化財に指定された。\n\n外観と内部が一般公開されており、見学は無料。冬季（12月28日〜2月末）は休業する。",
+    "editorialPerspective": null,
+    "background": null,
+    "spotType": "facility",
+    "genreIds": [
+      "genre-history-culture-folklore",
+      "genre-architecture-art-design"
+    ],
+    "themeIds": [],
+    "areaId": "area-miyoshi-tokushima",
+    "address": "徳島県三好市東祖谷阿佐244",
+    "location": null,
+    "officialUrl": "https://miyoshi-tourism.jp/spot/30/",
+    "coverImageId": null,
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-nezamenotoko",
+    "slug": "nezamenotoko",
+    "name": "寝覚の床",
+    "alternateNames": ["寝覚ノ床", "ねざめのとこ"],
+    "summary": "木曽川沿いに奇岩が連なる渓谷。国の名勝で、浦島太郎が目覚めた場所という伝説が残る。",
+    "overview": "長野県の観光公式サイト Go! NAGANO によると、木曽川沿いの岩床で、国の名勝に指定されている。変化に富んだ岩の形と、エメラルドグリーンの川の色で知られる。紅葉の時期（10月下旬〜11月上旬）には色づいた木々が水面に映る。\n\n寝覚の床美術公園の散策や、JR中央線の車窓からの眺めも紹介されている。",
+    "editorialPerspective": "確認したウォーキング情報サイトの投稿は、駐車場から店の並ぶ道を抜け、線路の下をくぐる階段で渓谷に下り、岩を伝って大岩の上の祠まで上がると渓谷全体を見渡せると案内している。そのうえで、車で通りかかるなら立ち寄る価値はあるが、わざわざ遠回りするほどではないとしている。\n\n上から眺めるだけでなく、渓谷に下りて岩の上を歩けるかどうかで受け取り方が変わる場所といえる。",
+    "background": {
+      "body": "Go! NAGANO によると、浦島太郎が300年の眠りから目覚めたのがこの寝覚の床の岩の上だったという伝説がある。",
+      "sourceIds": ["src-gonagano-nezame"]
+    },
+    "spotType": "naturalFeature",
+    "genreIds": ["genre-nature-scenery", "genre-history-culture-folklore"],
+    "themeIds": [],
+    "areaId": "area-agematsu",
+    "address": null,
+    "location": null,
+    "officialUrl": "https://db.go-nagano.net/en/topics_detail6/id=12316",
+    "coverImageId": "img-nezamenotoko-1",
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-tsuboyu",
+    "slug": "yunomine-tsuboyu",
+    "name": "湯の峰温泉 つぼ湯",
+    "alternateNames": ["つぼ湯", "湯の峰温泉"],
+    "summary": "湯の峰温泉の川沿いに建つ小屋の中の、石に囲まれた小さな湯船。1〜2人で30分ずつ貸切で入る。",
+    "overview": "田辺市熊野ツーリズムビューローによると、湯の峰温泉を流れる川のそばの小さな小屋で、石で囲まれた小さな湯船に30分まで貸切で入浴できる。予約はできず、番号札を受け取って順番を待つ。世界遺産に登録された温泉のうち、入浴できる数少ない場所として紹介されている。\n\n湯の峰温泉は約1,800年前に発見されたといわれ、日本最古の温泉の一つと考えられている。湯の色が一日に七回変わるともいわれる。",
+    "editorialPerspective": "確認した記事の筆者は、谷あいの川の上に建つ小さな木造の小屋と、2人がちょうど入れる岩の湯船を紹介している。湯の色が一日に七回変わるといわれるが、2回目の入浴はできず確かめられなかったと書いている。温泉街に大きなコンクリートの建物がなく、山の斜面に小さな木造の家が並ぶ景観にも触れている。\n\n入浴そのものは30分と短い。順番を待つ時間も含めて、温泉街で過ごすつもりで訪れる場所といえる。",
+    "background": {
+      "body": "田辺市熊野ツーリズムビューローによると、湯の峰温泉は1000年以上続く熊野詣の一部で、巡礼者は熊野本宮大社に参拝する前にここで湯垢離（湯による身の清め）をした。重い病に苦しんだ小栗判官がこの湯につかって回復したという伝説があり、「小栗判官と照手姫」として歌舞伎や説経で語り継がれている。",
+      "sourceIds": ["src-tbkumano-yunomine"]
+    },
+    "spotType": "facility",
+    "genreIds": ["genre-onsen-stay", "genre-history-culture-folklore"],
+    "themeIds": [],
+    "areaId": "area-tanabe",
+    "address": null,
+    "location": null,
+    "officialUrl": "https://www.tb-kumano.jp/en/?p=347",
+    "coverImageId": "img-tsuboyu-1",
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-kamikurajinja",
+    "slug": "kamikura-jinja",
+    "name": "神倉神社",
+    "alternateNames": ["ゴトビキ岩", "神倉山"],
+    "summary": "熊野の神々が最初に降臨したと伝わるゴトビキ岩を御神体とする神社。538段の急な石段の上にある。",
+    "overview": "熊野速玉大社の摂社。熊野速玉大社によると、大社から南へ1kmほどの神倉山にあり、急な石段を登った先に御神体の磐座「ゴトビキ岩」がある。「ゴトビキ」は熊野地方の方言でひきがえるの意味。\n\n参道は538段の急な石段「男坂」と、比較的なだらかな迂回路「女坂」の2つ。男坂は自然石を積み上げた「鎌倉積み」で、建久4年（1193年）に源頼朝が寄進したと伝えられる。石段の麓には杖が置かれている。神倉神社の御神札・御朱印は熊野速玉大社で受けられる（土日祝日は神倉神社の社務所で受けられる場合がある）。",
+    "editorialPerspective": "確認した記事の筆者は、500段を超える石段を登り、体力には自信があったが汗だくになったと書いている。段の高さや奥行きが不揃いで、下りも慎重に歩く必要があったとし、境内からは新宮の街と太平洋を見渡せると記している。\n\nロープウェイや車道のような別の道はなく、自分の足で登ること自体が参拝の一部になっている。足腰に不安がある場合は、女坂を使うか、麓の鳥居から拝礼することも公式に案内されている。",
+    "background": {
+      "body": "熊野速玉大社によると、熊野の神々は太古の昔、まず神倉山のゴトビキ岩に降臨したと伝えられる。『日本書紀』神武天皇紀の「天ノ磐盾」は、ゴトビキ岩をいただく神倉山の峻崖とされる。毎年2月6日には、白装束の「上り子」が松明を手に石段を駆け下りる御燈祭り（重要無形民俗文化財）が行われる。",
+      "sourceIds": ["src-hayatama-gotobiki", "src-hayatama-history"]
+    },
+    "spotType": "facility",
+    "genreIds": ["genre-history-culture-folklore", "genre-nature-scenery"],
+    "themeIds": [],
+    "areaId": "area-shingu",
+    "address": null,
+    "location": null,
+    "officialUrl": "https://kumanohayatama.jp/gotobiki/",
+    "coverImageId": "img-kamikurajinja-1",
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-kumanohayatamataisha",
+    "slug": "kumanohayatamataisha",
+    "name": "熊野速玉大社",
+    "alternateNames": ["速玉大社", "新宮"],
+    "summary": "熊野三山の一社。神倉山から神々が遷ったと伝わる社地に建ち、「新宮」の名の由来とされる。",
+    "overview": "熊野本宮大社、熊野那智大社とともに熊野三山の一つ。熊野速玉大社によると、熊野速玉大神と熊野夫須美大神の二柱を主祭神とする。\n\n開門時間は午前6時から午後5時。境内には熊野神宝館がある。摂社の神倉神社と、どちらから参拝してもよいとしている。",
+    "editorialPerspective": null,
+    "background": {
+      "body": "熊野速玉大社によると、神倉山に降臨した熊野の神々は、熊野川対岸の石淵（現在の貴祢谷）を経て、景行天皇58年に現在の社地へ遷ったと伝えられる。旧社地（神倉・石淵）に対して現在の社地を「新宮」と呼ぶようになったのが、その名の由来とされる。2028年（令和10年）に御創建1900年を迎えるとしている。",
+      "sourceIds": ["src-hayatama-history"]
+    },
+    "spotType": "facility",
+    "genreIds": ["genre-history-culture-folklore"],
+    "themeIds": [],
+    "areaId": "area-shingu",
+    "address": "和歌山県新宮市新宮1",
+    "location": null,
+    "officialUrl": "https://kumanohayatama.jp/",
+    "coverImageId": "img-kumanohayatamataisha-1",
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
   }
 ]

@@ -493,5 +493,23 @@
     "parentId": "area-wakayama",
     "description": null,
     "sortOrder": 0
+  },
+  {
+    "id": "area-agematsu",
+    "slug": "agematsu",
+    "name": "上松町",
+    "areaType": "municipality",
+    "parentId": "area-nagano",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-shingu",
+    "slug": "shingu",
+    "name": "新宮市",
+    "areaType": "municipality",
+    "parentId": "area-wakayama",
+    "description": null,
+    "sortOrder": 0
   }
 ]
