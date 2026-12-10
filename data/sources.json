@@ -1898,5 +1898,43 @@
     "duplicateGroupId": null,
     "reviewStatus": "unreviewed",
     "notes": "2026-12-10 取得。本文の一部は三好市公式観光サイトの紹介文と同じ表現。投稿日は確認できなかった。"
+  },
+  {
+    "id": "src-mlit-wakihonjin-okuya",
+    "url": "https://www.mlit.go.jp/tagengo-db/R1-01500.html",
+    "canonicalUrl": null,
+    "title": "林家住宅 脇本陣奥谷",
+    "platform": "観光庁 地域観光資源の多言語解説文データベース",
+    "sourceType": "official",
+    "language": "ja",
+    "publishedAt": null,
+    "collectedAt": "2026-12-10",
+    "checkedAt": null,
+    "authorContext": null,
+    "authorIdentifierHash": null,
+    "usageRightsStatus": "unconfirmed",
+    "availability": "available",
+    "duplicateGroupId": null,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。日本語・英語の解説文。"
+  },
+  {
+    "id": "src-4travel-nagiso-shiryokan",
+    "url": "https://4travel.jp/dm_shisetsu/10014229",
+    "canonicalUrl": null,
+    "title": "南木曽町歴史資料館 クチコミ・アクセス・周辺情報｜木曽・塩尻",
+    "platform": "フォートラベル",
+    "sourceType": "review",
+    "language": "ja",
+    "publishedAt": null,
+    "collectedAt": "2026-12-10",
+    "checkedAt": null,
+    "authorContext": "脇本陣奥谷に隣接する南木曽町歴史資料館のクチコミ一覧。脇本陣奥谷に触れる投稿を含む。",
+    "authorIdentifierHash": null,
+    "usageRightsStatus": "unconfirmed",
+    "availability": "available",
+    "duplicateGroupId": null,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。一覧ページの抜粋のみ確認。"
   }
 ]

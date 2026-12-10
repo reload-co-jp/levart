@@ -967,5 +967,39 @@
     "spotMatchConfidence": "high",
     "reviewStatus": "unreviewed",
     "checkedAt": null
+  },
+  {
+    "id": "ev-wakihonjin-okuya-1",
+    "sourceId": "src-4travel-nagiso-shiryokan",
+    "spotId": "spot-wakihonjin-okuya",
+    "firsthandStatus": "firsthand",
+    "experienceType": "visit",
+    "experienceContext": "旅行時期 2023年1月のクチコミ",
+    "aspectTagIds": ["historyMyth"],
+    "sentiment": "positive",
+    "evidenceSummary": "明治初めの建物が残る脇本陣奥谷について、妻籠観光はまずここで「勉強」するとよいと記述。",
+    "expectationGap": null,
+    "caveats": "一覧ページの抜粋のみ確認。",
+    "effortReward": null,
+    "spotMatchConfidence": "high",
+    "reviewStatus": "unreviewed",
+    "checkedAt": null
+  },
+  {
+    "id": "ev-wakihonjin-okuya-2",
+    "sourceId": "src-4travel-nagiso-shiryokan",
+    "spotId": "spot-wakihonjin-okuya",
+    "firsthandStatus": "firsthand",
+    "experienceType": "visit",
+    "experienceContext": "旅行時期 2024年7月のクチコミ",
+    "aspectTagIds": ["hospitality"],
+    "sentiment": "positive",
+    "evidenceSummary": "脇本陣奥谷と歴史資料館の入館料などを説明し、スタッフの説明がおもしろかったと記述。訪問時は妻籠宿本陣の開館日が土日だけになっていたので、事前に確認した方がよいとしている。",
+    "expectationGap": null,
+    "caveats": "一覧ページの抜粋のみ確認。",
+    "effortReward": null,
+    "spotMatchConfidence": "high",
+    "reviewStatus": "unreviewed",
+    "checkedAt": null
   }
 ]

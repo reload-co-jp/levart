@@ -1156,5 +1156,32 @@
     "publicationStatus": "draft",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-wakihonjin-okuya",
+    "slug": "tsumago-wakihonjin-okuya",
+    "name": "脇本陣奥谷",
+    "alternateNames": ["林家住宅", "妻籠宿 脇本陣"],
+    "summary": "妻籠宿で脇本陣を務め、造り酒屋も営んだ林家の住宅。囲炉裏の間や、明治天皇が休憩した部屋が残る。",
+    "overview": "観光庁の多言語解説文によると、妻籠宿の脇本陣を務めた林家は造り酒屋も営み、現在のチケット売り場はかつての酒樽の倉庫だった。玄関の右側には囲炉裏の間があり、家族は序列で決められた場所に座った。煙突のない囲炉裏の煙で、ヒノキの建物は年月とともに煤で黒くなった。\n\n1880年6月28日には明治天皇が短い休憩に立ち寄り、庭園へ通じる門から入って右奥の部屋を使った。奥には林家の日用品や1679年当初の建物の模型、島崎藤村ゆかりの書簡や初版本を展示する小さな博物館がある。",
+    "editorialPerspective": "確認したクチコミには、明治初めの建物が残る脇本陣で、妻籠観光はまずここで「勉強」するとよいという声や、スタッフの説明がおもしろかったという声がある。\n\n観光庁の解説によると、妻籠宿の保存と復元について話し合う最初の会合は、1967年にこの家の囲炉裏端で開かれた。町並みを歩く前に寄ると、妻籠がなぜ今の姿で残ったのかが見えてくる。",
+    "background": {
+      "body": "観光庁の多言語解説文によると、1892年に国道、1909年に鉄道が木曽谷に開通すると、中山道は便利な街道としての役目を終え、宿場も旅人に必要とされなくなった。宿泊客が少なかったことが、かえって妻籠宿全体と脇本陣を取り壊しや建て替えから救ったという。",
+      "sourceIds": ["src-mlit-wakihonjin-okuya"]
+    },
+    "spotType": "facility",
+    "genreIds": [
+      "genre-history-culture-folklore",
+      "genre-architecture-art-design"
+    ],
+    "themeIds": [],
+    "areaId": "area-nagiso",
+    "address": null,
+    "location": null,
+    "officialUrl": null,
+    "coverImageId": null,
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-10",
+    "updatedAt": "2026-12-10"
   }
 ]

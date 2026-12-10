@@ -1324,5 +1324,18 @@
     "needsRecheck": false,
     "reviewStatus": "unreviewed",
     "notes": "2026-12-10 取得。三好市公式観光サイト。"
+  },
+  {
+    "id": "fact-wakihonjin-okuya-fee",
+    "spotId": "spot-wakihonjin-okuya",
+    "factType": "fee",
+    "value": "脇本陣奥谷と歴史資料館の入館料は600円。妻籠宿本陣を含む3館共通入館料は700円。",
+    "sourceUrl": "https://4travel.jp/dm_shisetsu/10014229",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": true,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-10 取得。2024年7月訪問のクチコミによる。公式の料金表は確認できていない。"
   }
 ]
