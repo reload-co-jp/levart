@@ -1033,5 +1033,41 @@
     "rightsStatus": "cleared",
     "reviewStatus": "approved",
     "checkedAt": "2026-12-10"
+  },
+  {
+    "id": "img-tosonkinenkan-1",
+    "file": { "storage": "local", "path": "/images/tosonkinenkan-1.jpg" },
+    "alt": "石畳の先に建つ藤村記念館の黒い門。脇に「藤村記念館」と刻まれた石柱と案内板が立つ",
+    "width": 1600,
+    "height": 1200,
+    "spotIds": ["spot-tosonkinenkan"],
+    "articleIds": [],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gate_of_Toson_Memorial_Museum.JPG",
+    "creator": "そらみみ",
+    "creditText": "写真: そらみみ（Wikimedia Commons）",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "usageTerms": "Wikimedia Commons から取得し、縮小・再圧縮して掲載。ライセンスは継承条件（SA）付き。撮影 2014-02-04。",
+    "rightsStatus": "cleared",
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-10"
+  },
+  {
+    "id": "img-iyakei-1",
+    "file": { "storage": "local", "path": "/images/iyakei-1.jpg" },
+    "alt": "断崖から突き出た岩の先に立つ小便小僧の像。はるか下に谷底の川が見える",
+    "width": 1280,
+    "height": 854,
+    "spotIds": ["spot-iyakei-shonbenkozo"],
+    "articleIds": [],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E7%A5%96%E8%B0%B7%E6%B8%93%E3%81%AE%E5%B0%8F%E4%BE%BF%E5%B0%8F%E5%83%A7_-_panoramio_(1).jpg",
+    "creator": "ball banban",
+    "creditText": "写真: ball banban（Wikimedia Commons）",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "usageTerms": "Wikimedia Commons から取得し、縮小・再圧縮して掲載。撮影日不明（Panoramio への掲載は2010-05-23）。",
+    "rightsStatus": "cleared",
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-10"
   }
 ]

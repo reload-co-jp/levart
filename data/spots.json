@@ -1110,7 +1110,7 @@
     "address": "岐阜県中津川市馬籠4256-1",
     "location": null,
     "officialUrl": "http://toson.jp/",
-    "coverImageId": null,
+    "coverImageId": "img-tosonkinenkan-1",
     "publicationStatus": "draft",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
@@ -1152,7 +1152,7 @@
     "address": null,
     "location": null,
     "officialUrl": "https://miyoshi-tourism.jp/spot/65/",
-    "coverImageId": null,
+    "coverImageId": "img-iyakei-1",
     "publicationStatus": "draft",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
