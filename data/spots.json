@@ -957,7 +957,7 @@
     "address": null,
     "location": null,
     "officialUrl": "https://www.koyasan.or.jp/meguru/",
-    "coverImageId": null,
+    "coverImageId": "img-koyasandaimon-1",
     "publicationStatus": "draft",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
@@ -981,7 +981,7 @@
     "address": null,
     "location": null,
     "officialUrl": "https://www.koyasan.or.jp/meguru/",
-    "coverImageId": null,
+    "coverImageId": "img-tokugawareidai-1",
     "publicationStatus": "draft",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
@@ -1009,7 +1009,7 @@
     "address": null,
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-kisohirasawa-1",
     "publicationStatus": "draft",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
