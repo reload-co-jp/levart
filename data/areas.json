@@ -538,5 +538,14 @@
     "parentId": "area-toyama",
     "description": null,
     "sortOrder": 0
+  },
+  {
+    "id": "area-tsuruoka",
+    "slug": "tsuruoka",
+    "name": "鶴岡市",
+    "areaType": "municipality",
+    "parentId": "area-yamagata",
+    "description": null,
+    "sortOrder": 0
   }
 ]
