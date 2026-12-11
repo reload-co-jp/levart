@@ -565,5 +565,14 @@
     "parentId": "area-kagawa",
     "description": null,
     "sortOrder": 0
+  },
+  {
+    "id": "area-yakushima",
+    "slug": "yakushima",
+    "name": "屋久島町",
+    "areaType": "municipality",
+    "parentId": "area-kagoshima",
+    "description": null,
+    "sortOrder": 0
   }
 ]
