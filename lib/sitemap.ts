@@ -18,6 +18,7 @@ export const buildSitemap = (
     { url: url(paths.articles()) },
     { url: url(paths.routes()) },
     { url: url(paths.reviews()) },
+    { url: url(paths.stats()) },
     ...pub.spots.map((s) => ({
       url: url(paths.spot(s.slug)),
       lastModified: s.updatedAt,

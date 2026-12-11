@@ -21,4 +21,5 @@ export const paths = {
   routes: () => "/routes/",
   route: (slug: string) => `/routes/${slug}/`,
   reviews: () => "/reviews/",
+  stats: () => "/stats/",
 }
