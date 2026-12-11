@@ -547,5 +547,23 @@
     "parentId": "area-yamagata",
     "description": null,
     "sortOrder": 0
+  },
+  {
+    "id": "area-naoshima",
+    "slug": "naoshima",
+    "name": "直島町",
+    "areaType": "municipality",
+    "parentId": "area-kagawa",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-tonosho",
+    "slug": "tonosho",
+    "name": "土庄町",
+    "areaType": "municipality",
+    "parentId": "area-kagawa",
+    "description": null,
+    "sortOrder": 0
   }
 ]
