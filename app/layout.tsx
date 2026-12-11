@@ -68,6 +68,7 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
             <Link href={paths.articles()}>記事</Link>
             <Link href={paths.routes()}>ルート</Link>
             <Link href={paths.reviews()}>参考レビュー</Link>
+            <Link href={paths.stats()}>統計</Link>
           </nav>
         </Header>
         <Main>{children}</Main>

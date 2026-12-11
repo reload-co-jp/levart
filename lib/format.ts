@@ -44,6 +44,14 @@ export const experienceTypeLabels = {
   other: "その他",
 } as const
 
+export const sentimentLabels = {
+  positive: "肯定的",
+  mixed: "肯定・否定の両面",
+  negative: "否定的",
+  neutral: "中立",
+  unclear: "判断できない",
+} as const
+
 export const sourceTypeLabels = {
   review: "レビュー",
   forumPost: "掲示板への投稿",
