@@ -4691,5 +4691,83 @@
     "needsRecheck": false,
     "reviewStatus": "unreviewed",
     "notes": "2026-12-11 取得。屋久島観光協会。"
+  },
+  {
+    "id": "fact-ouchijuku-openinghours",
+    "spotId": "spot-ouchijuku",
+    "factType": "openingHours",
+    "value": "店舗兼住居のため営業時間は店舗ごとに異なる。午前9時から午後4時頃の来訪で開店中の店舗が多い。天候や各家の都合で早じまい・休業の場合あり。",
+    "sourceUrl": "https://ouchi-juku.com/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。大内宿観光協会。月ごとの店舗営業日カレンダーを公開。"
+  },
+  {
+    "id": "fact-ouchijuku-other",
+    "spotId": "spot-ouchijuku",
+    "factType": "other",
+    "value": "駐車料金は当日現金払い。バス駐車場は到着順の案内で予約不可。駐車料金の一部は一般財団法人大内宿保存整備財団が景観保存に活用。",
+    "sourceUrl": "https://ouchi-juku.com/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。大内宿観光協会。"
+  },
+  {
+    "id": "fact-oirasekeiryu-seasonaloperation",
+    "spotId": "spot-oirasekeiryu",
+    "factType": "seasonalOperation",
+    "value": "景観維持のため、昼間は子ノ口の水門を開いて一定の水を流し、夜間や冬期は水門がほぼ閉じられる。その間は支流からの水が主となり水位が下がる。",
+    "sourceUrl": "https://towadako.or.jp/sansaku-map/oirase-nenokuchi/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。十和田湖国立公園協会（散策マップ）。"
+  },
+  {
+    "id": "fact-tsurunoyu-fee",
+    "spotId": "spot-tsurunoyu",
+    "factType": "fee",
+    "value": "日帰り入浴 大人700円、小人300円。タオル販売200円。",
+    "sourceUrl": "https://www.tsurunoyu.com/FONDMENT/t-onsen.html",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。鶴の湯温泉公式サイト。"
+  },
+  {
+    "id": "fact-tsurunoyu-closeddays",
+    "spotId": "spot-tsurunoyu",
+    "factType": "closedDays",
+    "value": "毎週月曜日は風呂清掃のため日帰り入浴休み（月曜が祝祭日の場合は直近の平日）。",
+    "sourceUrl": "https://www.tsurunoyu.com/FONDMENT/t-onsen.html",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。鶴の湯温泉公式サイト。"
+  },
+  {
+    "id": "fact-tsurunoyu-access",
+    "spotId": "spot-tsurunoyu",
+    "factType": "access",
+    "value": "JR田沢湖駅前から羽後交通バス乳頭温泉行（1時間に1本）。宿泊者は田沢湖駅到着時に電話すると、アルパこまくさバス停まで送迎車が迎えに来る。",
+    "sourceUrl": "https://www.tsurunoyu.com/FONDMENT/t-ko-tu.html",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。鶴の湯温泉公式サイト（交通案内）。"
   }
 ]

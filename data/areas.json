@@ -574,5 +574,32 @@
     "parentId": "area-kagoshima",
     "description": null,
     "sortOrder": 0
+  },
+  {
+    "id": "area-shimogo",
+    "slug": "shimogo",
+    "name": "下郷町",
+    "areaType": "municipality",
+    "parentId": "area-fukushima",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-towada",
+    "slug": "towada",
+    "name": "十和田市",
+    "areaType": "municipality",
+    "parentId": "area-aomori",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-semboku",
+    "slug": "semboku",
+    "name": "仙北市",
+    "areaType": "municipality",
+    "parentId": "area-akita",
+    "description": null,
+    "sortOrder": 0
   }
 ]
