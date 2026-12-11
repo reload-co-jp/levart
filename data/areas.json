@@ -664,5 +664,23 @@
     "parentId": "area-fukushima",
     "description": null,
     "sortOrder": 0
+  },
+  {
+    "id": "area-uji",
+    "slug": "uji",
+    "name": "宇治市",
+    "areaType": "municipality",
+    "parentId": "area-kyoto",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-takayama",
+    "slug": "takayama",
+    "name": "高山市",
+    "areaType": "municipality",
+    "parentId": "area-gifu",
+    "description": null,
+    "sortOrder": 0
   }
 ]
