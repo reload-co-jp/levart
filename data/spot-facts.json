@@ -2845,5 +2845,70 @@
     "needsRecheck": false,
     "reviewStatus": "unreviewed",
     "notes": "2026-12-11 取得。馬籠観光協会。"
+  },
+  {
+    "id": "fact-seigantoji-sanjunoto-openinghours",
+    "spotId": "spot-seigantoji-sanjunoto",
+    "factType": "openingHours",
+    "value": "8:30〜16:00。",
+    "sourceUrl": "https://nachikan.jp/spot/2484/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。那智勝浦観光サイト。"
+  },
+  {
+    "id": "fact-seigantoji-sanjunoto-fee",
+    "spotId": "spot-seigantoji-sanjunoto",
+    "factType": "fee",
+    "value": "大人300円、子ども200円。障がい者手帳の提示で本人無料。",
+    "sourceUrl": "https://nachikan.jp/spot/2484/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。那智勝浦観光サイト。"
+  },
+  {
+    "id": "fact-seigantoji-sanjunoto-access",
+    "spotId": "spot-seigantoji-sanjunoto",
+    "factType": "access",
+    "value": "那智山青岸渡寺本堂から徒歩10分。",
+    "sourceUrl": "https://nachikan.jp/spot/2484/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。那智勝浦観光サイト。"
+  },
+  {
+    "id": "fact-bentenjima-access",
+    "spotId": "spot-bentenjima",
+    "factType": "access",
+    "value": "潮位が約30cm前後まで下がると歩いて渡れる場合がある。潮位が30cm前後でも、風・波・雨・海況により渡れない場合がある。訪問前に干潮時刻と潮位を確認する。",
+    "sourceUrl": "https://nachikan.jp/spot/9585/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。那智勝浦観光サイト。"
+  },
+  {
+    "id": "fact-myooin-other",
+    "spotId": "spot-myooin",
+    "factType": "other",
+    "value": "本尊の赤不動は毎年4月28日に開帳。",
+    "sourceUrl": "https://www.koya.org/pray/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。参りませう高野山へ（高野町観光協会）。"
   }
 ]
