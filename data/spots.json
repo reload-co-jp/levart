@@ -1179,9 +1179,33 @@
     "address": null,
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-wakihonjinokuya-1",
     "publicationStatus": "draft",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "spot-goryokan",
+    "slug": "kiso-goryokan",
+    "name": "御料館（旧帝室林野局木曽支局庁舎）",
+    "alternateNames": ["御料館"],
+    "summary": "1927年に建てられた旧帝室林野局木曽支局の庁舎。木曽谷で最大の洋風建築で、八角の塔屋やアールデコの内装が残る。見学無料。",
+    "overview": "木曽町によると、御料館は昭和2年（1927年）に建築された旧帝室林野局木曽支局の庁舎で、木曽谷エリアでは最大の洋風建築物。平成22年に木曽町が取得して保存・復元工事を行い、平成26年から一般公開している。\n\n三方にアーチを持つ玄関の車寄せ、屋根中央の八角の塔屋、内装のアールデコ様式の意匠が特徴で、木曽町の有形文化財に指定されている。館内では林業の資料や標本を展示し、子どもが木に親しめる木育ルームもある。",
+    "editorialPerspective": "帝室林野局は皇室の森林を管理した役所。宿場や関所が語る街道の歴史とは別に、木曽の山の木がどう管理されてきたかに目を向ける入口として、福島関所跡や山村代官屋敷とあわせて訪ねたい。",
+    "background": null,
+    "spotType": "facility",
+    "genreIds": [
+      "genre-architecture-art-design",
+      "genre-history-culture-folklore"
+    ],
+    "themeIds": [],
+    "areaId": "area-kiso-machi",
+    "address": "長野県木曽郡木曽町福島5471番地1",
+    "location": null,
+    "officialUrl": "https://www.town-kiso.com/facility/100023/",
+    "coverImageId": "img-goryokan-1",
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11"
   }
 ]

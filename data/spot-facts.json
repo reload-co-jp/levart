@@ -1337,5 +1337,44 @@
     "needsRecheck": true,
     "reviewStatus": "unreviewed",
     "notes": "2026-12-10 取得。2024年7月訪問のクチコミによる。公式の料金表は確認できていない。"
+  },
+  {
+    "id": "fact-goryokan-openinghours",
+    "spotId": "spot-goryokan",
+    "factType": "openingHours",
+    "value": "4月〜10月 9:00〜17:00、11月〜3月 10:00〜16:00。",
+    "sourceUrl": "https://www.town-kiso.com/facility/100023/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。木曽町公式サイト。"
+  },
+  {
+    "id": "fact-goryokan-closeddays",
+    "spotId": "spot-goryokan",
+    "factType": "closedDays",
+    "value": "毎週月曜日（祝日の場合は翌平日）、年末年始。",
+    "sourceUrl": "https://www.town-kiso.com/facility/100023/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。木曽町公式サイト。"
+  },
+  {
+    "id": "fact-goryokan-fee",
+    "spotId": "spot-goryokan",
+    "factType": "fee",
+    "value": "見学のみは無料。会議室の利用は有料（要予約）。",
+    "sourceUrl": "https://www.town-kiso.com/facility/100023/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。木曽町公式サイト。"
   }
 ]

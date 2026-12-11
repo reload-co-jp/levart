@@ -1936,5 +1936,24 @@
     "duplicateGroupId": null,
     "reviewStatus": "unreviewed",
     "notes": "2026-12-10 取得。一覧ページの抜粋のみ確認。"
+  },
+  {
+    "id": "src-kiso-goryokan",
+    "url": "https://www.town-kiso.com/facility/100023/",
+    "canonicalUrl": null,
+    "title": "御料館（旧帝室林野局木曽支局庁舎） - 木曽町公式サイト",
+    "platform": "木曽町公式サイト",
+    "sourceType": "official",
+    "language": "ja",
+    "publishedAt": null,
+    "collectedAt": "2026-12-11",
+    "checkedAt": null,
+    "authorContext": null,
+    "authorIdentifierHash": null,
+    "usageRightsStatus": "unconfirmed",
+    "availability": "available",
+    "duplicateGroupId": null,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。更新日は令和8年4月2日。開館期間・休館日・利用時間・利用料の記載あり。"
   }
 ]
