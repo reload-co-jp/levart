@@ -2767,5 +2767,83 @@
     "needsRecheck": false,
     "reviewStatus": "unreviewed",
     "notes": "2026-12-11 取得。奈良井宿観光協会。"
+  },
+  {
+    "id": "fact-magome-wakihonjin-openinghours",
+    "spotId": "spot-magome-wakihonjin",
+    "factType": "openingHours",
+    "value": "9:00〜17:00。",
+    "sourceUrl": "https://kiso-magome.com/spots/39",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。馬籠観光協会。"
+  },
+  {
+    "id": "fact-magome-wakihonjin-closeddays",
+    "spotId": "spot-magome-wakihonjin",
+    "factType": "closedDays",
+    "value": "不定休。",
+    "sourceUrl": "https://kiso-magome.com/spots/39",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。馬籠観光協会。"
+  },
+  {
+    "id": "fact-magome-wakihonjin-fee",
+    "spotId": "spot-magome-wakihonjin",
+    "factType": "fee",
+    "value": "入館料 大人300円、学生100円。",
+    "sourceUrl": "https://kiso-magome.com/spots/39",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。馬籠観光協会。"
+  },
+  {
+    "id": "fact-shimizuya-openinghours",
+    "spotId": "spot-shimizuya",
+    "factType": "openingHours",
+    "value": "8:00〜17:00（12〜3月は8:30〜16:30）。",
+    "sourceUrl": "https://kiso-magome.com/spots/43",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。馬籠観光協会。"
+  },
+  {
+    "id": "fact-shimizuya-closeddays",
+    "spotId": "spot-shimizuya",
+    "factType": "closedDays",
+    "value": "不定休。",
+    "sourceUrl": "https://kiso-magome.com/spots/43",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。馬籠観光協会。"
+  },
+  {
+    "id": "fact-shimizuya-fee",
+    "spotId": "spot-shimizuya",
+    "factType": "fee",
+    "value": "入館料 大人300円、学生100円。",
+    "sourceUrl": "https://kiso-magome.com/spots/43",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。馬籠観光協会。"
   }
 ]
