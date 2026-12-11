@@ -628,5 +628,41 @@
     "parentId": "area-okinawa",
     "description": null,
     "sortOrder": 0
+  },
+  {
+    "id": "area-shodoshima",
+    "slug": "shodoshima",
+    "name": "小豆島町",
+    "areaType": "municipality",
+    "parentId": "area-kagawa",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-karatsu",
+    "slug": "karatsu",
+    "name": "唐津市",
+    "areaType": "municipality",
+    "parentId": "area-saga",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-aizuwakamatsu",
+    "slug": "aizuwakamatsu",
+    "name": "会津若松市",
+    "areaType": "municipality",
+    "parentId": "area-fukushima",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-kitakata",
+    "slug": "kitakata",
+    "name": "喜多方市",
+    "areaType": "municipality",
+    "parentId": "area-fukushima",
+    "description": null,
+    "sortOrder": 0
   }
 ]
