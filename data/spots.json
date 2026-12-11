@@ -4404,5 +4404,54 @@
     "publicationStatus": "draft",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
+  },
+  {
+    "id": "spot-hakodateasaichi",
+    "slug": "hakodate-asaichi",
+    "name": "函館朝市",
+    "alternateNames": ["Hakodate Morning Market"],
+    "summary": "JR函館駅前に約250店が集まる朝市。カニや鮭などの海産物、農家直売の青果、海鮮丼の食堂が並ぶ。",
+    "overview": "函館朝市の公式サイトによると、函館朝市は昭和20年、駅前広場の一角で農家の人々が野菜を立ち売りしたのが始まりとされる。現在は広さ約1万坪（約3ha）に約250店舗（組合加盟店は約150店舗）が集まり、カニや鮭などの海産物、農家直売の青果、海鮮丼などを出す飲食店が営業している。",
+    "editorialPerspective": null,
+    "background": null,
+    "spotType": "area",
+    "genreIds": [
+      "genre-food-sake-local-products",
+      "genre-town-region-transport"
+    ],
+    "themeIds": [],
+    "areaId": "area-hakodate",
+    "address": null,
+    "location": null,
+    "officialUrl": "https://www.hakodate-asaichi.com/about/",
+    "coverImageId": null,
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "id": "spot-ginzanonsen",
+    "slug": "ginzan-onsen",
+    "name": "銀山温泉",
+    "alternateNames": ["Ginzan Onsen"],
+    "summary": "江戸初期の延沢銀山に由来する山形・尾花沢の温泉街。大正末期〜昭和初期の洋風木造多層旅館が銀山川の両岸に並ぶ。",
+    "overview": "銀山温泉の公式サイトによると、銀山温泉の名は江戸時代初期の大銀山「延沢銀山」に由来する。大正2年の銀山川の大洪水でほとんどの宿が流されたのち、大正末期から昭和初期に建てられた洋風木造多層の旅館が銀山川の両岸に軒を並べ、独特の景観をつくっている。温泉街からは散策コースが延び、白銀の滝や銀鉱洞方面へ歩ける。",
+    "editorialPerspective": null,
+    "background": null,
+    "spotType": "area",
+    "genreIds": [
+      "genre-onsen-stay",
+      "genre-architecture-art-design",
+      "genre-history-culture-folklore"
+    ],
+    "themeIds": [],
+    "areaId": "area-obanazawa",
+    "address": null,
+    "location": null,
+    "officialUrl": "https://www.ginzanonsen.jp/",
+    "coverImageId": null,
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11"
   }
 ]

@@ -5497,5 +5497,83 @@
     "needsRecheck": false,
     "reviewStatus": "unreviewed",
     "notes": "2026-12-11 取得。岐阜県観光公式サイト。"
+  },
+  {
+    "id": "fact-hakodateasaichi-openinghours",
+    "spotId": "spot-hakodateasaichi",
+    "factType": "openingHours",
+    "value": "1月〜4月 6:00〜14:00過ぎ、5月〜12月 5:00〜14:00過ぎ。店舗により異なる。",
+    "sourceUrl": "https://www.hakodate-asaichi.com/about/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。函館朝市公式サイト。"
+  },
+  {
+    "id": "fact-hakodateasaichi-closeddays",
+    "spotId": "spot-hakodateasaichi",
+    "factType": "closedDays",
+    "value": "年中無休。店舗により異なる。",
+    "sourceUrl": "https://www.hakodate-asaichi.com/about/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。函館朝市公式サイト。"
+  },
+  {
+    "id": "fact-hakodateasaichi-access",
+    "spotId": "spot-hakodateasaichi",
+    "factType": "access",
+    "value": "JR函館駅から徒歩約1分、市電函館駅前電停から徒歩約2分。駐車場は約350台（20分100円、組合加盟店で2,200円以上の利用で60分無料）。",
+    "sourceUrl": "https://www.hakodate-asaichi.com/access/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。函館朝市公式サイト（アクセス・概要ページ）。"
+  },
+  {
+    "id": "fact-ginzanonsen-access",
+    "spotId": "spot-ginzanonsen",
+    "factType": "access",
+    "value": "車は東北中央自動車道尾花沢ICから約30分。県道29号線（背あぶり峠）は利用しないよう案内あり。国道347号は冬期閉鎖。鉄道はJR大石田駅からバスで約40分（尾花沢乗換）。",
+    "sourceUrl": "https://www.ginzanonsen.jp/access/",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。銀山温泉公式サイト（アクセス）。"
+  },
+  {
+    "id": "fact-ginzanonsen-seasonaloperation",
+    "spotId": "spot-ginzanonsen",
+    "factType": "seasonalOperation",
+    "value": "2025〜2026年度は冬季（2025年12月20日〜2026年3月1日）に県道188号線の大正浪漫館〜銀山温泉間で日帰り客のマイカー・県外タクシー等の進入を規制し、大正浪漫館の駐車場からシャトルバス（20分間隔）に乗り換える方式を実施した。2026〜2027年度の期間・内容は要確認。",
+    "sourceUrl": "https://www.ginzanonsen.jp/%E3%80%90%E8%8B%B1%E4%B8%AD%E8%AA%9E%E3%80%912025%E5%86%AC%E3%83%9E%E3%82%A4%E3%82%AB%E3%83%BC%E8%A6%8F%E5%88%B6%E6%A1%88%E5%86%852.pdf",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": true,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。銀山温泉組合の Park & Ride 案内PDF（2025〜2026年度版）。公式トップに冬季入場券の購入案内リンクもあり、内容未確認。"
+  },
+  {
+    "id": "fact-ginzanonsen-other",
+    "spotId": "spot-ginzanonsen",
+    "factType": "other",
+    "value": "初雪からみどりの日（山開き）までは足場が悪く、坑道（銀鉱洞）方面へ入山できない。",
+    "sourceUrl": "https://www.ginzanonsen.jp/ginzan/walk.html",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。銀山温泉公式サイト（散策）。"
   }
 ]

@@ -682,5 +682,23 @@
     "parentId": "area-gifu",
     "description": null,
     "sortOrder": 0
+  },
+  {
+    "id": "area-hakodate",
+    "slug": "hakodate",
+    "name": "函館市",
+    "areaType": "municipality",
+    "parentId": "area-hokkaido",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-obanazawa",
+    "slug": "obanazawa",
+    "name": "尾花沢市",
+    "areaType": "municipality",
+    "parentId": "area-yamagata",
+    "description": null,
+    "sortOrder": 0
   }
 ]
