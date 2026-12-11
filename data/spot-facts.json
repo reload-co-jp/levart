@@ -1493,5 +1493,31 @@
     "needsRecheck": false,
     "reviewStatus": "unreviewed",
     "notes": "2026-12-11 取得。木曽町公式サイト（更新日 令和5年2月27日）。"
+  },
+  {
+    "id": "fact-kisonoohashi-access",
+    "spotId": "spot-kisonoohashi",
+    "factType": "access",
+    "value": "長野県塩尻市奈良井1343-49。",
+    "sourceUrl": "https://www.naraijuku.com/?p=576",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。奈良井宿観光協会。所在地のみ記載。"
+  },
+  {
+    "id": "fact-tadachinotaki-access",
+    "spotId": "spot-tadachinotaki",
+    "factType": "access",
+    "value": "遊歩道の入口は粒栗駐車場。滝を経由して一周するのにおよそ4時間。",
+    "sourceUrl": "https://www.go-nagano.net/nature-and-outdoors/id17930",
+    "checkedAt": null,
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "unreviewed",
+    "notes": "2026-12-11 取得。Go! NAGANO 特集記事。"
   }
 ]

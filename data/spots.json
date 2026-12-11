@@ -1273,5 +1273,50 @@
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
+  },
+  {
+    "id": "spot-kisonoohashi",
+    "slug": "kiso-no-ohashi",
+    "name": "木曽の大橋",
+    "alternateNames": ["きそのおおはし"],
+    "summary": "奈良井宿の南、奈良井川に架かる総檜造りの太鼓橋。橋脚を持たない橋としては日本有数の大きさとされる。",
+    "overview": "奈良井宿観光協会によると、木曽の大橋は総檜造りの太鼓橋で、橋脚を持たない橋としては日本有数の大きさとされる。英語の案内では、樹齢300年を超える木曽ヒノキでつくられていると紹介している。\n\n橋を渡ると広い芝生の公園（水辺公園）があり、日没後にはライトアップされる。",
+    "editorialPerspective": "奈良井宿観光協会の英語の案内は、橋の下側に見える木組みに職人の技を見てとれると勧めている。上を渡るだけでなく、河原や公園側から橋の裏を見上げると、木曽の木材と木工の土地であることがよくわかる。",
+    "background": null,
+    "spotType": "facility",
+    "genreIds": [
+      "genre-architecture-art-design",
+      "genre-town-region-transport"
+    ],
+    "themeIds": [],
+    "areaId": "area-shiojiri",
+    "address": "長野県塩尻市奈良井1343-49",
+    "location": null,
+    "officialUrl": "https://www.naraijuku.com/?p=576",
+    "coverImageId": null,
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "id": "spot-tadachinotaki",
+    "slug": "tadachi-no-taki",
+    "name": "田立の滝",
+    "alternateNames": ["ただちのたき", "天河滝"],
+    "summary": "南木曽町の岐阜県境近く、いくつもの滝を巡る遊歩道。主な滝の天河滝は白い花崗岩を滑るように流れ落ちる。",
+    "overview": "長野県公式観光サイト Go! NAGANO によると、田立の滝は南木曽町と岐阜県中津川市の境付近にあり、そうめん滝、不動滝、螺旋滝、洗心滝など、いくつもの滝を総称した呼び名である。日本の滝百選の一つとして紹介されている。\n\nそれぞれの滝を経由する遊歩道が整備され、入口の粒栗駐車場から一周しておよそ4時間。道中には伝説や自然に関する説明看板がある。天河滝は白い花崗岩を滑り落ちるように流れ、その先の不動岩展望台からは木曽川や恵那山など東濃地方を一望できる。",
+    "editorialPerspective": "ひとつの滝を見に行く場所ではなく、山道を登りながら滝を順に巡り、最後に展望台へ出る半日の山歩きとして捉えると、所要時間と準備の感覚がつかみやすい。",
+    "background": null,
+    "spotType": "naturalFeature",
+    "genreIds": ["genre-nature-scenery", "genre-experience-activity"],
+    "themeIds": [],
+    "areaId": "area-nagiso",
+    "address": null,
+    "location": null,
+    "officialUrl": null,
+    "coverImageId": null,
+    "publicationStatus": "draft",
+    "createdAt": "2026-12-11",
+    "updatedAt": "2026-12-11"
   }
 ]

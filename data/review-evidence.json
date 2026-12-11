@@ -1001,5 +1001,22 @@
     "spotMatchConfidence": "high",
     "reviewStatus": "unreviewed",
     "checkedAt": null
+  },
+  {
+    "id": "ev-tadachinotaki-1",
+    "sourceId": "src-aussiebushwalking-tadachi",
+    "spotId": "spot-tadachinotaki",
+    "firsthandStatus": "unclear",
+    "experienceType": "visit",
+    "experienceContext": "車で駐車場まで行き、滝を巡って展望地まで往復する",
+    "aspectTagIds": ["natureConnection", "effortReward"],
+    "sentiment": "positive",
+    "evidenceSummary": "人里離れた場所にある過小評価されたハイキングとし、圧倒される滝と吊り橋を渡る冒険を挙げる。螺旋滝、次の大きな滝、階段を上った先の三つ目の滝と進み、さらに山を登ると周辺を見渡せると案内している。",
+    "expectationGap": null,
+    "caveats": "手入れの行き届かない道で、壊れた橋がいくつかあると記す。車のほうがはるかに楽で、田立駅から登山口まではかなり遠いとしている。",
+    "effortReward": "往復6.8km・5時間（利用者提供の値）。",
+    "spotMatchConfidence": "high",
+    "reviewStatus": "unreviewed",
+    "checkedAt": null
   }
 ]
