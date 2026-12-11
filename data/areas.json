@@ -601,5 +601,32 @@
     "parentId": "area-akita",
     "description": null,
     "sortOrder": 0
+  },
+  {
+    "id": "area-onomichi",
+    "slug": "onomichi",
+    "name": "尾道市",
+    "areaType": "municipality",
+    "parentId": "area-hiroshima",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-higashihiroshima",
+    "slug": "higashihiroshima",
+    "name": "東広島市",
+    "areaType": "municipality",
+    "parentId": "area-hiroshima",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-taketomi",
+    "slug": "taketomi",
+    "name": "竹富町",
+    "areaType": "municipality",
+    "parentId": "area-okinawa",
+    "description": null,
+    "sortOrder": 0
   }
 ]
