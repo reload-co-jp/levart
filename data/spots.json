@@ -43,7 +43,7 @@
     "location": null,
     "officialUrl": "https://www.koyasan.or.jp/meguru/",
     "coverImageId": "img-okunoin-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-09",
     "updatedAt": "2026-12-09"
   },
@@ -71,7 +71,7 @@
     "location": null,
     "officialUrl": "https://www.naraijuku.com/",
     "coverImageId": "img-naraijuku-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-09",
     "updatedAt": "2026-12-09"
   },
@@ -99,7 +99,7 @@
     "location": null,
     "officialUrl": null,
     "coverImageId": "img-tsumagojuku-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-09",
     "updatedAt": "2026-12-09"
   },
@@ -123,7 +123,7 @@
     "location": null,
     "officialUrl": "https://miyoshi-tourism.jp/spot/iyanokazurabashi/",
     "coverImageId": "img-iya-kazurabashi-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-09",
     "updatedAt": "2026-12-09"
   },
@@ -151,7 +151,7 @@
     "location": null,
     "officialUrl": null,
     "coverImageId": "img-magomejuku-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-09",
     "updatedAt": "2026-12-09"
   },
@@ -175,7 +175,7 @@
     "location": null,
     "officialUrl": "https://miyoshi-tourism.jp/spot/24353/",
     "coverImageId": "img-okuiya-nijukazurabashi-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-09",
     "updatedAt": "2026-12-09"
   },
@@ -199,7 +199,7 @@
     "location": null,
     "officialUrl": "https://kumanonachitaisha.or.jp/pavilion/waterfall/",
     "coverImageId": "img-nachinotaki-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-09",
     "updatedAt": "2026-12-09"
   },
@@ -226,7 +226,7 @@
     "location": null,
     "officialUrl": "https://miyoshi-tourism.jp/spot/107/",
     "coverImageId": null,
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -254,7 +254,7 @@
     "location": null,
     "officialUrl": "https://miyoshi-tourism.jp/spot/119/",
     "coverImageId": "img-ochiai-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -275,7 +275,7 @@
     "location": null,
     "officialUrl": "https://miyoshi-tourism.jp/spot/24284/",
     "coverImageId": "img-oboke-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -302,7 +302,7 @@
     "location": null,
     "officialUrl": "https://www.koyasan.or.jp/meguru/",
     "coverImageId": "img-danjogaran-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -326,7 +326,7 @@
     "location": null,
     "officialUrl": "https://www.hongutaisha.jp/",
     "coverImageId": "img-kumanohongutaisha-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -350,7 +350,7 @@
     "location": null,
     "officialUrl": null,
     "coverImageId": "img-oyunohara-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -374,7 +374,7 @@
     "location": null,
     "officialUrl": "https://seigantoji.or.jp/",
     "coverImageId": "img-seigantoji-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -398,7 +398,7 @@
     "location": null,
     "officialUrl": "https://kumanonachitaisha.or.jp/",
     "coverImageId": "img-kumanonachitaisha-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -426,7 +426,7 @@
     "location": null,
     "officialUrl": "https://miyoshi-tourism.jp/spot/117/",
     "coverImageId": "img-tsurugisan-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -450,7 +450,7 @@
     "location": null,
     "officialUrl": "https://miyoshi-tourism.jp/spot/30/",
     "coverImageId": null,
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -474,7 +474,7 @@
     "location": null,
     "officialUrl": "https://db.go-nagano.net/en/topics_detail6/id=12316",
     "coverImageId": "img-nezamenotoko-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -498,7 +498,7 @@
     "location": null,
     "officialUrl": "https://www.tb-kumano.jp/en/?p=347",
     "coverImageId": "img-tsuboyu-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -522,7 +522,7 @@
     "location": null,
     "officialUrl": "https://kumanohayatama.jp/gotobiki/",
     "coverImageId": "img-kamikurajinja-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -546,7 +546,7 @@
     "location": null,
     "officialUrl": "https://kumanohayatama.jp/",
     "coverImageId": "img-kumanohayatamataisha-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -573,7 +573,7 @@
     "location": null,
     "officialUrl": "https://www.koyasan.or.jp/kongobuji/",
     "coverImageId": "img-kongobuji-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -597,7 +597,7 @@
     "location": null,
     "officialUrl": "https://www.tb-kumano.jp/en/?p=230",
     "coverImageId": "img-takijirioji-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -624,7 +624,7 @@
     "location": null,
     "officialUrl": "https://www.tb-kumano.jp/en/?p=230",
     "coverImageId": null,
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -648,7 +648,7 @@
     "location": null,
     "officialUrl": "https://www.tb-kumano.jp/en/?p=230",
     "coverImageId": "img-tsugizakuraoji-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -672,7 +672,7 @@
     "location": null,
     "officialUrl": "https://www.tb-kumano.jp/en/?p=230",
     "coverImageId": "img-hosshinmonoji-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -696,7 +696,7 @@
     "location": null,
     "officialUrl": "https://www.tb-kumano.jp/en/?p=230",
     "coverImageId": null,
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -720,7 +720,7 @@
     "location": null,
     "officialUrl": "https://www.tb-kumano.jp/en/?p=347",
     "coverImageId": "img-yunomineonsen-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -748,7 +748,7 @@
     "location": null,
     "officialUrl": "https://www.tb-kumano.jp/en/?p=345",
     "coverImageId": "img-kawayuonsen-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -776,7 +776,7 @@
     "location": null,
     "officialUrl": "https://www.rinya.maff.go.jp/j/kokuyu_rinya/kokumin_mori/katuyo/reku/rekumori/akasawa.html",
     "coverImageId": "img-akasawa-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -803,7 +803,7 @@
     "location": null,
     "officialUrl": "https://www.town-kiso.com/facility/100024/",
     "coverImageId": "img-fukushimasekisho-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -827,7 +827,7 @@
     "location": null,
     "officialUrl": "https://www.town-kiso.com/facility/100025/",
     "coverImageId": "img-yamamuradaikan-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -855,7 +855,7 @@
     "location": null,
     "officialUrl": "https://www.pref.wakayama.lg.jp/prefg/081300/d00214779.html",
     "coverImageId": "img-kumanogawa-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -883,7 +883,7 @@
     "location": null,
     "officialUrl": null,
     "coverImageId": null,
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -907,7 +907,7 @@
     "location": null,
     "officialUrl": null,
     "coverImageId": "img-fudarakusanji-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -931,7 +931,7 @@
     "location": null,
     "officialUrl": "https://www.koyasan.or.jp/meguru/",
     "coverImageId": "img-nyonindo-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -958,7 +958,7 @@
     "location": null,
     "officialUrl": "https://www.koyasan.or.jp/meguru/",
     "coverImageId": "img-koyasandaimon-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -982,7 +982,7 @@
     "location": null,
     "officialUrl": "https://www.koyasan.or.jp/meguru/",
     "coverImageId": "img-tokugawareidai-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -1010,7 +1010,7 @@
     "location": null,
     "officialUrl": null,
     "coverImageId": "img-kisohirasawa-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -1034,7 +1034,7 @@
     "location": null,
     "officialUrl": "https://reihokan.or.jp/",
     "coverImageId": "img-reihokan-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -1062,7 +1062,7 @@
     "location": null,
     "officialUrl": "https://www.kongosanmaiin.or.jp/",
     "coverImageId": "img-kongosanmaiin-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -1090,7 +1090,7 @@
     "location": null,
     "officialUrl": null,
     "coverImageId": "img-momosukebashi-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -1111,7 +1111,7 @@
     "location": null,
     "officialUrl": "http://toson.jp/",
     "coverImageId": "img-tosonkinenkan-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -1132,7 +1132,7 @@
     "location": null,
     "officialUrl": null,
     "coverImageId": "img-gyubadoji-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -1153,7 +1153,7 @@
     "location": null,
     "officialUrl": "https://miyoshi-tourism.jp/spot/65/",
     "coverImageId": "img-iyakei-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -1180,7 +1180,7 @@
     "location": null,
     "officialUrl": null,
     "coverImageId": "img-wakihonjinokuya-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
   },
@@ -1204,7 +1204,7 @@
     "location": null,
     "officialUrl": "https://www.town-kiso.com/facility/100023/",
     "coverImageId": "img-goryokan-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
   },
@@ -1228,7 +1228,7 @@
     "location": null,
     "officialUrl": "https://www.town-kiso.com/facility/100027/",
     "coverImageId": null,
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
   },
@@ -1249,7 +1249,7 @@
     "location": null,
     "officialUrl": "https://www.town-kiso.com/facility/100028/",
     "coverImageId": "img-kaidakyodokan-1",
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
   },
@@ -1270,7 +1270,7 @@
     "location": null,
     "officialUrl": "https://www.town-kiso.com/facility/100030/",
     "coverImageId": null,
-    "publicationStatus": "draft",
+    "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
   }
