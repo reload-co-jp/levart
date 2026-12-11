@@ -529,5 +529,14 @@
     "parentId": "area-gifu",
     "description": null,
     "sortOrder": 0
+  },
+  {
+    "id": "area-nanto",
+    "slug": "nanto",
+    "name": "南砺市",
+    "areaType": "municipality",
+    "parentId": "area-toyama",
+    "description": null,
+    "sortOrder": 0
   }
 ]
