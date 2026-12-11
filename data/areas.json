@@ -520,5 +520,185 @@
     "parentId": "area-nagano",
     "description": null,
     "sortOrder": 0
+  },
+  {
+    "id": "area-shirakawa-gifu",
+    "slug": "shirakawa-gifu",
+    "name": "白川村",
+    "areaType": "municipality",
+    "parentId": "area-gifu",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-nanto",
+    "slug": "nanto",
+    "name": "南砺市",
+    "areaType": "municipality",
+    "parentId": "area-toyama",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-tsuruoka",
+    "slug": "tsuruoka",
+    "name": "鶴岡市",
+    "areaType": "municipality",
+    "parentId": "area-yamagata",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-naoshima",
+    "slug": "naoshima",
+    "name": "直島町",
+    "areaType": "municipality",
+    "parentId": "area-kagawa",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-tonosho",
+    "slug": "tonosho",
+    "name": "土庄町",
+    "areaType": "municipality",
+    "parentId": "area-kagawa",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-yakushima",
+    "slug": "yakushima",
+    "name": "屋久島町",
+    "areaType": "municipality",
+    "parentId": "area-kagoshima",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-shimogo",
+    "slug": "shimogo",
+    "name": "下郷町",
+    "areaType": "municipality",
+    "parentId": "area-fukushima",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-towada",
+    "slug": "towada",
+    "name": "十和田市",
+    "areaType": "municipality",
+    "parentId": "area-aomori",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-semboku",
+    "slug": "semboku",
+    "name": "仙北市",
+    "areaType": "municipality",
+    "parentId": "area-akita",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-onomichi",
+    "slug": "onomichi",
+    "name": "尾道市",
+    "areaType": "municipality",
+    "parentId": "area-hiroshima",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-higashihiroshima",
+    "slug": "higashihiroshima",
+    "name": "東広島市",
+    "areaType": "municipality",
+    "parentId": "area-hiroshima",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-taketomi",
+    "slug": "taketomi",
+    "name": "竹富町",
+    "areaType": "municipality",
+    "parentId": "area-okinawa",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-shodoshima",
+    "slug": "shodoshima",
+    "name": "小豆島町",
+    "areaType": "municipality",
+    "parentId": "area-kagawa",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-karatsu",
+    "slug": "karatsu",
+    "name": "唐津市",
+    "areaType": "municipality",
+    "parentId": "area-saga",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-aizuwakamatsu",
+    "slug": "aizuwakamatsu",
+    "name": "会津若松市",
+    "areaType": "municipality",
+    "parentId": "area-fukushima",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-kitakata",
+    "slug": "kitakata",
+    "name": "喜多方市",
+    "areaType": "municipality",
+    "parentId": "area-fukushima",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-uji",
+    "slug": "uji",
+    "name": "宇治市",
+    "areaType": "municipality",
+    "parentId": "area-kyoto",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-takayama",
+    "slug": "takayama",
+    "name": "高山市",
+    "areaType": "municipality",
+    "parentId": "area-gifu",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-hakodate",
+    "slug": "hakodate",
+    "name": "函館市",
+    "areaType": "municipality",
+    "parentId": "area-hokkaido",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-obanazawa",
+    "slug": "obanazawa",
+    "name": "尾花沢市",
+    "areaType": "municipality",
+    "parentId": "area-yamagata",
+    "description": null,
+    "sortOrder": 0
   }
 ]
