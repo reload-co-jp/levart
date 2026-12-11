@@ -1123,5 +1123,23 @@
     "rightsStatus": "cleared",
     "reviewStatus": "approved",
     "checkedAt": "2026-12-11"
+  },
+  {
+    "id": "img-kaidakyodokan-1",
+    "file": { "storage": "local", "path": "/images/kaidakyodokan-1.jpg" },
+    "alt": "青空の下に建つ、黒い板壁と白壁の開田郷土館。入口へスロープが続く",
+    "width": 1600,
+    "height": 1200,
+    "spotIds": ["spot-kaidakyodokan"],
+    "articleIds": [],
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaida_museum.jpg",
+    "creator": "Opqr",
+    "creditText": "写真: Opqr（Wikimedia Commons）",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "usageTerms": "Wikimedia Commons から取得し、縮小・再圧縮して掲載。ライセンスは継承条件（SA）付き。撮影 2018-08-17。",
+    "rightsStatus": "cleared",
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-11"
   }
 ]
