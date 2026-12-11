@@ -113,6 +113,7 @@ levart は、日本国内の場所・地域・文化・自然・体験を、外�
 - `/articles/{slug}/` — 編集記事
 - `/routes/` — ルート一覧
 - `/routes/{slug}/` — ルート紹介
+- `/reviews/` — 参考にしたレビュー（公開中の ReviewEvidence の出典を Source ごとに一覧。件数・順位は示さない）
 - `/sitemap.xml`・`/robots.txt`
 
 - 都道府県も Area の一種として扱い、`/prefectures/` は設けない。地域ページでは配下の子孫 Area に属する Spot も含める。
