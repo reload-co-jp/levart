@@ -520,5 +520,14 @@
     "parentId": "area-nagano",
     "description": null,
     "sortOrder": 0
+  },
+  {
+    "id": "area-shirakawa-gifu",
+    "slug": "shirakawa-gifu",
+    "name": "白川村",
+    "areaType": "municipality",
+    "parentId": "area-gifu",
+    "description": null,
+    "sortOrder": 0
   }
 ]
