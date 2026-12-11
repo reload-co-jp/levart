@@ -475,5 +475,50 @@
     "parentId": "area-tokushima",
     "description": null,
     "sortOrder": 0
+  },
+  {
+    "id": "area-nakatsugawa",
+    "slug": "nakatsugawa",
+    "name": "中津川市",
+    "areaType": "municipality",
+    "parentId": "area-gifu",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-tanabe",
+    "slug": "tanabe",
+    "name": "田辺市",
+    "areaType": "municipality",
+    "parentId": "area-wakayama",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-agematsu",
+    "slug": "agematsu",
+    "name": "上松町",
+    "areaType": "municipality",
+    "parentId": "area-nagano",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-shingu",
+    "slug": "shingu",
+    "name": "新宮市",
+    "areaType": "municipality",
+    "parentId": "area-wakayama",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-kiso-machi",
+    "slug": "kiso-machi",
+    "name": "木曽町",
+    "areaType": "municipality",
+    "parentId": "area-nagano",
+    "description": null,
+    "sortOrder": 0
   }
 ]
