@@ -1,7 +1,7 @@
 import { FC } from "react"
 import Link from "next/link"
 import * as page from "@/components/elements/page.css"
-import { PreviewBadge } from "@/components/elements/preview-badge"
+import { PreviewPending } from "@/components/elements/preview-action"
 import type { ReviewSourceView } from "@/lib/data/review-view"
 import {
   experienceTypeLabels,
@@ -29,7 +29,13 @@ export const ReviewSourceList: FC<{
       <li key={source.id} className={page.section}>
         <h2 className={page.sectionHeading}>
           {previewOnlyIds?.has(source.id) && (
-            <PreviewBadge>未承認</PreviewBadge>
+            <PreviewPending
+              label="未承認"
+              action="approveSource"
+              id={source.id}
+            >
+              確認済みにする
+            </PreviewPending>
           )}
           <SourceLink source={source} />
         </h2>
@@ -47,7 +53,13 @@ export const ReviewSourceList: FC<{
             <li key={ev.id} className={s.evidence}>
               <p className={s.evidenceMeta}>
                 {previewOnlyIds?.has(ev.id) && (
-                  <PreviewBadge>未承認</PreviewBadge>
+                  <PreviewPending
+                    label="未承認"
+                    action="approveEvidence"
+                    id={ev.id}
+                  >
+                    確認済みにする
+                  </PreviewPending>
                 )}
                 <Link href={paths.spot(ev.spot.slug)}>{ev.spot.name}</Link>・
                 {firsthandLabels[ev.firsthandStatus]}・
