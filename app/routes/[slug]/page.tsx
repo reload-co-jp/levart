@@ -3,6 +3,7 @@ import { notFound } from "next/navigation"
 import { RouteDetail } from "@/components/sections/route/route-detail"
 import { getPublicDataset } from "@/lib/data/production"
 import { buildRouteView } from "@/lib/data/views"
+import { firstSpotImage, pageMetadata } from "@/lib/metadata"
 import { paths, staticSlugParams } from "@/lib/routing"
 import { JsonLd } from "@/components/elements/json-ld"
 import { breadcrumbJsonLd } from "@/lib/structured-data"
@@ -17,15 +18,20 @@ export const generateStaticParams = async () =>
 export const generateMetadata = async ({
   params,
 }: Props): Promise<Metadata> => {
-  const view = buildRouteView(getPublicDataset(), (await params).slug)
+  const pub = getPublicDataset()
+  const view = buildRouteView(pub, (await params).slug)
   if (!view) return { robots: { index: false } }
-  return {
+  return pageMetadata({
     title: view.route.title,
     description:
       view.route.description ??
       `${view.stops.map((s) => s.spot.name).join("、")}をめぐるルート。`,
-    alternates: { canonical: paths.route(view.route.slug) },
-  }
+    path: paths.route(view.route.slug),
+    image: firstSpotImage(
+      pub,
+      view.stops.map((s) => s.spot)
+    ),
+  })
 }
 
 const Page = async ({ params }: Props) => {

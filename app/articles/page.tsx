@@ -4,14 +4,15 @@ import { PageHeader } from "@/components/elements/page-header"
 import { ArticleList } from "@/components/sections/lists/lists"
 import { getPublicDataset } from "@/lib/data/production"
 import { listArticles } from "@/lib/data/views"
+import { pageMetadata } from "@/lib/metadata"
 import { paths } from "@/lib/routing"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "記事",
   description:
     "複数の出典と地域の背景から、日本の場所の価値を読み解く levart の編集記事。",
-  alternates: { canonical: paths.articles() },
-}
+  path: paths.articles(),
+})
 
 const Page = () => {
   const pub = getPublicDataset()

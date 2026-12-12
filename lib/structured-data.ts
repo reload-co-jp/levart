@@ -1,7 +1,7 @@
 import type { SpotView } from "./data/spot-view"
 import type { ArticleView } from "./data/views"
 import { paths } from "./routing"
-import { SITE_NAME, absoluteUrl } from "./site"
+import { SITE_DESCRIPTION, SITE_NAME, absoluteUrl } from "./site"
 
 /**
  * schema.org data for a spot. Deliberately has no rating or review
@@ -81,4 +81,14 @@ export const breadcrumbJsonLd = (crumbs: Crumb[], siteUrl?: string) => ({
       item: absoluteUrl(c.path, siteUrl),
     })
   ),
+})
+
+/** schema.org WebSite for the home page (site name shown in search results). */
+export const websiteJsonLd = (siteUrl?: string) => ({
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: SITE_NAME,
+  description: SITE_DESCRIPTION,
+  url: absoluteUrl(paths.home(), siteUrl),
+  inLanguage: "ja",
 })

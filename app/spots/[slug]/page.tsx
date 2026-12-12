@@ -4,6 +4,7 @@ import { JsonLd } from "@/components/elements/json-ld"
 import { SpotDetail } from "@/components/sections/spot/spot-detail"
 import { getPublicDataset } from "@/lib/data/production"
 import { buildSpotView, findPublicSpot } from "@/lib/data/spot-view"
+import { firstSpotImage, pageMetadata, spotTitle } from "@/lib/metadata"
 import { paths, staticSlugParams } from "@/lib/routing"
 import { breadcrumbJsonLd, spotJsonLd } from "@/lib/structured-data"
 
@@ -21,19 +22,13 @@ export const generateMetadata = async ({
   const pub = getPublicDataset()
   const spot = findPublicSpot(pub, slug)
   if (!spot) return { robots: { index: false } }
-  const image = pub.images.find((i) => i.id === spot.coverImageId)
-  return {
-    title: spot.name,
+  return pageMetadata({
+    title: spotTitle(pub, spot),
     description: spot.summary,
-    alternates: { canonical: paths.spot(spot.slug) },
-    openGraph: {
-      type: "article",
-      title: spot.name,
-      description: spot.summary,
-      url: paths.spot(spot.slug),
-      images: image ? [{ url: image.file.path, alt: image.alt }] : undefined,
-    },
-  }
+    path: paths.spot(spot.slug),
+    image: firstSpotImage(pub, [spot]),
+    article: { modifiedTime: spot.updatedAt },
+  })
 }
 
 const Page = async ({ params }: Props) => {

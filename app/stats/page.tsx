@@ -11,14 +11,15 @@ import * as s from "@/components/sections/stats/stats.css"
 import { getPublicDataset } from "@/lib/data/production"
 import { buildSiteStats } from "@/lib/data/stats-view"
 import { formatDate } from "@/lib/format"
+import { pageMetadata } from "@/lib/metadata"
 import { paths } from "@/lib/routing"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "掲載データの統計",
   description:
     "levart が掲載しているスポット、参考にしたレビュー・出典、体験価値の記述を件数でまとめたページ。",
-  alternates: { canonical: paths.stats() },
-}
+  path: paths.stats(),
+})
 
 const Page = () => {
   const pub = getPublicDataset()

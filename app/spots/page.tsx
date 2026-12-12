@@ -5,14 +5,15 @@ import { SpotFilter } from "@/components/sections/spot/spot-filter"
 import { getPublicDataset } from "@/lib/data/production"
 import { listSpotSummaries } from "@/lib/data/spot-view"
 import { genresWithContent } from "@/lib/data/public-dataset"
+import { pageMetadata } from "@/lib/metadata"
 import { paths } from "@/lib/routing"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "スポット",
   description:
     "levart が出典と内容を確認して紹介している、日本各地の場所・施設・体験の一覧。ジャンルや体験価値から探せます。",
-  alternates: { canonical: paths.spots() },
-}
+  path: paths.spots(),
+})
 
 const Page = () => {
   const pub = getPublicDataset()

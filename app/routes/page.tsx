@@ -3,13 +3,14 @@ import * as page from "@/components/elements/page.css"
 import { PageHeader } from "@/components/elements/page-header"
 import { RouteList } from "@/components/sections/lists/lists"
 import { getPublicDataset } from "@/lib/data/production"
+import { pageMetadata } from "@/lib/metadata"
 import { paths } from "@/lib/routing"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "ルート",
   description: "levart で紹介している場所をつないだ、回遊・旅行ルート。",
-  alternates: { canonical: paths.routes() },
-}
+  path: paths.routes(),
+})
 
 const Page = () => {
   const { routes, preview } = getPublicDataset()
