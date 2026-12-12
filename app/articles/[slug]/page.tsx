@@ -5,6 +5,7 @@ import { ArticleDetail } from "@/components/sections/article/article-detail"
 import { renderMdx } from "@/lib/mdx"
 import { getPublicDataset } from "@/lib/data/production"
 import { buildArticleView } from "@/lib/data/views"
+import { pageMetadata } from "@/lib/metadata"
 import { paths, staticSlugParams } from "@/lib/routing"
 import { articleJsonLd, breadcrumbJsonLd } from "@/lib/structured-data"
 
@@ -21,22 +22,16 @@ export const generateMetadata = async ({
   const view = buildArticleView(getPublicDataset(), (await params).slug)
   if (!view) return { robots: { index: false } }
   const { article, coverImage } = view
-  return {
+  return pageMetadata({
     title: article.seoTitle ?? article.title,
     description: article.description,
-    alternates: { canonical: paths.article(article.slug) },
-    openGraph: {
-      type: "article",
-      title: article.title,
-      description: article.description,
-      url: paths.article(article.slug),
-      publishedTime: article.publishedAt ?? undefined,
-      modifiedTime: article.updatedAt ?? undefined,
-      images: coverImage
-        ? [{ url: coverImage.file.path, alt: coverImage.alt }]
-        : undefined,
+    path: paths.article(article.slug),
+    image: coverImage,
+    article: {
+      publishedTime: article.publishedAt,
+      modifiedTime: article.updatedAt,
     },
-  }
+  })
 }
 
 const Page = async ({ params }: Props) => {

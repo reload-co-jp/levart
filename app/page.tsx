@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { FC } from "react"
+import { JsonLd } from "@/components/elements/json-ld"
 import { Section } from "@/components/elements/section"
 import * as page from "@/components/elements/page.css"
 import {
@@ -14,6 +15,7 @@ import { listSpotSummaries } from "@/lib/data/spot-view"
 import { buildHomeView } from "@/lib/data/views"
 import { paths } from "@/lib/routing"
 import { SITE_SUBCOPY } from "@/lib/site"
+import { websiteJsonLd } from "@/lib/structured-data"
 import * as s from "./page.css"
 
 const PILLARS = [
@@ -39,6 +41,7 @@ const Page: FC = () => {
 
   return (
     <>
+      <JsonLd data={websiteJsonLd()} />
       <section className={s.hero}>
         <h1 className={s.heading}>{SITE_SUBCOPY}</h1>
         <p className={s.lead}>

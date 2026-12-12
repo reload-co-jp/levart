@@ -10,6 +10,7 @@ import { getPublicDataset } from "@/lib/data/production"
 import { themesWithContent } from "@/lib/data/public-dataset"
 import { listSpotSummaries } from "@/lib/data/spot-view"
 import { buildThemeView } from "@/lib/data/views"
+import { firstSpotImage, pageMetadata } from "@/lib/metadata"
 import { paths, staticSlugParams } from "@/lib/routing"
 import { JsonLd } from "@/components/elements/json-ld"
 import { breadcrumbJsonLd } from "@/lib/structured-data"
@@ -24,15 +25,17 @@ export const generateStaticParams = async () =>
 export const generateMetadata = async ({
   params,
 }: Props): Promise<Metadata> => {
-  const view = buildThemeView(getPublicDataset(), (await params).slug)
+  const pub = getPublicDataset()
+  const view = buildThemeView(pub, (await params).slug)
   if (!view) return { robots: { index: false } }
-  return {
+  return pageMetadata({
     title: view.theme.name,
     description:
       view.theme.description ??
       `特集「${view.theme.name}」で紹介している場所と記事。`,
-    alternates: { canonical: paths.theme(view.theme.slug) },
-  }
+    path: paths.theme(view.theme.slug),
+    image: firstSpotImage(pub, view.spots),
+  })
 }
 
 const Page = async ({ params }: Props) => {

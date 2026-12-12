@@ -4,14 +4,15 @@ import { PageHeader } from "@/components/elements/page-header"
 import { ThemeList } from "@/components/sections/lists/theme-list"
 import { getPublicDataset } from "@/lib/data/production"
 import { themesWithContent } from "@/lib/data/public-dataset"
+import { pageMetadata } from "@/lib/metadata"
 import { paths } from "@/lib/routing"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "特集から探す",
   description:
     "levart 編集部が設定した特集・切り口から、日本の場所と旅を探せます。",
-  alternates: { canonical: paths.themes() },
-}
+  path: paths.themes(),
+})
 
 const Page = () => {
   const themes = themesWithContent(getPublicDataset())

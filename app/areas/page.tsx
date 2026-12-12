@@ -4,15 +4,16 @@ import * as page from "@/components/elements/page.css"
 import { PageHeader } from "@/components/elements/page-header"
 import { getPublicDataset } from "@/lib/data/production"
 import { type AreaNode, buildAreaIndex } from "@/lib/data/views"
+import { pageMetadata } from "@/lib/metadata"
 import { paths } from "@/lib/routing"
 import * as s from "./page.css"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "地域から探す",
   description:
     "levart で紹介している場所を、都道府県・市区町村などの地域から探せます。",
-  alternates: { canonical: paths.areas() },
-}
+  path: paths.areas(),
+})
 
 const Tree = ({ nodes }: { nodes: AreaNode[] }) => (
   <ul className={s.tree}>

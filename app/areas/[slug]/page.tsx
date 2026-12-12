@@ -11,6 +11,7 @@ import { getPublicDataset } from "@/lib/data/production"
 import { areasWithContent } from "@/lib/data/public-dataset"
 import { listSpotSummaries } from "@/lib/data/spot-view"
 import { buildAreaView } from "@/lib/data/views"
+import { firstSpotImage, pageMetadata, withPrefecture } from "@/lib/metadata"
 import { paths, staticSlugParams } from "@/lib/routing"
 import { JsonLd } from "@/components/elements/json-ld"
 import { breadcrumbJsonLd } from "@/lib/structured-data"
@@ -28,13 +29,15 @@ const describe = (name: string, description: string | null) =>
 export const generateMetadata = async ({
   params,
 }: Props): Promise<Metadata> => {
-  const view = buildAreaView(getPublicDataset(), (await params).slug)
+  const pub = getPublicDataset()
+  const view = buildAreaView(pub, (await params).slug)
   if (!view) return { robots: { index: false } }
-  return {
-    title: view.area.name,
+  return pageMetadata({
+    title: withPrefecture(pub, view.area.name, view.area.id),
     description: describe(view.area.name, view.area.description),
-    alternates: { canonical: paths.area(view.area.slug) },
-  }
+    path: paths.area(view.area.slug),
+    image: firstSpotImage(pub, view.spots),
+  })
 }
 
 const Page = async ({ params }: Props) => {
