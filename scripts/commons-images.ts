@@ -170,6 +170,15 @@ const licenseUrlFor = (license: string, fromCommons: string): string | null => {
 const thumbWidth = (w: number, h: number) =>
   w >= h ? Math.min(w, LONG_EDGE) : Math.min(w, Math.round((LONG_EDGE * w) / h))
 
+/** Drops talk-page links, camera notes and wiki names from the Artist field. */
+const cleanArtist = (s: string) =>
+  s
+    .replace(/\s*\(talk[^)]*\).*$/i, "")
+    .replace(/\s+Taken with .*$/i, "")
+    .replace(/\s+at [A-Za-z]+ Wikipedia$/i, "")
+    .replace(/^photo:\s*/i, "")
+    .trim()
+
 const toCandidate = (page: FilePage): Candidate | null => {
   const ii = page.imageinfo?.[0]
   if (!ii || ii.mime !== "image/jpeg") return null
@@ -186,7 +195,7 @@ const toCandidate = (page: FilePage): Candidate | null => {
     height: ii.height,
     license: lic.license,
     licenseUrl: licenseUrlFor(lic.license, meta(ext, "LicenseUrl")),
-    artist: meta(ext, "Artist"),
+    artist: cleanArtist(meta(ext, "Artist")),
     date: date ? date[0] : null,
     description: meta(ext, "ImageDescription").slice(0, 200),
   }
