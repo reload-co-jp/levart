@@ -1,9 +1,12 @@
 /**
  * Finds and imports Wikimedia Commons photos for spots.
  *
- *   pnpm images:commons search [--spot <id>]... [--limit <n>]
+ *   pnpm images:commons search [--spot <id>]... [--limit <n>] [--refresh]
  *     Searches Commons for spots without an image (or the given spots) and
- *     writes .commons/candidates.json and .commons/candidates.html.
+ *     writes .commons/candidates.json and .commons/candidates.html. Spots
+ *     already in candidates.json are not searched again unless --refresh is
+ *     given, so repeated runs move on to the next spots. Photos already
+ *     registered in data/images.json are left out of the candidates.
  *
  *   pnpm images:commons import [--approve]
  *     Downloads the photos listed under "picks" in .commons/candidates.json,
@@ -318,10 +321,17 @@ ${sections.join("\n")}
   fs.writeFileSync(path.join(WORK_DIR, "candidates.html"), html)
 }
 
-const search = async (spotIds: string[], limit: number) => {
+const search = async (spotIds: string[], limit: number, refresh: boolean) => {
   const spots = readJson<Spot[]>(dataFile("spots.json"))
   const images = readJson<ImageRecord[]>(dataFile("images.json"))
   const withImage = new Set(images.flatMap((i) => i.spotIds))
+  const registered = new Set(images.map((i) => i.sourceUrl))
+
+  fs.mkdirSync(WORK_DIR, { recursive: true })
+  const existing: CandidatesFile = fs.existsSync(CANDIDATES_FILE)
+    ? readJson<CandidatesFile>(CANDIDATES_FILE)
+    : {}
+  const searched = (id: string) => !refresh && id in existing
 
   let targets: Spot[]
   if (spotIds.length > 0) {
@@ -330,17 +340,22 @@ const search = async (spotIds: string[], limit: number) => {
       if (!s) throw new Error(`スポット ${id} がありません`)
       return s
     })
+    const skipped = targets.filter((s) => searched(s.id))
+    for (const s of skipped)
+      console.log(`${s.id}: 検索済みのため飛ばします（--refresh で再検索）`)
+    targets = targets.filter((s) => !searched(s.id))
   } else {
-    targets = spots
+    const pending = spots
       .filter((s) => s.publicationStatus === "published")
       .filter((s) => !withImage.has(s.id))
-      .slice(0, limit)
+    const skipped = pending.filter((s) => searched(s.id)).length
+    if (skipped > 0)
+      console.log(
+        `検索済みの ${skipped} スポットを飛ばします（--refresh で再検索）。`
+      )
+    targets = pending.filter((s) => !searched(s.id)).slice(0, limit)
   }
-
-  fs.mkdirSync(WORK_DIR, { recursive: true })
-  const existing: CandidatesFile = fs.existsSync(CANDIDATES_FILE)
-    ? readJson<CandidatesFile>(CANDIDATES_FILE)
-    : {}
+  if (targets.length === 0) console.log("検索するスポットはありません。")
 
   for (const spot of targets) {
     const names = [spot.name, ...spot.alternateNames]
@@ -351,7 +366,8 @@ const search = async (spotIds: string[], limit: number) => {
     const found = new Map<string, Candidate>()
     for (const q of names) {
       try {
-        for (const c of await searchFiles(q)) found.set(c.title, c)
+        for (const c of await searchFiles(q))
+          if (!registered.has(c.pageUrl)) found.set(c.title, c)
       } catch (e) {
         console.warn(`  検索失敗（${q}）: ${(e as Error).message}`)
       }
@@ -474,14 +490,14 @@ const main = async () => {
 
   if (command === "search") {
     const limit = Number(values("--limit")[0] ?? 10)
-    await search(values("--spot"), limit)
+    await search(values("--spot"), limit, args.includes("--refresh"))
   } else if (command === "import") {
     await importPicks(args.includes("--approve"))
   } else {
     console.log(
       [
         "使い方:",
-        "  pnpm images:commons search [--spot <id>]... [--limit <n>]",
+        "  pnpm images:commons search [--spot <id>]... [--limit <n>] [--refresh]",
         "  pnpm images:commons import [--approve]",
       ].join("\n")
     )

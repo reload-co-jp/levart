@@ -95,17 +95,17 @@ levart（travel の逆読み）は、海外メディアや旅行者の体験、�
 
 ### コマンド
 
-| コマンド                       | 内容                                                                  |
-| ------------------------------ | --------------------------------------------------------------------- |
-| `pnpm dev`                     | 開発サーバー（未公開・未承認のデータも印付きで表示）                  |
-| `pnpm build`                   | データ検証 → 静的書き出し（`out/`）→ 内部リンク検査                   |
-| `pnpm validate:data`           | `data/` と `content/` のスキーマ・参照整合性・業務ルールを検証        |
-| `pnpm check:links`             | 書き出し済みの `out/` で内部リンク・画像の参照切れを検査              |
-| `pnpm images:size`             | 画像の width・height を実寸と照合（`--write` で記入・修正）           |
-| `pnpm images:commons`          | Wikimedia Commons から画像候補を検索・取り込み（`search` / `import`） |
-| `pnpm data:status`             | 状態ごとの件数と要対応の項目（再確認が必要な実用情報など）を表示      |
-| `pnpm test`                    | テスト                                                                |
-| `pnpm typecheck` / `pnpm lint` | 型チェック / Lint                                                     |
+| コマンド                       | 内容                                                                                                                               |
+| ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `pnpm dev`                     | 開発サーバー（未公開・未承認のデータも印付きで表示）                                                                               |
+| `pnpm build`                   | データ検証 → 静的書き出し（`out/`）→ 内部リンク検査                                                                                |
+| `pnpm validate:data`           | `data/` と `content/` のスキーマ・参照整合性・業務ルールを検証                                                                     |
+| `pnpm check:links`             | 書き出し済みの `out/` で内部リンク・画像の参照切れを検査                                                                           |
+| `pnpm images:size`             | 画像の width・height を実寸と照合（`--write` で記入・修正）                                                                        |
+| `pnpm images:commons`          | Wikimedia Commons から画像候補を検索・取り込み（`search` / `import`）。検索済みのスポットは `--refresh` を付けない限り再検索しない |
+| `pnpm data:status`             | 状態ごとの件数と要対応の項目（再確認が必要な実用情報など）を表示                                                                   |
+| `pnpm test`                    | テスト                                                                                                                             |
+| `pnpm typecheck` / `pnpm lint` | 型チェック / Lint                                                                                                                  |
 
 ### ディレクトリ
 
