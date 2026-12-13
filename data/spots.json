@@ -225,7 +225,7 @@
     "address": "徳島県三好市東祖谷菅生191",
     "location": null,
     "officialUrl": "https://miyoshi-tourism.jp/spot/107/",
-    "coverImageId": null,
+    "coverImageId": "img-nagoro-kakashinosato-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
@@ -623,7 +623,7 @@
     "address": null,
     "location": null,
     "officialUrl": "https://www.tb-kumano.jp/en/?p=230",
-    "coverImageId": null,
+    "coverImageId": "img-chikatsuyuoji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
@@ -695,7 +695,7 @@
     "address": null,
     "location": null,
     "officialUrl": "https://www.tb-kumano.jp/en/?p=230",
-    "coverImageId": null,
+    "coverImageId": "img-fushiogamioji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
     "updatedAt": "2026-12-10"
@@ -1293,7 +1293,7 @@
     "address": "長野県塩尻市奈良井1343-49",
     "location": null,
     "officialUrl": "https://www.naraijuku.com/?p=576",
-    "coverImageId": null,
+    "coverImageId": "img-kisonoohashi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -1314,7 +1314,7 @@
     "address": null,
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-tadachinotaki-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -1891,7 +1891,7 @@
     "address": "徳島県三好市西祖谷山村東西岡46",
     "location": null,
     "officialUrl": "https://r.goope.jp/heike-1408",
-    "coverImageId": null,
+    "coverImageId": "img-heikeyashiki-minzoku-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
