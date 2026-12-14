@@ -3499,7 +3499,7 @@
     "address": null,
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-kigensugi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -3520,7 +3520,7 @@
     "address": "鹿児島県熊毛郡屋久島町中間",
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-miyanouradake-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -3541,7 +3541,7 @@
     "address": "鹿児島県熊毛郡屋久島町栗生",
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-ookonotaki-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -3562,7 +3562,7 @@
     "address": "鹿児島県熊毛郡屋久島町麦生",
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-senpironotaki-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -3583,7 +3583,7 @@
     "address": "鹿児島県熊毛郡屋久島町麦生",
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-torokinotaki-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -3604,7 +3604,7 @@
     "address": "鹿児島県熊毛郡屋久島町永田",
     "location": null,
     "officialUrl": "http://nagata-umigame.com/",
-    "coverImageId": null,
+    "coverImageId": "img-nagatainakahama-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -3625,7 +3625,7 @@
     "address": "鹿児島県熊毛郡屋久島町永田",
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-seiburindo-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -3667,7 +3667,7 @@
     "address": "鹿児島県熊毛郡屋久島町安房2739-343",
     "location": null,
     "officialUrl": "http://www.yakusugi-museum.com/",
-    "coverImageId": null,
+    "coverImageId": "img-yakusugimuseum-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -3688,7 +3688,7 @@
     "address": "鹿児島県熊毛郡屋久島町宮之浦1593",
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-yakushimarekimin-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -3730,7 +3730,7 @@
     "address": "鹿児島県熊毛郡屋久島町宮之浦",
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-ushidokomoisho-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -3751,7 +3751,7 @@
     "address": "鹿児島県熊毛郡屋久島町湯泊1714-28",
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-yudomari-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -3775,7 +3775,7 @@
     "address": null,
     "location": null,
     "officialUrl": "https://ouchi-juku.com/",
-    "coverImageId": null,
+    "coverImageId": "img-ouchijuku-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -3796,7 +3796,7 @@
     "address": null,
     "location": null,
     "officialUrl": "https://towadako.or.jp/towadako-oirase/",
-    "coverImageId": null,
+    "coverImageId": "img-oirasekeiryu-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -3817,7 +3817,7 @@
     "address": null,
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-choshiotaki-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -3838,7 +3838,7 @@
     "address": null,
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-kumoinotaki-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -3880,7 +3880,7 @@
     "address": null,
     "location": null,
     "officialUrl": "https://towadako.or.jp/towadako-oirase/",
-    "coverImageId": null,
+    "coverImageId": "img-towadako-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -3901,7 +3901,7 @@
     "address": "秋田県仙北市田沢湖田沢字先達沢国有林50",
     "location": null,
     "officialUrl": "https://www.tsurunoyu.com/",
-    "coverImageId": null,
+    "coverImageId": "img-tsurunoyu-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -3922,7 +3922,7 @@
     "address": "広島県尾道市東土堂町15-1",
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-senkoji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -3943,7 +3943,7 @@
     "address": "広島県尾道市西土堂町19-1",
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-senkojikoen-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -3967,7 +3967,7 @@
     "address": "広島県尾道市東土堂町15-17",
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-nekonohosomichi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -3991,7 +3991,7 @@
     "address": "広島県尾道市東御所町〜久保周辺",
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-onomichihondori-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -4033,7 +4033,7 @@
     "address": "広島県尾道市西久保町29-27",
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-saikokuji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -4054,7 +4054,7 @@
     "address": "広島県尾道市西御所町5-11",
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-onomichiu2-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -4075,7 +4075,7 @@
     "address": null,
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-onomichimuseum-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -4099,7 +4099,7 @@
     "address": "広島県東広島市西条本町",
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-saijosakagura-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -4120,7 +4120,7 @@
     "address": "広島県東広島市西条本町4-31",
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-kamotsuru-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -4144,7 +4144,7 @@
     "address": null,
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-taketomishuraku-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -4165,7 +4165,7 @@
     "address": "沖縄県八重山郡竹富町字竹富",
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-kaijihama-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -4190,7 +4190,7 @@
     "address": "香川県小豆郡小豆島町馬木〜苗羽",
     "location": null,
     "officialUrl": null,
-    "coverImageId": null,
+    "coverImageId": "img-hishionosato-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -4214,7 +4214,7 @@
     "address": "香川県小豆郡小豆島町安田甲1607",
     "location": null,
     "officialUrl": "http://yama-roku.net/",
-    "coverImageId": null,
+    "coverImageId": "img-yamaroku-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -4238,7 +4238,7 @@
     "address": "香川県小豆郡小豆島町苗羽甲1850",
     "location": null,
     "officialUrl": "https://marukin.moritakk.com/kinenkan/",
-    "coverImageId": null,
+    "coverImageId": "img-marukinkinenkan-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -4262,7 +4262,7 @@
     "address": "佐賀県唐津市呼子町呼子朝市通り",
     "location": null,
     "officialUrl": "https://yobuko-asaichi.saga.jp/",
-    "coverImageId": null,
+    "coverImageId": "img-yobukoasaichi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -4310,7 +4310,7 @@
     "address": null,
     "location": null,
     "officialUrl": "http://www.kitakata-kanko.jp/wp/?page_id=103",
-    "coverImageId": null,
+    "coverImageId": "img-kitakataasara-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -4331,7 +4331,7 @@
     "address": null,
     "location": null,
     "officialUrl": "https://www.kyoto-uji-kankou.or.jp/taihoan.html",
-    "coverImageId": null,
+    "coverImageId": "img-taihoan-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -4355,7 +4355,7 @@
     "address": null,
     "location": null,
     "officialUrl": "https://www.tsuentea.com/",
-    "coverImageId": null,
+    "coverImageId": "img-tsuen-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -4376,7 +4376,7 @@
     "address": null,
     "location": null,
     "officialUrl": "https://www.uji-koushouji.jp/",
-    "coverImageId": null,
+    "coverImageId": "img-koshoji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -4400,7 +4400,7 @@
     "address": "岐阜県高山市下三之町",
     "location": null,
     "officialUrl": "http://www.asaichi.net/",
-    "coverImageId": null,
+    "coverImageId": "img-miyagawaasaichi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -4424,7 +4424,7 @@
     "address": null,
     "location": null,
     "officialUrl": "https://www.hakodate-asaichi.com/about/",
-    "coverImageId": null,
+    "coverImageId": "img-hakodateasaichi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
@@ -4449,7 +4449,7 @@
     "address": null,
     "location": null,
     "officialUrl": "https://www.ginzanonsen.jp/",
-    "coverImageId": null,
+    "coverImageId": "img-ginzanonsen-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
     "updatedAt": "2026-12-11"
