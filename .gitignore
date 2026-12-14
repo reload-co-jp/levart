@@ -43,4 +43,7 @@ lib-cov
 
 out/
 
+# Commons image candidates (scripts/commons-images.ts)
+.commons/
+
 next-env.d.ts
