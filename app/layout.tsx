@@ -48,6 +48,7 @@ const kiwiMaru = Kiwi_Maru({
 })
 
 const GA_ID = "G-3ETCZEQKVB"
+const ADSENSE_CLIENT = "ca-pub-6542845006087970"
 
 const RootLayout = ({ children }: { children: React.ReactNode }) => {
   return (
@@ -84,6 +85,11 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
             <Script id="ga" strategy="afterInteractive">
               {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${GA_ID}');`}
             </Script>
+            <Script
+              src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`}
+              strategy="afterInteractive"
+              crossOrigin="anonymous"
+            />
           </>
         )}
       </body>
