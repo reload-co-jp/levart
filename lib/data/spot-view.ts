@@ -3,6 +3,7 @@ import {
   type PublicSpotFact,
   evidenceForSpot,
   factsForSpot,
+  spotsInArea,
 } from "./public-dataset"
 import { type NearbySpot, findNearbySpots } from "./geo"
 import { isFactShownAsCurrent } from "./spot-fact"
@@ -44,10 +45,40 @@ export type SpotView = {
   routes: Route[]
   /** Other public spots within a straight-line radius. */
   nearby: NearbySpot[]
+  /** Other public spots in the same municipality, then the same prefecture. */
+  sameArea: Spot[]
   /** Latest check date across evidence, sources and shown facts. */
   lastCheckedAt: string | null
   /** Preview mode only: records on this page that are not public yet. */
   previewOnlyIds: ReadonlySet<string>
+}
+
+export const SAME_AREA_LIMIT = 6
+
+/**
+ * Other spots in the same area, widening to the parent areas up to the
+ * prefecture. Within an area the list starts after the spot itself and wraps
+ * around, so links are spread evenly and nothing reads as a ranking.
+ */
+export const findSameAreaSpots = (
+  pub: PublicDataset,
+  spot: Spot,
+  excludedIds: ReadonlySet<string> = new Set()
+): Spot[] => {
+  const areas = [
+    pub.areaTree.byId.get(spot.areaId),
+    ...pub.areaTree.ancestorsOf(spot.areaId).reverse(),
+  ].filter((a): a is Area => !!a && a.areaType !== "country")
+  const found = new Map<string, Spot>()
+  for (const area of areas) {
+    const spots = spotsInArea(pub, area.id)
+    const start = spots.findIndex((s) => s.id === spot.id) + 1
+    for (const s of [...spots.slice(start), ...spots.slice(0, start)]) {
+      if (found.size >= SAME_AREA_LIMIT) return [...found.values()]
+      if (s.id !== spot.id && !excludedIds.has(s.id)) found.set(s.id, s)
+    }
+  }
+  return [...found.values()]
 }
 
 const latest = (dates: (string | null)[]) =>
@@ -103,6 +134,8 @@ export const buildSpotView = (
     pub.areaTree.byId.get(spot.areaId),
   ].filter((a): a is Area => !!a)
 
+  const nearby = findNearbySpots(spot, pub.spots)
+
   return {
     spot,
     areaPath,
@@ -118,7 +151,12 @@ export const buildSpotView = (
       a.spotRefs.some((r) => r.spotId === spot.id)
     ),
     routes: pub.routes.filter((r) => r.stops.some((s) => s.spotId === spot.id)),
-    nearby: findNearbySpots(spot, pub.spots),
+    nearby,
+    sameArea: findSameAreaSpots(
+      pub,
+      spot,
+      new Set(nearby.map((n) => n.spot.id))
+    ),
     lastCheckedAt: latest([
       ...evidence.map((ev) => ev.checkedAt),
       ...sources.map((s) => s.checkedAt),

@@ -5,11 +5,11 @@
     "factType": "access",
     "value": "JR紀伊勝浦駅前から熊野御坊南海バス那智山行きで「大門坂」下車（約19分）、徒歩約500m。車の場合は大門坂駐車場（無料）から約500m。",
     "sourceUrl": "https://nachikan.jp/spot/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-09 取得。那智勝浦観光サイトの大門坂セクションの記載。"
   },
   {
@@ -18,11 +18,11 @@
     "factType": "other",
     "value": "大門坂の入口から熊野那智大社を経て那智の滝まで、距離約2.5km、所要時間約2時間（歩行のみ約1時間）。",
     "sourceUrl": "https://nachikan.jp/spot/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-09 取得。那智勝浦観光サイトのコース紹介。"
   },
   {
@@ -31,11 +31,11 @@
     "factType": "openingHours",
     "value": "燈籠堂の開堂時間は6:00〜17:00。奥之院 御供所（納経所）は5〜10月 8:00〜17:00、11〜4月 8:30〜16:30。",
     "sourceUrl": "https://www.koyasan.or.jp/kongobuji/charges/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-09 取得。燈籠堂の供養受付の終了時刻が、料金表（16:30）と見どころページ（午後2時40分）で異なるため値に含めていない。"
   },
   {
@@ -55,14 +55,14 @@
     "id": "fact-okunoin-access",
     "spotId": "spot-okunoin",
     "factType": "access",
-    "value": "高野山へは南海高野線の極楽橋駅で高野山ケーブルカーに乗り換える。奥之院までのバス停・所要時間は未確認。",
+    "value": "高野山へは南海高野線の極楽橋駅で高野山ケーブルカーに乗り換える。",
     "sourceUrl": "https://www.koyasan.or.jp/access/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-09 取得。金剛峯寺アクセスページ。奥之院へのバスは記載なし。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-09 取得。金剛峯寺アクセスページ。奥之院へのバスは記載なし。 2026-12-23 再調査: 公式で確認できた範囲に限定。"
   },
   {
     "id": "fact-okunoin-other",
@@ -70,11 +70,11 @@
     "factType": "other",
     "value": "奥之院の御廟橋から燈籠堂、御廟までは全域撮影禁止。服装によっては厳しく対応する場合があるとされている。",
     "sourceUrl": "https://www.koyasan.or.jp/guidance/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-09 取得。参拝作法の手引き。"
   },
   {
@@ -83,11 +83,11 @@
     "factType": "access",
     "value": "JR奈良井駅から徒歩1分。車の場合は長野自動車道 塩尻ICから約35分、中央自動車道 伊那ICから約40分。",
     "sourceUrl": "https://www.go-nagano.net/tradition-and-culture/id21331",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-09 取得。Go! NAGANO の記載。"
   },
   {
@@ -96,11 +96,11 @@
     "factType": "other",
     "value": "宿場内は地元住民以外の車の乗り入れ不可。駐車場は無料・有料合わせて全220台。ゴールデンウィークなどは交通渋滞が発生する。",
     "sourceUrl": "https://www.go-nagano.net/tradition-and-culture/id21331",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-09 取得。Go! NAGANO の記載。"
   },
   {
@@ -109,11 +109,11 @@
     "factType": "access",
     "value": "JR南木曽駅から路線バス約10分、タクシー約10分、徒歩約40分。車の場合は中津川ICから約30分。",
     "sourceUrl": "https://www.go-nagano.net/tradition-and-culture/id21649",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-09 取得。Go! NAGANO の記載。バスの詳細は妻籠観光協会サイトを案内しているが、取得時 HTTP 503 で未確認。"
   },
   {
@@ -122,25 +122,25 @@
     "factType": "other",
     "value": "宿場内は10時〜16時は歩行者専用で、車の乗り入れ不可。",
     "sourceUrl": "https://www.go-nagano.net/tradition-and-culture/id21649",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-09 取得。Go! NAGANO の記載。"
   },
   {
     "id": "fact-tsumagojuku-closeddays",
     "spotId": "spot-tsumagojuku",
     "factType": "closedDays",
-    "value": "妻籠宿本陣・脇本陣奥谷・歴史資料館は第2・第4木曜休館（祝日の場合は開館）。",
-    "sourceUrl": "https://www.go-nagano.net/tradition-and-culture/id21649",
-    "checkedAt": null,
+    "value": "脇本陣奥谷・妻籠宿本陣・歴史資料館は第2・第4木曜休館（祝日の場合は開館）、年末年始（12/29〜1/3）。",
+    "sourceUrl": "https://nagiso.jp/topics/nagiso-town-museum/",
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-09 取得。施設の休館日。宿場そのものの休みではない。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-09 取得。施設の休館日。宿場そのものの休みではない。 2026-12-23 再調査: 南木曽町観光協会で年末年始の休館を確認。"
   },
   {
     "id": "fact-iya-kazurabashi-openinghours",
@@ -148,11 +148,11 @@
     "factType": "openingHours",
     "value": "4〜6月 8:00〜18:00、7〜8月 7:30〜18:30、9〜3月 8:00〜17:00（終了時刻に橋の入口が閉まる）。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/iyanokazurabashi/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-09 取得。三好市公式観光サイトの記載。"
   },
   {
@@ -161,11 +161,11 @@
     "factType": "fee",
     "value": "大人（中学生以上）550円、小学生350円、幼児無料。団体・障がい者割引あり。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/iyanokazurabashi/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-09 取得。三好市公式観光サイトの記載。"
   },
   {
@@ -174,11 +174,11 @@
     "factType": "closedDays",
     "value": "年中無休（雨天も営業）。大雨警報の発令などで臨時休業する場合がある。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/iyanokazurabashi/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-09 取得。三好市公式観光サイトの記載。"
   },
   {
@@ -187,12 +187,12 @@
     "factType": "seasonalOperation",
     "value": "2027年1月12日〜2月末日頃は架け替え工事のため渡橋できない。期間中は夜のライトアップも中止。雪で工事が遅れる場合がある。",
     "sourceUrl": "https://miyoshi-tourism.jp/news/26012/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": "2027-02-28",
     "needsRecheck": true,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-09 取得。2026-10-16 付のお知らせ。終了日は「2月末日頃」のため validUntil は目安。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-09 取得。2026-10-16 付のお知らせ。終了日は「2月末日頃」のため validUntil は目安。 2026-12-23 再調査: 告知の期間の終わりを有効期限に設定。"
   },
   {
     "id": "fact-iya-kazurabashi-access",
@@ -200,11 +200,11 @@
     "factType": "access",
     "value": "JR大歩危駅から四国交通バス（かずら橋夢舞台行き または ホテル祖谷温泉行き）で「かずら橋夢舞台」下車、徒歩5分。車は市営駐車場「かずら橋夢舞台」（普通車500円）から徒歩約5分。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/iyanokazurabashi/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-09 取得。三好市公式観光サイトの記載。"
   },
   {
@@ -213,11 +213,11 @@
     "factType": "access",
     "value": "JR中津川駅から北恵那交通バス馬籠線で約25分「馬籠」下車。車の場合は中央自動車道中津川ICから約20分。",
     "sourceUrl": "https://www.kankou-gifu.jp/spot/1363/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-09 取得。岐阜県観光公式サイトの基本情報。"
   },
   {
@@ -226,11 +226,11 @@
     "factType": "openingHours",
     "value": "4〜6月 9:00〜17:00、7〜8月 8:00〜18:00、9〜11月 9:00〜17:00。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/24353/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-09 取得。三好市公式観光サイトの基本情報。"
   },
   {
@@ -239,11 +239,11 @@
     "factType": "closedDays",
     "value": "12月〜3月は冬季休業。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/24353/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-09 取得。三好市公式観光サイトの基本情報。"
   },
   {
@@ -252,11 +252,11 @@
     "factType": "fee",
     "value": "渡橋料：大人（中学生以上）550円、小人（小学生）350円、幼児無料。団体（20名以上）・障がい者割引あり。キャンプ場の利用には別途利用料（大人310円、小人100円）が必要。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/24353/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-09 取得。三好市公式観光サイトの料金欄。"
   },
   {
@@ -265,11 +265,11 @@
     "factType": "access",
     "value": "JR大歩危駅から四国交通バス（久保行き）で久保バス停へ、三好市営バス（剣山行き）に乗り換え「奥祖谷二重かずら橋」下車すぐ。車の場合は井川池田ICから約1時間40分。駐車場30台。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/24353/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-09 取得。三好市公式観光サイトの交通欄。路線バスの時刻は同サイトの早見表、四国交通・三好市営バスで確認するよう案内あり。"
   },
   {
@@ -278,11 +278,11 @@
     "factType": "openingHours",
     "value": "御瀧拝所舞台の受付時間は8:00〜16:00。",
     "sourceUrl": "https://kumanonachitaisha.or.jp/pavilion/waterfall/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": true,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-09 取得。熊野那智大社の飛瀧神社のページ。那智勝浦観光サイト（nachikan.jp/spot/）は参拝可能時間を7:00〜16:30（お滝拝所の入所は16:00まで）と記載しており、受付開始時刻が異なる。"
   },
   {
@@ -291,11 +291,11 @@
     "factType": "fee",
     "value": "飛瀧神社の参拝は無料。滝の正面近くまで進める御瀧拝所舞台の参入料は大人500円、小中学生200円、未就学児無料。",
     "sourceUrl": "https://kumanonachitaisha.or.jp/pavilion/waterfall/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": true,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-09 取得。熊野那智大社の飛瀧神社のページ。那智勝浦観光サイト（nachikan.jp/spot/）は大人300円・中学生以下200円と記載しており、金額が異なる。"
   },
   {
@@ -304,11 +304,11 @@
     "factType": "access",
     "value": "JR紀伊勝浦駅から熊野御坊南海バスで約30分。熊野那智大社の駐車場（30台）は社務所下にあり、神社防災道路の通行料800円が必要。飛瀧神社前は主に土産物店の有料駐車場。",
     "sourceUrl": "https://kumanonachitaisha.or.jp/access/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-09 取得。熊野那智大社のアクセスのページ。バスの所要時間は終点「那智山」までの記載で、滝の最寄りのバス停名は確認していない。"
   },
   {
@@ -317,11 +317,11 @@
     "factType": "fee",
     "value": "無料。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/107/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。三好市公式観光サイトの基本情報。"
   },
   {
@@ -330,11 +330,11 @@
     "factType": "access",
     "value": "JR大歩危駅から四国交通バスで久保バス停へ、三好市営バスに乗り換え「名頃」下車すぐ。車の場合は井川池田ICから約1時間35分。駐車場は上流方向へ約700mの三嶺登山口駐車場。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/107/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。三好市公式観光サイトの基本情報。"
   },
   {
@@ -343,11 +343,11 @@
     "factType": "access",
     "value": "JR大歩危駅から四国交通バス（久保行き）で「落合橋」下車、徒歩約30分。車の場合は井川池田ICから約1時間20分。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/119/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。三好市公式観光サイトの基本情報。"
   },
   {
@@ -356,11 +356,11 @@
     "factType": "other",
     "value": "三好市公式観光サイトの基本情報では、駐車場は「無」とされている。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/119/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。展望所の駐車スペースの有無は確認していない。"
   },
   {
@@ -369,11 +369,11 @@
     "factType": "openingHours",
     "value": "大歩危峡観光遊覧船：9:00〜17:00（最終出航16:30）。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/24284/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。三好市公式観光サイトの基本情報。"
   },
   {
@@ -382,11 +382,11 @@
     "factType": "closedDays",
     "value": "年中無休。強風・増水などの場合は欠航となる場合がある。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/24284/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。三好市公式観光サイトの基本情報。"
   },
   {
@@ -395,11 +395,11 @@
     "factType": "fee",
     "value": "大歩危峡観光遊覧船：大人1,800円、小人（3歳〜小学生）900円。団体割引（15名以上）・障がい者割引あり。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/24284/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。三好市公式観光サイトの料金欄。"
   },
   {
@@ -408,11 +408,11 @@
     "factType": "access",
     "value": "JR大歩危駅から徒歩約25分、または四国交通バスで「大歩危峡」下車すぐ。車の場合は井川池田ICから国道32号で約30分。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/24284/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。三好市公式観光サイトの交通欄。"
   },
   {
@@ -421,11 +421,11 @@
     "factType": "openingHours",
     "value": "金堂・根本大塔の内部拝観は8:30〜17:00（受付16:30まで）。",
     "sourceUrl": "https://www.koyasan.or.jp/kongobuji/charges/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。金剛峯寺の料金表。"
   },
   {
@@ -434,11 +434,11 @@
     "factType": "fee",
     "value": "金堂・根本大塔の内部拝観は各中学生以上500円、小学生以下無料。",
     "sourceUrl": "https://www.koyasan.or.jp/kongobuji/charges/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。金剛峯寺の料金表。団体割引あり。"
   },
   {
@@ -447,11 +447,11 @@
     "factType": "openingHours",
     "value": "参拝時間は7:00〜17:00。",
     "sourceUrl": "https://www.hongutaisha.jp/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。熊野本宮大社公式サイトのトップページの記載。"
   },
   {
@@ -460,11 +460,11 @@
     "factType": "fee",
     "value": "境内の拝観は無料。三重塔の入館は大人500円、小・中学生300円（30名以上の団体割引あり）。",
     "sourceUrl": "https://seigantoji.or.jp/services/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。那智山青岸渡寺の公式サイト。"
   },
   {
@@ -473,11 +473,11 @@
     "factType": "openingHours",
     "value": "三重塔の開館時間は9:00〜15:40（天候等により変更の場合あり）。",
     "sourceUrl": "https://seigantoji.or.jp/services/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。那智山青岸渡寺の公式サイト。境内・本堂の拝観時間は同ページで確認できなかった。"
   },
   {
@@ -486,11 +486,11 @@
     "factType": "access",
     "value": "JR紀伊勝浦駅から熊野御坊南海バスで「那智山」まで約30分。大社社務所下に駐車場（30台）があり、神社防災道路の通行料800円が必要。",
     "sourceUrl": "https://kumanonachitaisha.or.jp/access/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。熊野那智大社のアクセスのページ。"
   },
   {
@@ -499,11 +499,11 @@
     "factType": "closedDays",
     "value": "無休。登山リフトは12月1日〜4月中旬に冬季休業。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/117/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。三好市公式観光サイトの基本情報。"
   },
   {
@@ -512,11 +512,11 @@
     "factType": "fee",
     "value": "無料（登山リフトは有料）。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/117/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。三好市公式観光サイトの基本情報。リフトの料金は未確認。"
   },
   {
@@ -525,11 +525,11 @@
     "factType": "access",
     "value": "JR大歩危駅から四国交通バス（久保行き）で久保バス停へ、三好市営バスに乗り換え「剣山」下車。車の場合は井川池田ICから国道32号・県道45号・県道32号・国道439号経由で約2時間。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/117/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。三好市公式観光サイトの基本情報。"
   },
   {
@@ -538,11 +538,11 @@
     "factType": "seasonalOperation",
     "value": "登山リフトは12月1日〜4月中旬に冬季休業。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/117/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。三好市公式観光サイトの基本情報。"
   },
   {
@@ -551,11 +551,11 @@
     "factType": "openingHours",
     "value": "9:00〜16:00。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/30/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。三好市公式観光サイトの基本情報。"
   },
   {
@@ -564,11 +564,11 @@
     "factType": "closedDays",
     "value": "毎週水曜日。季節休業は12月28日〜2月末。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/30/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。三好市公式観光サイトの基本情報。"
   },
   {
@@ -577,11 +577,11 @@
     "factType": "fee",
     "value": "見学料無料。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/30/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。三好市公式観光サイトの基本情報。"
   },
   {
@@ -590,11 +590,11 @@
     "factType": "access",
     "value": "車の場合、井川池田ICから国道32号・県道45号・県道32号・国道439号（高知県豊永方面）を進み、約200m先の「谷商店」で左折して市道を約3km。総行程約1時間30分。すぐ近くに無料駐車場（乗用車10台ほど）あり。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/30/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。三好市公式観光サイトの基本情報。"
   },
   {
@@ -603,11 +603,11 @@
     "factType": "seasonalOperation",
     "value": "12月28日〜2月末は季節休業。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/30/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。三好市公式観光サイトの基本情報。"
   },
   {
@@ -616,11 +616,11 @@
     "factType": "access",
     "value": "JR中央線上松駅からバスまたはタクシーで5分（徒歩約25分）。車の場合は塩尻ICから53km・約60分、中津川ICから51km・約60分。",
     "sourceUrl": "https://db.go-nagano.net/en/topics_detail6/id=12316",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。Go! NAGANO の Access and Parking 欄（英語）。"
   },
   {
@@ -629,11 +629,11 @@
     "factType": "fee",
     "value": "大人800円、12歳未満400円。つぼ湯の入浴券でくすり湯・一般湯にも入れる。",
     "sourceUrl": "https://www.tb-kumano.jp/en/?p=347",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。田辺市熊野ツーリズムビューローの英語ページ。"
   },
   {
@@ -642,11 +642,11 @@
     "factType": "openingHours",
     "value": "6:00〜21:00（受付は20:30まで）。",
     "sourceUrl": "https://www.tb-kumano.jp/en/?p=347",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。田辺市熊野ツーリズムビューローの英語ページ。"
   },
   {
@@ -655,11 +655,11 @@
     "factType": "closedDays",
     "value": "年中無休。",
     "sourceUrl": "https://www.tb-kumano.jp/en/?p=347",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。田辺市熊野ツーリズムビューローの英語ページ（Open year-round）。"
   },
   {
@@ -668,11 +668,11 @@
     "factType": "reservation",
     "value": "予約不可。券売機で入浴券を買い、受付で番号札と交換して順番を待つ。1〜2人で30分の貸切利用。",
     "sourceUrl": "https://www.tb-kumano.jp/en/?p=347",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。田辺市熊野ツーリズムビューローの英語ページ。"
   },
   {
@@ -681,11 +681,11 @@
     "factType": "access",
     "value": "熊野速玉大社から参道口まで徒歩約20分、車で約5分。神倉神社駐車場（無料、7:00〜19:00）は第1駐車場が普通車8台、第2駐車場が普通車13台。",
     "sourceUrl": "https://kumanohayatama.jp/gotobiki/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。熊野速玉大社の公式サイト。"
   },
   {
@@ -694,11 +694,11 @@
     "factType": "other",
     "value": "男坂の石段は非常に急勾配のため歩きやすい靴で参拝するよう案内されている。歩きながらの撮影は禁止。御神体のゴトビキ岩には触れないこと。",
     "sourceUrl": "https://kumanohayatama.jp/gotobiki/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。熊野速玉大社の公式サイトの注意事項。"
   },
   {
@@ -707,11 +707,11 @@
     "factType": "openingHours",
     "value": "開門時間 6:00〜17:00。授与所 8:00〜17:00、熊野神宝館 9:00〜16:00。祭礼や催事により変更の場合あり。",
     "sourceUrl": "https://kumanohayatama.jp/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。熊野速玉大社の公式サイトのよくある質問。"
   },
   {
@@ -720,11 +720,11 @@
     "factType": "access",
     "value": "JR新宮駅から徒歩約15分、タクシー約5分。車の場合は紀勢自動車道 新宮ICから約10分、熊野尾鷲道路 熊野大泊ICから約30分。無料駐車場（第1駐車場 普通車31台・大型バス4台、混雑時は権現川原の臨時駐車場）。",
     "sourceUrl": "https://kumanohayatama.jp/access/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。熊野速玉大社の公式サイト。"
   },
   {
@@ -733,11 +733,11 @@
     "factType": "fee",
     "value": "中学生以上1,000円、小学生300円、未就学児無料。団体割引・障害者手帳提示による割引あり。",
     "sourceUrl": "https://www.koyasan.or.jp/kongobuji/charges/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。金剛峯寺の料金表。年末年始は別の案内あり。"
   },
   {
@@ -746,11 +746,11 @@
     "factType": "openingHours",
     "value": "8:30〜17:00（受付16:30まで）。",
     "sourceUrl": "https://www.koyasan.or.jp/kongobuji/charges/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。金剛峯寺の料金表。"
   },
   {
@@ -759,11 +759,11 @@
     "factType": "access",
     "value": "最寄りのバス停は「滝尻」。紀伊田辺・白浜から近露方面へバスが運行（田辺市熊野ツーリズムビューローの時刻表 #1・#2）。",
     "sourceUrl": "https://www.tb-kumano.jp/en/?p=247",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。所要時間・運賃は未確認。"
   },
   {
@@ -772,11 +772,11 @@
     "factType": "access",
     "value": "紀伊田辺・白浜から近露へバスが運行。最寄りのバス停は「近露王子」。",
     "sourceUrl": "https://www.tb-kumano.jp/en/?p=3972",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。多くのバスは国道311号を通るため時刻表の確認を勧めている。"
   },
   {
@@ -785,11 +785,11 @@
     "factType": "access",
     "value": "継桜王子に直接行くバスはない。最寄りのバス停は国道311号の「野中一方杉」で、徒歩約20〜30分。",
     "sourceUrl": "https://www.tb-kumano.jp/en/?p=247",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": true,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。同じ田辺市熊野ツーリズムビューローでも、徒歩約20分（Takijiri-oji to Tsugizakura-oji のページ）と約30分（Tsugizakura-oji to Hosshinmon-oji のページ）の記載がある。"
   },
   {
@@ -798,11 +798,11 @@
     "factType": "access",
     "value": "バス停は発心門王子の東約300mの休憩所にある。紀伊田辺から湯の峰温泉・川湯温泉を経由する路線の終点（田辺市熊野ツーリズムビューローの時刻表 #6）。",
     "sourceUrl": "https://www.tb-kumano.jp/en/?p=4041",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。発心門王子に宿泊施設はないため、最終バスの時刻に注意するよう案内している。"
   },
   {
@@ -811,11 +811,11 @@
     "factType": "fee",
     "value": "くすり湯：大人600円、12歳未満300円（1日券は大人800円、12歳未満400円）。一般湯：大人400円、12歳未満200円。",
     "sourceUrl": "https://www.tb-kumano.jp/en/?p=347",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。田辺市熊野ツーリズムビューローの英語ページ。つぼ湯の料金は別に記録。"
   },
   {
@@ -824,11 +824,11 @@
     "factType": "openingHours",
     "value": "くすり湯・一般湯ともに6:00〜21:00（受付は20:30まで）。",
     "sourceUrl": "https://www.tb-kumano.jp/en/?p=347",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。田辺市熊野ツーリズムビューローの英語ページ。"
   },
   {
@@ -837,11 +837,11 @@
     "factType": "closedDays",
     "value": "くすり湯・一般湯ともに年中無休。",
     "sourceUrl": "https://www.tb-kumano.jp/en/?p=347",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。田辺市熊野ツーリズムビューローの英語ページ（Open year-round）。"
   },
   {
@@ -850,11 +850,11 @@
     "factType": "seasonalOperation",
     "value": "仙人風呂は12月〜2月。",
     "sourceUrl": "https://www.tb-kumano.jp/en/?p=345",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。田辺市熊野ツーリズムビューローの英語ページ。雨の日は閉鎖される場合がある。"
   },
   {
@@ -863,11 +863,11 @@
     "factType": "openingHours",
     "value": "仙人風呂は6:30〜22:00。",
     "sourceUrl": "https://www.tb-kumano.jp/en/?p=345",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。田辺市熊野ツーリズムビューローの英語ページ。"
   },
   {
@@ -876,11 +876,11 @@
     "factType": "fee",
     "value": "仙人風呂・河原の湯は無料。",
     "sourceUrl": "https://www.tb-kumano.jp/en/?p=345",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。田辺市熊野ツーリズムビューローの英語ページ。"
   },
   {
@@ -889,11 +889,11 @@
     "factType": "other",
     "value": "仙人風呂は水着やタオルを巻いての入浴可。石けん・シャンプー、ガラス製品の持ち込み、ペットは不可。河原に簡易の更衣室あり。無料駐車場50台（仙人風呂の約200m下流）。",
     "sourceUrl": "https://www.tb-kumano.jp/en/?p=345",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。田辺市熊野ツーリズムビューローの英語ページ。"
   },
   {
@@ -902,11 +902,11 @@
     "factType": "fee",
     "value": "入園無料。赤沢森林鉄道は中学生以上1,000円、4歳〜小学生600円。駐車料金は普通車600円。",
     "sourceUrl": "https://db.go-nagano.net/en/topics_detail6/id=12315",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": true,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。森林鉄道の運賃は Go! NAGANO、駐車料金は林野庁のページ。林野庁は森林鉄道の乗車料金を「500-1000円」と記載。"
   },
   {
@@ -915,11 +915,11 @@
     "factType": "seasonalOperation",
     "value": "開園は4月下旬〜11月上旬（林野庁の記載では4月29日〜11月7日）。",
     "sourceUrl": "https://www.rinya.maff.go.jp/j/kokuyu_rinya/kokumin_mori/katuyo/reku/rekumori/akasawa.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。林野庁の記載は対象年が明記されていない。Go! NAGANO は「late April to early November」。"
   },
   {
@@ -928,11 +928,11 @@
     "factType": "openingHours",
     "value": "赤沢森林鉄道は平日10:00〜15:00（1時間ごと）、連休・紅葉シーズンは9:30〜15:30（30分ごと）。",
     "sourceUrl": "https://db.go-nagano.net/en/topics_detail6/id=12315",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。Go! NAGANO の英語ページ。"
   },
   {
@@ -941,11 +941,11 @@
     "factType": "closedDays",
     "value": "赤沢森林鉄道は水曜運休（連休期間を除く）。",
     "sourceUrl": "https://db.go-nagano.net/en/topics_detail6/id=12315",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。Go! NAGANO の英語ページ。"
   },
   {
@@ -954,11 +954,11 @@
     "factType": "access",
     "value": "JR中央線上松駅から赤沢線バスで約30分、またはタクシーで約25分。車の場合、Go! NAGANO は塩尻IC・中津川ICから65km・約90分、林野庁は塩尻ICから約67km・約1時間40分、伊那ICから約52km・約1時間20分としている。",
     "sourceUrl": "https://db.go-nagano.net/en/topics_detail6/id=12315",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": true,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。Go! NAGANO と林野庁で車の距離・時間が異なる。"
   },
   {
@@ -967,11 +967,11 @@
     "factType": "openingHours",
     "value": "9:00〜16:30。",
     "sourceUrl": "https://www.town-kiso.com/facility/100024/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。木曽町公式サイト。令和7年4月1日からの時間。"
   },
   {
@@ -980,11 +980,11 @@
     "factType": "closedDays",
     "value": "毎週火曜日（祝日の場合は翌平日）、年末年始。",
     "sourceUrl": "https://www.town-kiso.com/facility/100024/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。木曽町公式サイト。"
   },
   {
@@ -993,11 +993,11 @@
     "factType": "fee",
     "value": "大人（高校生以上）300円、小中学生150円。山村代官屋敷との2館共通券は大人550円、小中学生275円。15名以上の団体割引あり。障がい者手帳等をお持ちの方と付き添い1名、木曽町民は無料。",
     "sourceUrl": "https://www.town-kiso.com/facility/100024/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。木曽町公式サイト。"
   },
   {
@@ -1006,11 +1006,11 @@
     "factType": "openingHours",
     "value": "9:00〜16:30。",
     "sourceUrl": "https://www.town-kiso.com/facility/100025/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。木曽町公式サイト。令和7年4月1日からの時間。"
   },
   {
@@ -1019,11 +1019,11 @@
     "factType": "closedDays",
     "value": "毎週木曜日（祝日の場合は翌平日）、年末年始。",
     "sourceUrl": "https://www.town-kiso.com/facility/100025/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。木曽町公式サイト。福島関所資料館（火曜休館）とは休館日が異なる。"
   },
   {
@@ -1032,11 +1032,11 @@
     "factType": "fee",
     "value": "大人（高校生以上）300円、小中学生150円。福島関所資料館との2館共通券は大人550円、小中学生275円。15名以上の団体割引あり。障がい者手帳等をお持ちの方と付き添い1名、木曽町民は無料。",
     "sourceUrl": "https://www.town-kiso.com/facility/100025/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。木曽町公式サイト。"
   },
   {
@@ -1045,11 +1045,11 @@
     "factType": "seasonalOperation",
     "value": "毎年3月〜11月に運航。",
     "sourceUrl": "https://www.pref.wakayama.lg.jp/prefg/081300/d00214779.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。和歌山県のページ。料金・出発時刻・予約方法は同ページに記載がなく未確認。"
   },
   {
@@ -1058,25 +1058,25 @@
     "factType": "access",
     "value": "乗船は道の駅「瀞峡街道熊野川」付近、下船は熊野速玉大社横の川原。熊野本宮大社前・新宮駅からバスで道の駅熊野川へ（田辺市熊野ツーリズムビューローの時刻表 No.3・No.4）。",
     "sourceUrl": "https://www.tb-kumano.jp/en/?p=277",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。乗下船地は和歌山県のページ、バスは田辺市熊野ツーリズムビューローのページ。"
   },
   {
     "id": "fact-toriitoge-access",
     "spotId": "spot-toriitoge",
     "factType": "access",
-    "value": "JR中央本線 奈良井駅から奈良井宿を抜けて峠を越え、藪原駅まで歩くコース。寄り道をしても7km弱、所要約3時間。薮原・奈良井どちら側からも約260mの上り。",
+    "value": "JR中央本線 奈良井駅から奈良井宿を抜けて峠を越え、藪原駅まで歩くコース。寄り道をしても7km弱、所要約3時間。",
     "sourceUrl": "https://www.yamakei-online.com/yama-ya/detail.php?id=2801",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-10 取得。距離と所要時間は山と溪谷オンラインのコースガイド、標高差は塩尻市観光協会の散策マップ。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-10 取得。距離と所要時間は山と溪谷オンラインのコースガイド、標高差は塩尻市観光協会の散策マップ。 2026-12-23 再調査: ページで確認できない標高差の記述を削除。"
   },
   {
     "id": "fact-toriitoge-other",
@@ -1097,11 +1097,11 @@
     "factType": "other",
     "value": "本尊の千手観音像は、年3回（1月27日、5月17日、7月10日）の法要の間だけ一般に公開される。",
     "sourceUrl": "https://www.mlit.go.jp/tagengo-db/R2-00229.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。観光庁 多言語解説文データベース。拝観時間・料金は確認した資料に記載がない。"
   },
   {
@@ -1110,11 +1110,11 @@
     "factType": "openingHours",
     "value": "開堂時間 9:00〜16:30（受付16:10まで）。",
     "sourceUrl": "https://www.koyasan.or.jp/kongobuji/charges/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。金剛峯寺関係各所料金表。"
   },
   {
@@ -1123,11 +1123,11 @@
     "factType": "fee",
     "value": "拝観料無料。",
     "sourceUrl": "https://www.koyasan.or.jp/kongobuji/charges/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。金剛峯寺関係各所料金表。"
   },
   {
@@ -1136,11 +1136,11 @@
     "factType": "openingHours",
     "value": "9:00〜16:30（受付16:10まで）。",
     "sourceUrl": "https://www.koyasan.or.jp/kongobuji/charges/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。金剛峯寺関係各所料金表。"
   },
   {
@@ -1149,11 +1149,11 @@
     "factType": "fee",
     "value": "中学生以上200円、小学生以下無料。団体割引あり。",
     "sourceUrl": "https://www.koyasan.or.jp/kongobuji/charges/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。金剛峯寺関係各所料金表。共通内拝券（中学生以上2,500円）の対象。"
   },
   {
@@ -1162,11 +1162,11 @@
     "factType": "openingHours",
     "value": "通年 9:00〜17:00（入館は閉館の30分前まで）。",
     "sourceUrl": "https://reihokan.or.jp/pages/149/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。高野山霊宝館の利用案内。旅行情報サイトには季節で閉館時刻が異なる記載もあるが、公式の記載を採用。"
   },
   {
@@ -1175,11 +1175,11 @@
     "factType": "closedDays",
     "value": "年末年始。展示替えのための臨時休館日あり。",
     "sourceUrl": "https://reihokan.or.jp/pages/149/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。高野山霊宝館の利用案内。"
   },
   {
@@ -1188,11 +1188,11 @@
     "factType": "fee",
     "value": "一般1,300円、高校生・大学生800円（学生証提示）、小学生・中学生600円。団体料金あり。",
     "sourceUrl": "https://reihokan.or.jp/pages/149/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。高野山霊宝館の利用案内。"
   },
   {
@@ -1201,11 +1201,11 @@
     "factType": "access",
     "value": "高野山駅から南海りんかんバス大門行きで「霊宝館前」下車。または奥の院行きで「千手院橋」下車、徒歩10分。",
     "sourceUrl": "https://reihokan.or.jp/pages/149/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。高野山霊宝館の利用案内。"
   },
   {
@@ -1214,11 +1214,11 @@
     "factType": "seasonalOperation",
     "value": "境内の石楠花（天然記念物）は5月上旬頃に開花。",
     "sourceUrl": "https://www.kongosanmaiin.or.jp/attractive/rhododendron",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。金剛三昧院公式サイト。開花時期は年により異なる。"
   },
   {
@@ -1227,11 +1227,11 @@
     "factType": "other",
     "value": "全長247m、4径間の木造吊り橋。現在も徒歩で渡ることができる。",
     "sourceUrl": "https://www.mlit.go.jp/tagengo-db/R1-01503.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。規模は観光庁の多言語解説文。生活道路として使われている点は長野県公式観光サイト。"
   },
   {
@@ -1240,11 +1240,11 @@
     "factType": "openingHours",
     "value": "9:00〜17:00（12月〜3月は16:00まで）。入館は閉館の15分前まで。",
     "sourceUrl": "http://toson.jp/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。藤村記念館公式サイト。"
   },
   {
@@ -1253,11 +1253,11 @@
     "factType": "closedDays",
     "value": "12月〜2月の毎週水曜日。",
     "sourceUrl": "http://toson.jp/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。藤村記念館公式サイト。"
   },
   {
@@ -1266,25 +1266,25 @@
     "factType": "fee",
     "value": "大人500円、学生400円、小中学生100円（個人）。団体料金あり。",
     "sourceUrl": "http://toson.jp/publics/index/19/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。藤村記念館公式サイトの料金表。団体料金の区分（人数）は表から読み取れなかった。"
   },
   {
     "id": "fact-gyubadoji-access",
     "spotId": "spot-gyubadoji",
     "factType": "access",
-    "value": "最寄りの道の駅「熊野古道中辺路 牛馬童子ふれあいパーキング」（田辺市中辺路町近露2474-1）から熊野古道を歩いて向かう。道の駅は阪和自動車道 南紀田辺ICから約33km、車で約50分。",
+    "value": "近くの道の駅「熊野古道中辺路 牛馬童子ふれあいパーキング」（田辺市中辺路町近露2474-1）は阪和自動車道 南紀田辺ICから約33km、車で約50分。",
     "sourceUrl": "https://www.pref.wakayama.lg.jp/prefg/070300/syokuiku1/tyokubaijyojyouhou/gyumadousi.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-10 取得。道の駅の住所とアクセスは和歌山県のページ。道の駅から歩いた点はフォートラベルの旅行記。道の駅から像までの所要時間は未確認。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-10 取得。道の駅の住所とアクセスは和歌山県のページ。道の駅から歩いた点はフォートラベルの旅行記。道の駅から像までの所要時間は未確認。 2026-12-23 再調査: 出典で確認できた道の駅の情報に限定。"
   },
   {
     "id": "fact-iyakei-shonbenkozo-access",
@@ -1292,11 +1292,11 @@
     "factType": "access",
     "value": "車: 井川池田ICから国道32号線・県道32号線経由で約50分。バス: JR大歩危駅から四国交通バス（かずら橋夢舞台行き）で「祖谷温泉前」下車、徒歩約5分（ひの字渓谷は「国ヶ滝」下車）。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/65/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。三好市公式観光サイト。路線バスの運行状況は四国交通（0883-72-1231）へ。"
   },
   {
@@ -1305,11 +1305,11 @@
     "factType": "fee",
     "value": "無料。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/65/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。三好市公式観光サイト。"
   },
   {
@@ -1318,25 +1318,25 @@
     "factType": "closedDays",
     "value": "なし。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/65/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-10 取得。三好市公式観光サイト。"
   },
   {
     "id": "fact-wakihonjin-okuya-fee",
     "spotId": "spot-wakihonjin-okuya",
     "factType": "fee",
-    "value": "脇本陣奥谷と歴史資料館の入館料は600円。妻籠宿本陣を含む3館共通入館料は700円。",
-    "sourceUrl": "https://4travel.jp/dm_shisetsu/10014229",
-    "checkedAt": null,
+    "value": "大人800円、小人400円（妻籠宿本陣・歴史資料館との共通券）。20名以上は大人700円、小人350円。障がい者割引あり。",
+    "sourceUrl": "https://nagiso.jp/topics/okuya/",
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": true,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-10 取得。2024年7月訪問のクチコミによる。公式の料金表は確認できていない。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-10 取得。2024年7月訪問のクチコミによる。公式の料金表は確認できていない。 2026-12-23 再調査: 口コミを出典とする旧登録値（600円／共通700円）を南木曽町観光協会の記載で修正。共通券は同協会の歴史資料館のページ。"
   },
   {
     "id": "fact-goryokan-openinghours",
@@ -1344,11 +1344,11 @@
     "factType": "openingHours",
     "value": "4月〜10月 9:00〜17:00、11月〜3月 10:00〜16:00。",
     "sourceUrl": "https://www.town-kiso.com/facility/100023/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト。"
   },
   {
@@ -1357,11 +1357,11 @@
     "factType": "closedDays",
     "value": "毎週月曜日（祝日の場合は翌平日）、年末年始。",
     "sourceUrl": "https://www.town-kiso.com/facility/100023/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト。"
   },
   {
@@ -1370,11 +1370,11 @@
     "factType": "fee",
     "value": "見学のみは無料。会議室の利用は有料（要予約）。",
     "sourceUrl": "https://www.town-kiso.com/facility/100023/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト。"
   },
   {
@@ -1383,11 +1383,11 @@
     "factType": "seasonalOperation",
     "value": "4月〜11月に開場。",
     "sourceUrl": "https://www.town-kiso.com/facility/100027/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト。"
   },
   {
@@ -1396,11 +1396,11 @@
     "factType": "openingHours",
     "value": "9:00〜16:30。",
     "sourceUrl": "https://www.town-kiso.com/facility/100027/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト。"
   },
   {
@@ -1409,11 +1409,11 @@
     "factType": "closedDays",
     "value": "開場期間中の毎週月曜日（祝日の場合は翌平日）。",
     "sourceUrl": "https://www.town-kiso.com/facility/100027/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト。"
   },
   {
@@ -1422,11 +1422,11 @@
     "factType": "fee",
     "value": "大人400円、小中学生200円。障がい者手帳等をお持ちの方と付き添い1名、木曽町民は無料。",
     "sourceUrl": "https://www.town-kiso.com/facility/100027/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト。"
   },
   {
@@ -1435,11 +1435,11 @@
     "factType": "openingHours",
     "value": "9:00〜16:30。",
     "sourceUrl": "https://www.town-kiso.com/facility/100028/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト。"
   },
   {
@@ -1448,11 +1448,11 @@
     "factType": "closedDays",
     "value": "毎週火曜日、年末年始。そのほかは指定管理者（おんたけウェルネスラボ 0264-24-0870）に問い合わせ。",
     "sourceUrl": "https://www.town-kiso.com/facility/100028/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト。"
   },
   {
@@ -1461,11 +1461,11 @@
     "factType": "fee",
     "value": "大人200円、小・中学生150円。障がい者手帳等をお持ちの方と付き添い1名、木曽町民は無料。",
     "sourceUrl": "https://www.town-kiso.com/facility/100028/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト。"
   },
   {
@@ -1474,11 +1474,11 @@
     "factType": "openingHours",
     "value": "おもちゃ美術館 10:00〜16:00（最終入館15:30）。ミュージアムカフェ 11:00〜15:00（食事ラストオーダー14:00）。ミュージアムショップ 10:00〜16:30。",
     "sourceUrl": "https://www.town-kiso.com/facility/100030/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト（更新日 令和5年2月27日）。"
   },
   {
@@ -1487,11 +1487,11 @@
     "factType": "closedDays",
     "value": "水曜日（祝日の場合は開館し、翌日振替休館あり）、12月29日〜1月3日。",
     "sourceUrl": "https://www.town-kiso.com/facility/100030/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト（更新日 令和5年2月27日）。"
   },
   {
@@ -1500,11 +1500,11 @@
     "factType": "access",
     "value": "長野県塩尻市奈良井1343-49。",
     "sourceUrl": "https://www.naraijuku.com/?p=576",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。奈良井宿観光協会。所在地のみ記載。"
   },
   {
@@ -1513,11 +1513,11 @@
     "factType": "access",
     "value": "遊歩道の入口は粒栗駐車場。滝を経由して一周するのにおよそ4時間。",
     "sourceUrl": "https://www.go-nagano.net/nature-and-outdoors/id17930",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。Go! NAGANO 特集記事。"
   },
   {
@@ -1526,11 +1526,11 @@
     "factType": "seasonalOperation",
     "value": "12月中旬から3月下旬までは閉館。",
     "sourceUrl": "https://www.town-kiso.com/facility/100031/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト。"
   },
   {
@@ -1539,11 +1539,11 @@
     "factType": "closedDays",
     "value": "火曜日（祝日の場合は翌日）。",
     "sourceUrl": "https://www.town-kiso.com/facility/100031/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト。"
   },
   {
@@ -1552,11 +1552,11 @@
     "factType": "openingHours",
     "value": "9:00〜16:00。",
     "sourceUrl": "https://www.town-kiso.com/facility/100031/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト。"
   },
   {
@@ -1565,11 +1565,11 @@
     "factType": "fee",
     "value": "入場・駐車場とも無料。",
     "sourceUrl": "https://www.town-kiso.com/facility/100031/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト。"
   },
   {
@@ -1578,11 +1578,11 @@
     "factType": "access",
     "value": "駐車場は普通車約8台（バスの場合は事前に相談）。",
     "sourceUrl": "https://www.town-kiso.com/facility/100031/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト。"
   },
   {
@@ -1591,11 +1591,11 @@
     "factType": "seasonalOperation",
     "value": "12月中旬から3月下旬までは閉館。",
     "sourceUrl": "https://www.town-kiso.com/facility/100032/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト。"
   },
   {
@@ -1604,11 +1604,11 @@
     "factType": "closedDays",
     "value": "火曜日（祝日の場合は翌日）。",
     "sourceUrl": "https://www.town-kiso.com/facility/100032/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト。"
   },
   {
@@ -1617,11 +1617,11 @@
     "factType": "openingHours",
     "value": "9:00〜16:00。",
     "sourceUrl": "https://www.town-kiso.com/facility/100032/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト。"
   },
   {
@@ -1630,11 +1630,11 @@
     "factType": "fee",
     "value": "入場・駐車場とも無料。",
     "sourceUrl": "https://www.town-kiso.com/facility/100032/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト。"
   },
   {
@@ -1643,11 +1643,11 @@
     "factType": "access",
     "value": "駐車場は普通車約7台（バス不可）。",
     "sourceUrl": "https://www.town-kiso.com/facility/100032/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト。"
   },
   {
@@ -1656,11 +1656,11 @@
     "factType": "closedDays",
     "value": "火曜日（祝日の場合は翌日。開館する場合もあるため問い合わせを）。",
     "sourceUrl": "https://www.town-kiso.com/facility/100037/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト。"
   },
   {
@@ -1669,11 +1669,11 @@
     "factType": "openingHours",
     "value": "10:00〜17:00。",
     "sourceUrl": "https://www.town-kiso.com/facility/100037/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト。"
   },
   {
@@ -1682,11 +1682,11 @@
     "factType": "fee",
     "value": "入館料300円（中学生以下無料）。障がい者手帳をお持ちの方と付き添い1名は無料。",
     "sourceUrl": "https://www.town-kiso.com/facility/100037/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト。"
   },
   {
@@ -1695,11 +1695,11 @@
     "factType": "access",
     "value": "駐車場は普通車約30台（バスの場合は事前に相談）。",
     "sourceUrl": "https://www.town-kiso.com/facility/100037/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト。"
   },
   {
@@ -1708,11 +1708,11 @@
     "factType": "openingHours",
     "value": "9:00〜16:00。",
     "sourceUrl": "https://www.town-kiso.com/facility/100039/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト。"
   },
   {
@@ -1721,11 +1721,11 @@
     "factType": "closedDays",
     "value": "年末年始。",
     "sourceUrl": "https://www.town-kiso.com/facility/100039/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト。"
   },
   {
@@ -1734,11 +1734,11 @@
     "factType": "access",
     "value": "駐車場は大型車12台、普通車47台。",
     "sourceUrl": "https://www.town-kiso.com/facility/100039/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。木曽町公式サイト。"
   },
   {
@@ -1747,11 +1747,11 @@
     "factType": "openingHours",
     "value": "10:00〜16:00。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/131/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -1760,11 +1760,11 @@
     "factType": "closedDays",
     "value": "毎週水曜日、12〜2月の土・日曜、祝日、年末年始（12/28〜1/3）。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/131/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -1773,11 +1773,11 @@
     "factType": "fee",
     "value": "大人410円、中学生210円、小学生100円。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/131/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -1786,11 +1786,11 @@
     "factType": "access",
     "value": "JR大歩危駅から四国交通バス久保行きで京上バス停下車すぐ。駐車場は乗用車10台。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/131/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -1799,11 +1799,11 @@
     "factType": "openingHours",
     "value": "見学 12:00〜15:00。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/135/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -1812,11 +1812,11 @@
     "factType": "reservation",
     "value": "見学は要事前予約。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/135/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -1825,11 +1825,11 @@
     "factType": "closedDays",
     "value": "不定休。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/135/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -1838,11 +1838,11 @@
     "factType": "access",
     "value": "JR大歩危駅から四国交通バス（久保行き）で小島バス停下車、徒歩80分。車は井川池田ICから約70分。駐車場あり。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/135/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -1851,11 +1851,11 @@
     "factType": "access",
     "value": "JR大歩危駅から四国交通バス久保行きで小島バス停下車、徒歩40分。車は井川池田ICから約1時間50分。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/137/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -1864,12 +1864,12 @@
     "factType": "other",
     "value": "2023年4月からしばらくの間、工事を行う予定と案内されている。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/137/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": true,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。大歩危祖谷ナビ。現在の状況は未確認。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。大歩危祖谷ナビ。現在の状況は未確認。 2026-12-23 再調査: 2023年の告知が現在も掲載されているが、工事の現況は確認できない。"
   },
   {
     "id": "fact-kyukoneke-access",
@@ -1877,11 +1877,11 @@
     "factType": "access",
     "value": "JR大歩危駅から四国交通バス久保行き、久保で市営バス剣山行きに乗り換え、菅生バス停下車、徒歩15分。駐車場なし。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/140/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -1890,11 +1890,11 @@
     "factType": "other",
     "value": "見学は外観のみ。建物の中には入れない。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/140/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -1903,11 +1903,11 @@
     "factType": "openingHours",
     "value": "9:00〜17:00。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/124/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -1916,11 +1916,11 @@
     "factType": "seasonalOperation",
     "value": "12月1日〜翌年3月31日は冬季休業。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/124/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -1929,11 +1929,11 @@
     "factType": "fee",
     "value": "大人（中学生以上）320円、小学生100円。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/124/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -1942,11 +1942,11 @@
     "factType": "access",
     "value": "車は井川池田ICから約1時間40分。駐車場は乗用車6台。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/124/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -1955,11 +1955,11 @@
     "factType": "openingHours",
     "value": "9:00〜16:00。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/23994/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -1968,11 +1968,11 @@
     "factType": "closedDays",
     "value": "毎週水曜日。1月・2月は休業。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/23994/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -1981,11 +1981,11 @@
     "factType": "fee",
     "value": "見学無料。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/23994/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -1994,11 +1994,11 @@
     "factType": "access",
     "value": "JR大歩危駅から四国交通バス久保行きで鎖谷バス停下車、徒歩約15分。駐車場は約1台。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/23994/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2007,11 +2007,11 @@
     "factType": "fee",
     "value": "無料。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/45/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2020,11 +2020,11 @@
     "factType": "closedDays",
     "value": "なし。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/45/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2033,11 +2033,11 @@
     "factType": "access",
     "value": "車で井川池田ICから国道32号、県道45号を経て祖谷トンネル入口手前で右折（国見山入口）、三叉路を右折して約2.5km（全行程約45分）。駐車場は乗用車3台。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/45/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2046,11 +2046,11 @@
     "factType": "access",
     "value": "JR土讃線の普通列車（阿波池田駅から佃駅・箸蔵駅を経て坪尻駅）。車の場合は国道32号の四国交通坪尻バス停付近から山道を徒歩約20分。駐車場なし。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/149/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2059,11 +2059,11 @@
     "factType": "access",
     "value": "JR大歩危駅から四国交通バス（かずら橋または久保行き）でかずら橋バス停下車、徒歩5分。車はかずら橋夢舞台（市営駐車場、乗用車300台・大型バス14台）を利用。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/88/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2072,11 +2072,11 @@
     "factType": "access",
     "value": "JR箸蔵駅から徒歩約10分で箸蔵山ロープウェイ乗り場。車は井川池田ICから約5分、ロープウェイ駐車場200台（無料、バス可）。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/153/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2085,11 +2085,11 @@
     "factType": "openingHours",
     "value": "7:00〜17:00。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/151/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2098,11 +2098,11 @@
     "factType": "access",
     "value": "雲辺寺ロープウェイ（山麓は香川県観音寺市大野原町丸井、駐車場500台・無料）を利用。車で井川池田ICから国道192号、県道268号を経て雲辺寺参道へ上る道もある。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/151/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2111,25 +2111,25 @@
     "factType": "openingHours",
     "value": "9:00〜17:00（入館受付は16:30まで）。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/145/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
     "id": "fact-awaikeda-udatsu-closeddays",
     "spotId": "spot-awaikeda-udatsu",
     "factType": "closedDays",
-    "value": "毎週水曜日、年末年始（12/28〜1/4）。",
+    "value": "毎週水曜日、年末年始（12/28〜1/4。2026年度は12/28〜1/6）。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/145/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。 2026-12-23 再調査: 2026年度の年末年始休館日を追記。"
   },
   {
     "id": "fact-awaikeda-udatsu-fee",
@@ -2137,11 +2137,11 @@
     "factType": "fee",
     "value": "大人320円、高校生・大学生210円、小中学生100円。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/145/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2150,11 +2150,11 @@
     "factType": "access",
     "value": "JR阿波池田駅から徒歩10分。駐車場は乗用車2〜3台（要相談）。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/145/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2163,11 +2163,11 @@
     "factType": "openingHours",
     "value": "9:00〜17:00（トイレは24時間）。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/75/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2176,11 +2176,11 @@
     "factType": "closedDays",
     "value": "3〜11月は無休。12〜2月は毎週火曜日（祝日の場合は翌日）。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/75/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2189,11 +2189,11 @@
     "factType": "fee",
     "value": "道の駅は無料。妖怪屋敷・石の博物館は有料（料金は専用サイト参照）。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/75/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2202,11 +2202,11 @@
     "factType": "access",
     "value": "JR大歩危駅から徒歩20分または車で5分。駐車場は乗用車52台・大型バス4台。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/75/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2215,11 +2215,11 @@
     "factType": "access",
     "value": "JR大歩危駅から徒歩約40分または車で約10分。駐車場は乗用車5台。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/82/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2228,11 +2228,11 @@
     "factType": "access",
     "value": "車で井川池田ICから約1時間40分。駐車場は乗用車6台。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/125/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2241,11 +2241,11 @@
     "factType": "fee",
     "value": "無料。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/148/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2254,11 +2254,11 @@
     "factType": "closedDays",
     "value": "無休。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/148/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2267,11 +2267,11 @@
     "factType": "access",
     "value": "車で井川池田ICから約1時間、JR阿波川口駅から約40分。駐車場は乗用車30台。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/148/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2280,11 +2280,11 @@
     "factType": "other",
     "value": "展望所駐車場の公衆トイレは火災のため使用できず、復旧は未定（2026年5月22日現在）。塩塚高原キャンプ場の公衆トイレは使用できる。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/148/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": true,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ。"
   },
   {
@@ -2293,11 +2293,11 @@
     "factType": "fee",
     "value": "無料。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/147/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2306,11 +2306,11 @@
     "factType": "closedDays",
     "value": "無休。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/147/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2319,11 +2319,11 @@
     "factType": "access",
     "value": "車で井川池田ICから約35分（乗用車50台、中型バス可）。阿波池田バスターミナルから市営バス漆川八幡行きで漆川八幡神社前下車、徒歩約1時間。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/147/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2332,11 +2332,11 @@
     "factType": "closedDays",
     "value": "毎週火曜日（祝日の場合は翌日）。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/121/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2345,11 +2345,11 @@
     "factType": "fee",
     "value": "無料。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/121/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2358,11 +2358,11 @@
     "factType": "access",
     "value": "JR阿波池田駅から四国交通井内馬場行きバスで30分、終点下車徒歩5分。駐車場は乗用車15台。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/121/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2371,11 +2371,11 @@
     "factType": "other",
     "value": "赤旗は現在、井川ふるさと交流センター資料館にレプリカを展示。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/121/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2384,11 +2384,11 @@
     "factType": "access",
     "value": "道の駅三野の駐車場（乗用車20台・大型バス3台）脇。JR江口駅から車で10分、井川池田ICから約30分。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/136/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2397,11 +2397,11 @@
     "factType": "openingHours",
     "value": "9:00〜16:00。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/25170/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2410,11 +2410,11 @@
     "factType": "access",
     "value": "JR阿波川口駅から車で約15分、井川池田ICから約30分。駐車場は神社から徒歩約5分。冬季や大雨時は積雪・倒木・落石の場合がある。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/25170/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2423,11 +2423,11 @@
     "factType": "openingHours",
     "value": "3〜11月 9:00〜17:00、12〜2月 9:00〜16:00。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/105/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2436,11 +2436,11 @@
     "factType": "closedDays",
     "value": "年中無休（臨時休業・時間変更の場合あり）。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/105/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2449,11 +2449,11 @@
     "factType": "fee",
     "value": "一般（中学生以上）500円、小学生300円。20名以上は1割引き。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/105/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2462,11 +2462,11 @@
     "factType": "access",
     "value": "JR大歩危駅から四国交通バスで平家屋敷前バス停下車すぐ。駐車場は乗用車45台・大型バス2台。",
     "sourceUrl": "https://miyoshi-tourism.jp/spot/105/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大歩危祖谷ナビ（三好市公式観光サイト）。"
   },
   {
@@ -2475,11 +2475,11 @@
     "factType": "access",
     "value": "熊野古道中辺路の滝尻王子から上り坂を歩いて約2時間半。",
     "sourceUrl": "https://www.tb-kumano.jp/en/places/takahara/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。田辺市熊野ツーリズムビューロー（英語）。"
   },
   {
@@ -2488,11 +2488,11 @@
     "factType": "access",
     "value": "最寄りのバス停は野中一方杉。紀伊田辺・白浜から本宮方面行きのバスが運行。継桜王子のすぐ下。",
     "sourceUrl": "https://www.tb-kumano.jp/en/places/nonaka/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。田辺市熊野ツーリズムビューロー（英語）。"
   },
   {
@@ -2501,11 +2501,11 @@
     "factType": "access",
     "value": "継桜王子の隣。最寄りのバス停は野中一方杉で、継桜王子まで徒歩25分。",
     "sourceUrl": "https://www.tb-kumano.jp/en/places/nonaka/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。田辺市熊野ツーリズムビューロー（英語）。"
   },
   {
@@ -2514,11 +2514,11 @@
     "factType": "access",
     "value": "JR紀伊田辺駅の南西、駅周辺の旧市街にある。",
     "sourceUrl": "https://www.tb-kumano.jp/en/places/tanabe/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。田辺市熊野ツーリズムビューロー（英語）。"
   },
   {
@@ -2527,11 +2527,11 @@
     "factType": "openingHours",
     "value": "公衆浴場 6:00〜22:00（最終入場21:30）、年中無休。貸切露天風呂（4つ）は8:00〜19:00。",
     "sourceUrl": "https://www.tb-kumano.jp/en/places/wataze/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。田辺市熊野ツーリズムビューロー（英語）。"
   },
   {
@@ -2540,11 +2540,11 @@
     "factType": "fee",
     "value": "公衆浴場 大人1,000円・子ども500円。貸切露天風呂 大人2,000円・子ども1,000円。",
     "sourceUrl": "https://www.tb-kumano.jp/en/places/wataze/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。田辺市熊野ツーリズムビューロー（英語）。"
   },
   {
@@ -2553,11 +2553,11 @@
     "factType": "access",
     "value": "熊野本宮大社から車ですぐ。田辺・新宮・五條から毎日バスが運行。",
     "sourceUrl": "https://www.tb-kumano.jp/en/places/wataze/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。田辺市熊野ツーリズムビューロー（英語）。"
   },
   {
@@ -2566,11 +2566,11 @@
     "factType": "other",
     "value": "わたらせ温泉の男性用公衆露天風呂5つのうち3つが、2024年7月1日から少なくとも2027年初めまで改修のため閉鎖。ホテルささゆりの浴場は対象外。",
     "sourceUrl": "https://www.tb-kumano.jp/en/places/wataze/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": true,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。田辺市熊野ツーリズムビューロー（英語）。"
   },
   {
@@ -2579,11 +2579,11 @@
     "factType": "access",
     "value": "高野山から約2時間、紀伊田辺から約1時間半（バス）。田辺〜高野山間のバスは4月1日〜11月30日の運行。",
     "sourceUrl": "https://www.tb-kumano.jp/en/places/ryujin/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。田辺市熊野ツーリズムビューロー（英語）。"
   },
   {
@@ -2592,11 +2592,11 @@
     "factType": "seasonalOperation",
     "value": "田辺〜龍神〜高野山を結ぶバスは4月1日〜11月30日のみ運行。",
     "sourceUrl": "https://www.tb-kumano.jp/en/places/ryujin/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。田辺市熊野ツーリズムビューロー（英語）。"
   },
   {
@@ -2605,11 +2605,11 @@
     "factType": "fee",
     "value": "拝観料 大人100円、中学生以下50円（団体割引あり）。",
     "sourceUrl": "https://www.naraijuku.com/shop/post-53/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。奈良井宿観光協会。"
   },
   {
@@ -2618,11 +2618,11 @@
     "factType": "openingHours",
     "value": "朝〜夕刻。",
     "sourceUrl": "https://www.naraijuku.com/shop/post-52/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。奈良井宿観光協会。"
   },
   {
@@ -2631,11 +2631,11 @@
     "factType": "openingHours",
     "value": "4〜10月 10:00〜17:00。3月と11月は16:00閉館。",
     "sourceUrl": "https://www.naraijuku.com/shop/post-60/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。奈良井宿観光協会。"
   },
   {
@@ -2644,11 +2644,11 @@
     "factType": "seasonalOperation",
     "value": "12〜2月は休館。",
     "sourceUrl": "https://www.naraijuku.com/shop/post-60/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。奈良井宿観光協会。"
   },
   {
@@ -2657,11 +2657,11 @@
     "factType": "closedDays",
     "value": "不定休。",
     "sourceUrl": "https://www.naraijuku.com/shop/post-60/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。奈良井宿観光協会。"
   },
   {
@@ -2670,12 +2670,12 @@
     "factType": "fee",
     "value": "入館料 大人400円、子ども200円（30名以上は1割引）。",
     "sourceUrl": "https://www.naraijuku.com/shop/post-60/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": true,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。奈良井宿観光協会。英語欄は大人300円と記載。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。奈良井宿観光協会。英語欄は大人300円と記載。 2026-12-23 再調査: 同じページの日本語欄は大人400円、英語欄は大人300円。日本語欄を採用し要再確認とする。"
   },
   {
     "id": "fact-nakamuratei-openinghours",
@@ -2683,11 +2683,11 @@
     "factType": "openingHours",
     "value": "4〜11月 9:00〜17:00、12〜3月 9:00〜16:00（入館は閉館30分前まで）。",
     "sourceUrl": "https://www.naraijuku.com/shop/post-51/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。奈良井宿観光協会。"
   },
   {
@@ -2696,11 +2696,11 @@
     "factType": "closedDays",
     "value": "4〜11月は無休。12〜3月は毎週月曜日と祝日の翌日（月曜が祝日の場合は翌日）。冬期に臨時休館することがある。",
     "sourceUrl": "https://www.naraijuku.com/shop/post-51/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。奈良井宿観光協会。"
   },
   {
@@ -2709,11 +2709,11 @@
     "factType": "fee",
     "value": "入館料 大人500円、高校生以下（18歳に達した後の最初の3月31日まで）無料。20名以上は1名400円。障がい者と介助者1名は免除。",
     "sourceUrl": "https://www.naraijuku.com/shop/post-51/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。奈良井宿観光協会。"
   },
   {
@@ -2722,11 +2722,11 @@
     "factType": "openingHours",
     "value": "10:00〜16:00（最終入館15:30）。",
     "sourceUrl": "https://www.naraijuku.com/shop/post-50-2/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。奈良井宿観光協会。"
   },
   {
@@ -2735,11 +2735,11 @@
     "factType": "closedDays",
     "value": "土日祝日を除く平日。",
     "sourceUrl": "https://www.naraijuku.com/shop/post-50-2/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。奈良井宿観光協会。"
   },
   {
@@ -2748,11 +2748,11 @@
     "factType": "seasonalOperation",
     "value": "4〜11月の土曜日・日曜日・祝日のみ開館。12〜3月は休館。",
     "sourceUrl": "https://www.naraijuku.com/shop/post-50-2/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。奈良井宿観光協会。"
   },
   {
@@ -2761,11 +2761,11 @@
     "factType": "fee",
     "value": "入館料 大人300円、中学生以下無料（20名以上は1名240円）。",
     "sourceUrl": "https://www.naraijuku.com/shop/post-50-2/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。奈良井宿観光協会。"
   },
   {
@@ -2774,11 +2774,11 @@
     "factType": "openingHours",
     "value": "9:00〜17:00。",
     "sourceUrl": "https://kiso-magome.com/spots/39",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。馬籠観光協会。"
   },
   {
@@ -2787,11 +2787,11 @@
     "factType": "closedDays",
     "value": "不定休。",
     "sourceUrl": "https://kiso-magome.com/spots/39",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。馬籠観光協会。"
   },
   {
@@ -2800,11 +2800,11 @@
     "factType": "fee",
     "value": "入館料 大人300円、学生100円。",
     "sourceUrl": "https://kiso-magome.com/spots/39",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。馬籠観光協会。"
   },
   {
@@ -2813,11 +2813,11 @@
     "factType": "openingHours",
     "value": "8:00〜17:00（12〜3月は8:30〜16:30）。",
     "sourceUrl": "https://kiso-magome.com/spots/43",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。馬籠観光協会。"
   },
   {
@@ -2826,11 +2826,11 @@
     "factType": "closedDays",
     "value": "不定休。",
     "sourceUrl": "https://kiso-magome.com/spots/43",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。馬籠観光協会。"
   },
   {
@@ -2839,38 +2839,38 @@
     "factType": "fee",
     "value": "入館料 大人300円、学生100円。",
     "sourceUrl": "https://kiso-magome.com/spots/43",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。馬籠観光協会。"
   },
   {
     "id": "fact-seigantoji-sanjunoto-openinghours",
     "spotId": "spot-seigantoji-sanjunoto",
     "factType": "openingHours",
-    "value": "8:30〜16:00。",
-    "sourceUrl": "https://nachikan.jp/spot/2484/",
-    "checkedAt": null,
+    "value": "9:00〜15:40（天候等により変更の場合あり）。",
+    "sourceUrl": "https://seigantoji.or.jp/services/",
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。那智勝浦観光サイト。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。那智勝浦観光サイト。 2026-12-23 再調査: 那智勝浦観光サイトは8:30〜16:00。寺院公式の記載を優先。"
   },
   {
     "id": "fact-seigantoji-sanjunoto-fee",
     "spotId": "spot-seigantoji-sanjunoto",
     "factType": "fee",
-    "value": "大人300円、子ども200円。障がい者手帳の提示で本人無料。",
-    "sourceUrl": "https://nachikan.jp/spot/2484/",
-    "checkedAt": null,
+    "value": "大人500円、小・中学生300円（30名以上は大人400円、小・中学生240円）。障がい者手帳の提示で本人無料。",
+    "sourceUrl": "https://seigantoji.or.jp/services/",
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。那智勝浦観光サイト。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。那智勝浦観光サイト。 2026-12-23 再調査: 旧登録値（大人300円・子ども200円）を修正。手帳による割引は那智勝浦観光サイトの記載。"
   },
   {
     "id": "fact-seigantoji-sanjunoto-access",
@@ -2878,11 +2878,11 @@
     "factType": "access",
     "value": "那智山青岸渡寺本堂から徒歩10分。",
     "sourceUrl": "https://nachikan.jp/spot/2484/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。那智勝浦観光サイト。"
   },
   {
@@ -2891,11 +2891,11 @@
     "factType": "access",
     "value": "潮位が約30cm前後まで下がると歩いて渡れる場合がある。潮位が30cm前後でも、風・波・雨・海況により渡れない場合がある。訪問前に干潮時刻と潮位を確認する。",
     "sourceUrl": "https://nachikan.jp/spot/9585/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。那智勝浦観光サイト。"
   },
   {
@@ -2904,11 +2904,11 @@
     "factType": "other",
     "value": "本尊の赤不動は毎年4月28日に開帳。",
     "sourceUrl": "https://www.koya.org/pray/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。参りませう高野山へ（高野町観光協会）。"
   },
   {
@@ -2917,11 +2917,11 @@
     "factType": "openingHours",
     "value": "9:00〜17:00。",
     "sourceUrl": "https://www.city.shingu.lg.jp/info/1020",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。新宮市公式サイト。"
   },
   {
@@ -2930,11 +2930,11 @@
     "factType": "closedDays",
     "value": "月曜日（祝日の場合は開館し翌日休館）、祝日の翌日、年末年始（12/29〜1/3）。",
     "sourceUrl": "https://www.city.shingu.lg.jp/info/1020",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。新宮市公式サイト。"
   },
   {
@@ -2943,11 +2943,11 @@
     "factType": "fee",
     "value": "大人220円、小中学生110円（10名以上の団体は大人170円、小中学生80円）。",
     "sourceUrl": "https://www.city.shingu.lg.jp/info/1020",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。新宮市公式サイト。"
   },
   {
@@ -2956,11 +2956,11 @@
     "factType": "access",
     "value": "JR新宮駅から徒歩5分。駐車場2台。",
     "sourceUrl": "https://www.city.shingu.lg.jp/info/1020",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。新宮市公式サイト。"
   },
   {
@@ -2969,11 +2969,11 @@
     "factType": "openingHours",
     "value": "見学 9:00〜17:00。",
     "sourceUrl": "https://www.city.shingu.lg.jp/info/964",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。新宮市公式サイト。"
   },
   {
@@ -2982,11 +2982,11 @@
     "factType": "closedDays",
     "value": "毎週月曜日（祝日の場合は翌平日）、年末年始（12/29〜1/3）。",
     "sourceUrl": "https://www.city.shingu.lg.jp/info/964",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。新宮市公式サイト。"
   },
   {
@@ -2995,11 +2995,11 @@
     "factType": "fee",
     "value": "見学無料。",
     "sourceUrl": "https://www.city.shingu.lg.jp/info/964",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。新宮市公式サイト。"
   },
   {
@@ -3008,11 +3008,11 @@
     "factType": "access",
     "value": "旧西村家住宅の北東側、道を挟んだ向かい。駐車場は限りがあるため公共交通機関の利用を推奨。",
     "sourceUrl": "https://www.city.shingu.lg.jp/info/964",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。新宮市公式サイト。"
   },
   {
@@ -3021,11 +3021,11 @@
     "factType": "openingHours",
     "value": "9:00〜17:00。",
     "sourceUrl": "https://www.city.shingu.lg.jp/info/918",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。新宮市公式サイト。"
   },
   {
@@ -3034,11 +3034,11 @@
     "factType": "closedDays",
     "value": "月曜日（祝日の場合は翌日）、祝日の翌日、年末年始（12/28〜1/3）。",
     "sourceUrl": "https://www.city.shingu.lg.jp/info/918",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。新宮市公式サイト。"
   },
   {
@@ -3047,11 +3047,11 @@
     "factType": "fee",
     "value": "大人220円、小中学生110円（10名以上の団体は大人170円、小中学生80円）。",
     "sourceUrl": "https://www.city.shingu.lg.jp/info/918",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。新宮市公式サイト。"
   },
   {
@@ -3060,11 +3060,11 @@
     "factType": "openingHours",
     "value": "9:00〜17:00。",
     "sourceUrl": "https://shirakawa-go.gr.jp/active/13/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。白川郷観光協会。"
   },
   {
@@ -3073,11 +3073,11 @@
     "factType": "closedDays",
     "value": "不定休。",
     "sourceUrl": "https://shirakawa-go.gr.jp/active/13/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。白川郷観光協会。"
   },
   {
@@ -3086,11 +3086,11 @@
     "factType": "fee",
     "value": "大人（中学生以上）400円、小学生200円。団体不可。",
     "sourceUrl": "https://shirakawa-go.gr.jp/active/13/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。白川郷観光協会。"
   },
   {
@@ -3099,11 +3099,11 @@
     "factType": "access",
     "value": "白川郷バスターミナルから徒歩約4分。",
     "sourceUrl": "https://shirakawa-go.gr.jp/active/13/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。白川郷観光協会。"
   },
   {
@@ -3112,11 +3112,11 @@
     "factType": "openingHours",
     "value": "10:00〜16:00。",
     "sourceUrl": "https://shirakawa-go.gr.jp/active/4/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。白川郷観光協会。"
   },
   {
@@ -3125,11 +3125,11 @@
     "factType": "closedDays",
     "value": "毎週水曜日（祝日の場合は営業）。",
     "sourceUrl": "https://shirakawa-go.gr.jp/active/4/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。白川郷観光協会。"
   },
   {
@@ -3138,11 +3138,11 @@
     "factType": "fee",
     "value": "大人400円、小学生200円（20名以上は大人300円、小学生150円）。",
     "sourceUrl": "https://shirakawa-go.gr.jp/active/4/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。白川郷観光協会。"
   },
   {
@@ -3151,11 +3151,11 @@
     "factType": "access",
     "value": "白川郷バスターミナルから徒歩約7分。",
     "sourceUrl": "https://shirakawa-go.gr.jp/active/4/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。白川郷観光協会。"
   },
   {
@@ -3164,11 +3164,11 @@
     "factType": "openingHours",
     "value": "9:00〜16:00（当分の間）。",
     "sourceUrl": "https://shirakawa-go.gr.jp/active/5/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。白川郷観光協会。"
   },
   {
@@ -3177,11 +3177,11 @@
     "factType": "closedDays",
     "value": "不定休。",
     "sourceUrl": "https://shirakawa-go.gr.jp/active/5/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。白川郷観光協会。"
   },
   {
@@ -3190,11 +3190,11 @@
     "factType": "fee",
     "value": "大人400円、小人200円（20名以上は大人350円、小人150円）。",
     "sourceUrl": "https://shirakawa-go.gr.jp/active/5/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。白川郷観光協会。"
   },
   {
@@ -3203,11 +3203,11 @@
     "factType": "access",
     "value": "白川郷バスターミナルから徒歩約8分。",
     "sourceUrl": "https://shirakawa-go.gr.jp/active/5/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。白川郷観光協会。"
   },
   {
@@ -3216,11 +3216,11 @@
     "factType": "openingHours",
     "value": "4〜11月 8:30〜17:00、12〜3月 9:00〜16:00。",
     "sourceUrl": "https://shirakawa-go.gr.jp/active/12/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。白川郷観光協会。"
   },
   {
@@ -3229,11 +3229,11 @@
     "factType": "closedDays",
     "value": "不定休。",
     "sourceUrl": "https://shirakawa-go.gr.jp/active/12/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。白川郷観光協会。"
   },
   {
@@ -3242,11 +3242,11 @@
     "factType": "fee",
     "value": "大人400円、小中学生200円（25名以上は2割引）。",
     "sourceUrl": "https://shirakawa-go.gr.jp/active/12/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。白川郷観光協会。"
   },
   {
@@ -3255,11 +3255,11 @@
     "factType": "access",
     "value": "白川郷バスターミナルから徒歩約10分。",
     "sourceUrl": "https://shirakawa-go.gr.jp/active/12/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。白川郷観光協会。"
   },
   {
@@ -3268,11 +3268,11 @@
     "factType": "openingHours",
     "value": "3〜11月 8:40〜17:00、12〜2月 9:00〜16:00。",
     "sourceUrl": "https://shirakawa-go.gr.jp/active/7/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。白川郷観光協会。"
   },
   {
@@ -3281,11 +3281,11 @@
     "factType": "closedDays",
     "value": "4〜11月は無休。12〜3月は木曜日（祝日の場合は前日）。",
     "sourceUrl": "https://shirakawa-go.gr.jp/active/7/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。白川郷観光協会。"
   },
   {
@@ -3294,11 +3294,11 @@
     "factType": "fee",
     "value": "大人800円、小・中・高校生400円（25名以上は大人700円、100名以上は大人600円）。",
     "sourceUrl": "https://shirakawa-go.gr.jp/active/7/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。白川郷観光協会。"
   },
   {
@@ -3307,11 +3307,11 @@
     "factType": "access",
     "value": "白川郷バスターミナルから徒歩約12分。",
     "sourceUrl": "https://shirakawa-go.gr.jp/active/7/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。白川郷観光協会。"
   },
   {
@@ -3320,11 +3320,11 @@
     "factType": "openingHours",
     "value": "4〜11月 9:00〜16:00、12〜3月 10:00〜16:00。",
     "sourceUrl": "https://shirakawa-go.gr.jp/active/6/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。白川郷観光協会。"
   },
   {
@@ -3333,11 +3333,11 @@
     "factType": "closedDays",
     "value": "水曜日（祝日の場合は前日）。",
     "sourceUrl": "https://shirakawa-go.gr.jp/active/6/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。白川郷観光協会。"
   },
   {
@@ -3346,11 +3346,11 @@
     "factType": "fee",
     "value": "大人300円、小人150円（25名以上は大人240円、小人120円）。",
     "sourceUrl": "https://shirakawa-go.gr.jp/active/6/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。白川郷観光協会。"
   },
   {
@@ -3359,11 +3359,11 @@
     "factType": "access",
     "value": "牧バス停から徒歩約10分。",
     "sourceUrl": "https://shirakawa-go.gr.jp/active/6/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。白川郷観光協会。"
   },
   {
@@ -3371,143 +3371,143 @@
     "spotId": "spot-ainokura",
     "factType": "openingHours",
     "value": "8:30〜17:00。",
-    "sourceUrl": "https://gokayama-info.jp/sightseeingspots/gokayama05.php",
-    "checkedAt": null,
+    "sourceUrl": "https://www.tabi-nanto.jp/archives/4517",
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。五箇山彩歳。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。五箇山彩歳。 2026-12-23 再調査: 旧出典ページは404。五箇山NANTO観光機構のページで確認。"
   },
   {
     "id": "fact-ainokura-closeddays",
     "spotId": "spot-ainokura",
     "factType": "closedDays",
     "value": "無休。",
-    "sourceUrl": "https://gokayama-info.jp/sightseeingspots/gokayama05.php",
-    "checkedAt": null,
+    "sourceUrl": "https://www.tabi-nanto.jp/archives/4517",
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。五箇山彩歳。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。五箇山彩歳。 2026-12-23 再調査: 旧出典ページは404。五箇山NANTO観光機構のページで確認。"
   },
   {
     "id": "fact-ainokura-fee",
     "spotId": "spot-ainokura",
     "factType": "fee",
-    "value": "駐車料金（保存協力金）普通車・軽自動車1,000円、二輪車300円、中型以下バス3,000円、大型バス5,000円。",
-    "sourceUrl": "https://gokayama-info.jp/sightseeingspots/gokayama05.php",
-    "checkedAt": null,
+    "value": "駐車料金：普通車・軽自動車1,000円、二輪車300円、中型以下バス3,000円、大型バス5,000円。",
+    "sourceUrl": "https://www.tabi-nanto.jp/archives/4517",
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。五箇山彩歳。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。五箇山彩歳。 2026-12-23 再調査: 旧出典ページは404。五箇山NANTO観光機構のページで確認。"
   },
   {
     "id": "fact-ainokura-access",
     "spotId": "spot-ainokura",
     "factType": "access",
-    "value": "相倉口バス停下車、徒歩5分。駐車場は相倉口バス停脇の道路から約400m。",
-    "sourceUrl": "https://gokayama-info.jp/sightseeingspots/gokayama05.php",
-    "checkedAt": null,
+    "value": "JR城端駅から世界遺産バスで25分「相倉口」下車、徒歩5分。車は東海北陸自動車道 五箇山ICから約20分。",
+    "sourceUrl": "https://www.tabi-nanto.jp/archives/4517",
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。五箇山彩歳。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。五箇山彩歳。 2026-12-23 再調査: 旧出典ページは404。五箇山NANTO観光機構のページで確認。"
   },
   {
     "id": "fact-suganuma-openinghours",
     "spotId": "spot-suganuma",
     "factType": "openingHours",
     "value": "4〜11月 8:00〜17:00、12〜3月 9:00〜17:00（駐車場入場は16:00まで）。",
-    "sourceUrl": "https://gokayama-info.jp/sightseeingspots/gokayama02.php",
-    "checkedAt": null,
+    "sourceUrl": "https://www.tabi-nanto.jp/archives/4497",
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。五箇山彩歳。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。五箇山彩歳。 2026-12-23 再調査: 旧出典ページは404。五箇山NANTO観光機構のページで確認。"
   },
   {
     "id": "fact-suganuma-closeddays",
     "spotId": "spot-suganuma",
     "factType": "closedDays",
-    "value": "12月31日〜1月1日。",
-    "sourceUrl": "https://gokayama-info.jp/sightseeingspots/gokayama02.php",
-    "checkedAt": null,
+    "value": "年末年始。",
+    "sourceUrl": "https://www.tabi-nanto.jp/archives/4497",
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。五箇山彩歳。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。五箇山彩歳。 2026-12-23 再調査: 旧出典ページは404。五箇山NANTO観光機構のページで確認。"
   },
   {
     "id": "fact-suganuma-fee",
     "spotId": "spot-suganuma",
     "factType": "fee",
     "value": "駐車料金（保存協力金）普通車・軽自動車1,000円、二輪車300円、中型以下バス3,000円、大型バス5,000円。",
-    "sourceUrl": "https://gokayama-info.jp/sightseeingspots/gokayama02.php",
-    "checkedAt": null,
+    "sourceUrl": "https://suganuma.info/access",
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。五箇山彩歳。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。五箇山彩歳。 2026-12-23 再調査: 旧出典ページは404。菅沼集落の公式サイトで確認。"
   },
   {
     "id": "fact-suganuma-access",
     "spotId": "spot-suganuma",
     "factType": "access",
-    "value": "菅沼バス停下車、徒歩1分。駐車場から集落へは徒歩7分、またはエレベーター利用で徒歩5分。",
-    "sourceUrl": "https://gokayama-info.jp/sightseeingspots/gokayama02.php",
-    "checkedAt": null,
+    "value": "JR城端駅から五箇山行きバスで約40分、またはJR高岡駅前から世界遺産バスで約1時間15分、菅沼バス停下車。車は東海北陸自動車道 五箇山ICから約2分で菅沼展望広場駐車場。",
+    "sourceUrl": "https://suganuma.info/access",
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。五箇山彩歳。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。五箇山彩歳。 2026-12-23 再調査: 旧出典ページは404。菅沼集落の公式サイトで確認。"
   },
   {
     "id": "fact-gyotokuji-fee",
     "spotId": "spot-gyotokuji",
     "factType": "fee",
     "value": "遺徳館 大人300円、小中学生100円（30名以上は2割引）。",
-    "sourceUrl": "https://gokayama-info.jp/sightseeingspots/gokayama01.php",
-    "checkedAt": null,
+    "sourceUrl": "https://www.tabi-nanto.jp/archives/4423",
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。五箇山彩歳。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。五箇山彩歳。 2026-12-23 再調査: 旧出典ページは404。五箇山NANTO観光機構のページで確認。"
   },
   {
     "id": "fact-gyotokuji-reservation",
     "spotId": "spot-gyotokuji",
     "factType": "reservation",
     "value": "参詣や遺徳館の見学は要予約。",
-    "sourceUrl": "https://gokayama-info.jp/sightseeingspots/gokayama01.php",
-    "checkedAt": null,
+    "sourceUrl": "https://www.tabi-nanto.jp/archives/4423",
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。五箇山彩歳。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。五箇山彩歳。 2026-12-23 再調査: 旧出典ページは404。五箇山NANTO観光機構のページで確認。"
   },
   {
     "id": "fact-gyotokuji-seasonaloperation",
     "spotId": "spot-gyotokuji",
     "factType": "seasonalOperation",
     "value": "12〜3月は休館。",
-    "sourceUrl": "https://gokayama-info.jp/sightseeingspots/gokayama01.php",
-    "checkedAt": null,
+    "sourceUrl": "https://www.tabi-nanto.jp/archives/4423",
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。五箇山彩歳。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。五箇山彩歳。 2026-12-23 再調査: 旧出典ページは404。五箇山NANTO観光機構のページで確認。"
   },
   {
     "id": "fact-hakusangu-fee",
@@ -3541,11 +3541,11 @@
     "factType": "openingHours",
     "value": "通年 8:00〜17:00（冬は随神門〜五重塔・山頂を除雪）。",
     "sourceUrl": "https://hagurokanko.jp/facility/dewasannzan/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。羽黒町観光協会。"
   },
   {
@@ -3554,11 +3554,11 @@
     "factType": "fee",
     "value": "三神合祭殿の昇殿参拝（山伏案内・団体祈祷含む）は20名まで16,000円、21名から1名ごとに800円加算。羽黒山自動車道の通行料は普通車400円。",
     "sourceUrl": "https://hagurokanko.jp/facility/dewasannzan/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。羽黒町観光協会。"
   },
   {
@@ -3567,11 +3567,11 @@
     "factType": "access",
     "value": "随神門から山頂まで1.7km、徒歩約1時間。",
     "sourceUrl": "https://hagurokanko.jp/facility/ishidan/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。羽黒町観光協会。"
   },
   {
@@ -3580,11 +3580,11 @@
     "factType": "openingHours",
     "value": "9:00〜15:00。",
     "sourceUrl": "https://hagurokanko.jp/facility/ninosakachaya/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。羽黒町観光協会。"
   },
   {
@@ -3593,11 +3593,11 @@
     "factType": "closedDays",
     "value": "不定休。",
     "sourceUrl": "https://hagurokanko.jp/facility/ninosakachaya/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。羽黒町観光協会。"
   },
   {
@@ -3606,11 +3606,11 @@
     "factType": "seasonalOperation",
     "value": "冬期（11月上旬〜4月下旬）は休業。",
     "sourceUrl": "https://hagurokanko.jp/facility/ninosakachaya/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。羽黒町観光協会。"
   },
   {
@@ -3619,11 +3619,11 @@
     "factType": "openingHours",
     "value": "10:00〜16:30（入館は16:00まで）。",
     "sourceUrl": "https://hagurokanko.jp/facility/dewasanzanrekishihakubutsukan/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。羽黒町観光協会。"
   },
   {
@@ -3632,11 +3632,11 @@
     "factType": "seasonalOperation",
     "value": "開館は4月下旬〜11月下旬。",
     "sourceUrl": "https://hagurokanko.jp/facility/dewasanzanrekishihakubutsukan/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": true,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。羽黒町観光協会。掲載ページの開館期間は令和5年度の日付で記載。"
   },
   {
@@ -3645,11 +3645,11 @@
     "factType": "closedDays",
     "value": "木曜日（7・8月は無休）。",
     "sourceUrl": "https://hagurokanko.jp/facility/dewasanzanrekishihakubutsukan/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": true,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。羽黒町観光協会。掲載ページの開館期間は令和5年度の日付で記載。"
   },
   {
@@ -3658,11 +3658,11 @@
     "factType": "fee",
     "value": "大人500円、高校生300円、中学生以下無料。",
     "sourceUrl": "https://hagurokanko.jp/facility/dewasanzanrekishihakubutsukan/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。羽黒町観光協会。"
   },
   {
@@ -3671,11 +3671,11 @@
     "factType": "access",
     "value": "鶴岡駅前2番乗り場から路線バス「羽黒山頂」「月山八合目」行きで約1時間、羽黒山頂から徒歩5分。駐車場あり。",
     "sourceUrl": "https://hagurokanko.jp/facility/dewasanzanrekishihakubutsukan/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。羽黒町観光協会。"
   },
   {
@@ -3684,11 +3684,11 @@
     "factType": "seasonalOperation",
     "value": "開山期間は7月1日〜9月中旬。",
     "sourceUrl": "https://hagurokanko.jp/facility/gassanhonguu/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。羽黒町観光協会。"
   },
   {
@@ -3697,11 +3697,11 @@
     "factType": "openingHours",
     "value": "参拝 7:00〜16:00。",
     "sourceUrl": "https://hagurokanko.jp/facility/gassanhonguu/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。羽黒町観光協会。"
   },
   {
@@ -3710,11 +3710,11 @@
     "factType": "fee",
     "value": "御祓料 1名500円（参拝には御祓いが必要）。",
     "sourceUrl": "https://hagurokanko.jp/facility/gassanhonguu/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。羽黒町観光協会。"
   },
   {
@@ -3723,11 +3723,11 @@
     "factType": "access",
     "value": "月山八合目（御田原）から徒歩約2時間30分。八合目・九合目・山頂に山小屋あり（宿泊は要予約）。",
     "sourceUrl": "https://hagurokanko.jp/facility/gassanhonguu/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。羽黒町観光協会。"
   },
   {
@@ -3736,11 +3736,11 @@
     "factType": "seasonalOperation",
     "value": "7月1日〜10月上旬（月山6合目ゲートは10月下旬に閉鎖）。",
     "sourceUrl": "https://hagurokanko.jp/facility/gassanmidagaharashitsugen/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。羽黒町観光協会。"
   },
   {
@@ -3749,11 +3749,11 @@
     "factType": "openingHours",
     "value": "10:00〜17:00（最終入館16:00）。",
     "sourceUrl": "https://benesse-artsite.jp/art/chichu.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -3762,11 +3762,11 @@
     "factType": "closedDays",
     "value": "月曜日（祝日・休日の場合は開館し翌日休館）。",
     "sourceUrl": "https://benesse-artsite.jp/art/chichu.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -3775,11 +3775,11 @@
     "factType": "fee",
     "value": "平日 オンライン2,500円／窓口2,800円、土日祝 オンライン2,700円／窓口3,000円。15歳以下無料。",
     "sourceUrl": "https://benesse-artsite.jp/art/chichu.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -3788,11 +3788,11 @@
     "factType": "reservation",
     "value": "日時指定の予約制。オンラインチケット完売時は当日の窓口販売もない。",
     "sourceUrl": "https://benesse-artsite.jp/art/chichu.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -3801,11 +3801,11 @@
     "factType": "openingHours",
     "value": "10:00〜17:00（最終入館16:30）。",
     "sourceUrl": "https://benesse-artsite.jp/art/lee-ufan.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -3814,11 +3814,11 @@
     "factType": "closedDays",
     "value": "月曜日（祝日・休日の場合は開館し翌日休館）。",
     "sourceUrl": "https://benesse-artsite.jp/art/lee-ufan.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -3827,11 +3827,11 @@
     "factType": "fee",
     "value": "オンライン1,200円／窓口1,400円。15歳以下無料。",
     "sourceUrl": "https://benesse-artsite.jp/art/lee-ufan.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -3840,11 +3840,11 @@
     "factType": "openingHours",
     "value": "8:00〜21:00（最終入館20:00）。ヴァレーギャラリーは9:30〜16:00（最終入館15:30）。",
     "sourceUrl": "https://benesse-artsite.jp/art/benessehouse-museum.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -3853,11 +3853,11 @@
     "factType": "closedDays",
     "value": "年中無休。",
     "sourceUrl": "https://benesse-artsite.jp/art/benessehouse-museum.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -3866,11 +3866,11 @@
     "factType": "fee",
     "value": "オンライン1,300円／窓口1,500円。15歳以下とベネッセハウス宿泊者は無料。",
     "sourceUrl": "https://benesse-artsite.jp/art/benessehouse-museum.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -3879,11 +3879,11 @@
     "factType": "openingHours",
     "value": "角屋・石橋・はいしゃ 10:00〜12:00／13:00〜16:30、護王神社・碁会所 10:00〜13:00／14:00〜16:30、南寺 10:00〜16:30（最終受付16:05）、きんざは季節により異なる。",
     "sourceUrl": "https://benesse-artsite.jp/art/arthouse.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -3892,11 +3892,11 @@
     "factType": "closedDays",
     "value": "月曜日（祝日・休日の場合は開館し翌日休館）。",
     "sourceUrl": "https://benesse-artsite.jp/art/arthouse.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -3905,11 +3905,11 @@
     "factType": "fee",
     "value": "共通チケット（南寺・きんざを除く5軒）オンライン1,200円／窓口1,400円。ワンサイトチケット・南寺・きんざは各オンライン600円／窓口700円。15歳以下無料。",
     "sourceUrl": "https://benesse-artsite.jp/art/arthouse.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -3918,11 +3918,11 @@
     "factType": "reservation",
     "value": "南寺・きんざは日時指定の予約制（予約推奨）。",
     "sourceUrl": "https://benesse-artsite.jp/art/arthouse.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -3931,12 +3931,12 @@
     "factType": "other",
     "value": "「はいしゃ」は2027年1月12日〜2月22日休館。",
     "sourceUrl": "https://benesse-artsite.jp/art/arthouse.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": "2027-02-22",
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。ベネッセアートサイト直島。 2026-12-23 再調査: 休館期間の終わりを有効期限に設定。"
   },
   {
     "id": "fact-andomuseum-openinghours",
@@ -3944,11 +3944,11 @@
     "factType": "openingHours",
     "value": "10:00〜13:00／14:00〜16:30（最終入館16:00）。",
     "sourceUrl": "https://benesse-artsite.jp/art/ando-museum.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -3957,11 +3957,11 @@
     "factType": "closedDays",
     "value": "月曜日（祝日・休日の場合は開館し翌日休館）。",
     "sourceUrl": "https://benesse-artsite.jp/art/ando-museum.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -3970,11 +3970,11 @@
     "factType": "fee",
     "value": "オンライン600円／窓口700円。15歳以下無料。",
     "sourceUrl": "https://benesse-artsite.jp/art/ando-museum.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -3983,11 +3983,11 @@
     "factType": "openingHours",
     "value": "13:00〜21:00（最終受付20:30）。",
     "sourceUrl": "https://benesse-artsite.jp/art/naoshimasento.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -3996,11 +3996,11 @@
     "factType": "closedDays",
     "value": "月曜日（祝日・休日の場合は開館し翌日休館）。メンテナンス期間は臨時休館。",
     "sourceUrl": "https://benesse-artsite.jp/art/naoshimasento.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -4009,11 +4009,11 @@
     "factType": "fee",
     "value": "660円、15歳以下310円（3歳未満無料）。直島島民は320円。",
     "sourceUrl": "https://benesse-artsite.jp/art/naoshimasento.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -4022,11 +4022,11 @@
     "factType": "openingHours",
     "value": "10:00〜16:30（最終入館16:00）。",
     "sourceUrl": "https://benesse-artsite.jp/art/nnmoa.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -4035,11 +4035,11 @@
     "factType": "closedDays",
     "value": "月曜日（祝日・休日の場合は開館し翌日休館）。",
     "sourceUrl": "https://benesse-artsite.jp/art/nnmoa.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -4048,11 +4048,11 @@
     "factType": "fee",
     "value": "オンライン1,500円／窓口1,700円。15歳以下無料。",
     "sourceUrl": "https://benesse-artsite.jp/art/nnmoa.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -4061,11 +4061,11 @@
     "factType": "openingHours",
     "value": "3月1日〜9月30日 10:00〜17:00（最終入館16:30）、10月1日〜2月末日 10:00〜16:00（最終入館15:30）。",
     "sourceUrl": "https://benesse-artsite.jp/art/teshima-artmuseum.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -4074,11 +4074,11 @@
     "factType": "closedDays",
     "value": "3月1日〜11月30日は火曜日、12月1日〜2月末日は火〜木曜日（祝日・休日の場合は開館し翌日休館）。",
     "sourceUrl": "https://benesse-artsite.jp/art/teshima-artmuseum.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -4087,11 +4087,11 @@
     "factType": "fee",
     "value": "オンライン1,800円／窓口2,000円。15歳以下無料。",
     "sourceUrl": "https://benesse-artsite.jp/art/teshima-artmuseum.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -4100,11 +4100,11 @@
     "factType": "reservation",
     "value": "日時指定の予約制。オンラインチケット完売時は当日の窓口販売もない。",
     "sourceUrl": "https://benesse-artsite.jp/art/teshima-artmuseum.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -4113,11 +4113,11 @@
     "factType": "openingHours",
     "value": "3月1日〜9月30日 10:00〜17:00（最終入館16:30）、10月1日〜2月末日 10:00〜16:00（最終入館15:30）。",
     "sourceUrl": "https://benesse-artsite.jp/art/boltanski.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -4126,11 +4126,11 @@
     "factType": "closedDays",
     "value": "3月1日〜11月30日は火曜日、12月1日〜2月末日は火〜木曜日（祝日・休日の場合は開館し翌日休館）。",
     "sourceUrl": "https://benesse-artsite.jp/art/boltanski.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -4139,11 +4139,11 @@
     "factType": "fee",
     "value": "オンライン600円／窓口700円。15歳以下無料。心臓音の登録料（採録）1,570円。",
     "sourceUrl": "https://benesse-artsite.jp/art/boltanski.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -4152,11 +4152,11 @@
     "factType": "openingHours",
     "value": "3月1日〜9月30日 10:00〜17:00（最終入館16:30）、10月1日〜2月末日 10:00〜16:00（最終入館15:30）。",
     "sourceUrl": "https://benesse-artsite.jp/art/teshima-yokoohouse.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -4165,11 +4165,11 @@
     "factType": "closedDays",
     "value": "3月1日〜11月30日は火曜日、12月1日〜2月末日は火〜木曜日（祝日・休日の場合は開館し翌日休館）。",
     "sourceUrl": "https://benesse-artsite.jp/art/teshima-yokoohouse.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -4178,11 +4178,11 @@
     "factType": "fee",
     "value": "オンライン600円／窓口700円。15歳以下無料。",
     "sourceUrl": "https://benesse-artsite.jp/art/teshima-yokoohouse.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。ベネッセアートサイト直島。"
   },
   {
@@ -4191,11 +4191,11 @@
     "factType": "fee",
     "value": "【森林環境整備推進協力金】高校生以上800円、団体20名以上600円。",
     "sourceUrl": "https://yakukan.jp/spot/6985.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4204,11 +4204,11 @@
     "factType": "openingHours",
     "value": "いつでも入林可（管理棟は8:30〜16:30）。大雨等の警報発令中は入れない。",
     "sourceUrl": "https://yakukan.jp/spot/6985.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4217,11 +4217,11 @@
     "factType": "closedDays",
     "value": "年中無休（冬期は雪のため通行止めあり）。",
     "sourceUrl": "https://yakukan.jp/spot/6985.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4230,11 +4230,11 @@
     "factType": "fee",
     "value": "【森林環境整備推進協力金】高校生以上800円、団体20名以上600円。",
     "sourceUrl": "https://yakukan.jp/spot/6986.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4243,11 +4243,11 @@
     "factType": "openingHours",
     "value": "いつでも入林可（管理棟は8:30〜16:30）。大雨等の警報発令中は入れず、降水量が多い場合はコース制限あり。",
     "sourceUrl": "https://yakukan.jp/spot/6986.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4256,11 +4256,11 @@
     "factType": "closedDays",
     "value": "年中無休（冬期は雪のため通行止めあり）。",
     "sourceUrl": "https://yakukan.jp/spot/6986.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4269,11 +4269,11 @@
     "factType": "access",
     "value": "屋久島空港から車で約1時間。バス停「ヤクスギランド」下車すぐ。ヤクスギランド行きのバスは1日往復2本のみ。",
     "sourceUrl": "https://yakukan.jp/spot/6986.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4282,11 +4282,11 @@
     "factType": "access",
     "value": "荒川登山口から徒歩4〜5時間（片道）。",
     "sourceUrl": "https://yakukan.jp/spot/7006.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4295,11 +4295,11 @@
     "factType": "seasonalOperation",
     "value": "3月〜11月は荒川登山口へのマイカー規制を実施。屋久杉自然館から荒川登山口へのバスを利用。",
     "sourceUrl": "https://yakukan.jp/spot/7006.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4308,11 +4308,11 @@
     "factType": "fee",
     "value": "【山岳部環境保全協力金】日帰り入山1,000円、山中泊2,000円。",
     "sourceUrl": "https://yakukan.jp/spot/7006.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4321,11 +4321,11 @@
     "factType": "access",
     "value": "荒川登山口から縄文杉登山道を徒歩約3時間。",
     "sourceUrl": "https://yakukan.jp/spot/7007.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4334,11 +4334,11 @@
     "factType": "fee",
     "value": "無料。",
     "sourceUrl": "https://yakukan.jp/spot/6931.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4347,25 +4347,25 @@
     "factType": "access",
     "value": "屋久島空港から車で約1時間。バス停「紀元杉」から徒歩1分。駐車場5台。",
     "sourceUrl": "https://yakukan.jp/spot/6931.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
     "id": "fact-miyanouradake-access",
     "spotId": "spot-miyanouradake",
     "factType": "access",
-    "value": "淀川登山口から入山（屋久島空港から車で約70分、バス停「紀元杉」から徒歩30分）、または荒川登山口から入山。淀川登山口から日帰り約8〜9時間。",
+    "value": "淀川登山口から入山（屋久島空港から車で約70分、バス停「紀元杉」から徒歩30分）、または荒川登山口から入山。淀川登山口から日帰り約8〜9時間（同じページのコース情報では10〜11時間）。",
     "sourceUrl": "https://yakukan.jp/spot/9650.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。屋久島観光協会。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。屋久島観光協会。 2026-12-23 再調査: 所要時間が2通り掲載されているため併記。"
   },
   {
     "id": "fact-ookonotaki-access",
@@ -4373,11 +4373,11 @@
     "factType": "access",
     "value": "バス停「大川の滝」下車徒歩5分。駐車場は普通車5台。",
     "sourceUrl": "https://yakukan.jp/spot/6999.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4386,11 +4386,11 @@
     "factType": "access",
     "value": "バス停「原入口」から徒歩50分。駐車場はバス3台、普通車10台。",
     "sourceUrl": "https://yakukan.jp/spot/7001.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4399,11 +4399,11 @@
     "factType": "access",
     "value": "バス停「鯛ノ川」から徒歩5分。",
     "sourceUrl": "https://yakukan.jp/spot/7000.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4412,11 +4412,11 @@
     "factType": "seasonalOperation",
     "value": "ウミガメ保護のため、5月1日から9月30日の夜間は永田浜への立ち入りを遠慮するよう求めている。",
     "sourceUrl": "https://yakukan.jp/spot/7002.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4425,11 +4425,11 @@
     "factType": "reservation",
     "value": "ウミガメを観察する場合は観察会に参加する。",
     "sourceUrl": "https://yakukan.jp/spot/7002.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4438,11 +4438,11 @@
     "factType": "access",
     "value": "バス停「田舎浜」からすぐ。",
     "sourceUrl": "https://yakukan.jp/spot/7002.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4451,11 +4451,11 @@
     "factType": "access",
     "value": "栗生〜永田間の林道。マイクロバス以外のバスは通行不可。",
     "sourceUrl": "https://yakukan.jp/spot/7003.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4464,11 +4464,11 @@
     "factType": "openingHours",
     "value": "干潮前後2時間。",
     "sourceUrl": "https://yakukan.jp/spot/7015.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4477,11 +4477,11 @@
     "factType": "fee",
     "value": "入浴料（協力金）300円。",
     "sourceUrl": "https://yakukan.jp/spot/7015.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4490,11 +4490,11 @@
     "factType": "closedDays",
     "value": "無休。",
     "sourceUrl": "https://yakukan.jp/spot/7015.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4503,11 +4503,11 @@
     "factType": "access",
     "value": "バス停「海中温泉」から徒歩10分。駐車場5台。",
     "sourceUrl": "https://yakukan.jp/spot/7015.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4516,11 +4516,11 @@
     "factType": "openingHours",
     "value": "9:00〜17:00（入館は16:30まで）。",
     "sourceUrl": "https://yakukan.jp/spot/6995.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4529,11 +4529,11 @@
     "factType": "closedDays",
     "value": "第1火曜日（8月と11月は休館日なし）。年末年始は営業時間を変更して臨時開館。",
     "sourceUrl": "https://yakukan.jp/spot/6995.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4542,11 +4542,11 @@
     "factType": "fee",
     "value": "大人600円、高校・大学生400円、小・中学生300円。団体20名以上は1人100円割引。",
     "sourceUrl": "https://yakukan.jp/spot/6995.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4555,11 +4555,11 @@
     "factType": "openingHours",
     "value": "9:00〜17:00。",
     "sourceUrl": "https://yakukan.jp/spot/6998.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4568,11 +4568,11 @@
     "factType": "closedDays",
     "value": "毎週月曜日、土曜日午後、12月28日〜1月4日。",
     "sourceUrl": "https://yakukan.jp/spot/6998.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4581,11 +4581,11 @@
     "factType": "fee",
     "value": "大人100円、小中高生50円。団体20名以上は大人50円、小中高生30円。",
     "sourceUrl": "https://yakukan.jp/spot/6998.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4594,11 +4594,11 @@
     "factType": "openingHours",
     "value": "土曜日〜火曜日 11:00〜16:00。",
     "sourceUrl": "https://yakukan.jp/spot/18772.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4607,11 +4607,11 @@
     "factType": "fee",
     "value": "館内ギャラリーのみ入場料18歳以上1,000円（カフェ利用者、屋久島町住民、障害者手帳所持者は無料）。",
     "sourceUrl": "https://yakukan.jp/spot/18772.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4620,11 +4620,11 @@
     "factType": "reservation",
     "value": "ミュージアム・トーク、学習会・研修会・各種イベントは公式ホームページから予約。",
     "sourceUrl": "https://yakukan.jp/spot/18772.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4633,11 +4633,11 @@
     "factType": "access",
     "value": "バス停「牛床公園」から坂を上り徒歩10分。入口から未舗装道路。駐車スペース2台分。",
     "sourceUrl": "https://yakukan.jp/spot/15286.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4646,11 +4646,11 @@
     "factType": "openingHours",
     "value": "24時間。",
     "sourceUrl": "https://yakukan.jp/spot/7016.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4659,11 +4659,11 @@
     "factType": "closedDays",
     "value": "無休（火曜日早朝は清掃のため使用不可）。",
     "sourceUrl": "https://yakukan.jp/spot/7016.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4672,11 +4672,11 @@
     "factType": "fee",
     "value": "入浴料（協力金）300円。",
     "sourceUrl": "https://yakukan.jp/spot/7016.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4685,11 +4685,11 @@
     "factType": "access",
     "value": "バス停「湯泊」から徒歩7分。駐車場5台。",
     "sourceUrl": "https://yakukan.jp/spot/7016.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。屋久島観光協会。"
   },
   {
@@ -4698,11 +4698,11 @@
     "factType": "openingHours",
     "value": "店舗兼住居のため営業時間は店舗ごとに異なる。午前9時から午後4時頃の来訪で開店中の店舗が多い。天候や各家の都合で早じまい・休業の場合あり。",
     "sourceUrl": "https://ouchi-juku.com/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大内宿観光協会。月ごとの店舗営業日カレンダーを公開。"
   },
   {
@@ -4711,11 +4711,11 @@
     "factType": "other",
     "value": "駐車料金は当日現金払い。バス駐車場は到着順の案内で予約不可。駐車料金の一部は一般財団法人大内宿保存整備財団が景観保存に活用。",
     "sourceUrl": "https://ouchi-juku.com/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。大内宿観光協会。"
   },
   {
@@ -4724,11 +4724,11 @@
     "factType": "seasonalOperation",
     "value": "景観維持のため、昼間は子ノ口の水門を開いて一定の水を流し、夜間や冬期は水門がほぼ閉じられる。その間は支流からの水が主となり水位が下がる。",
     "sourceUrl": "https://towadako.or.jp/sansaku-map/oirase-nenokuchi/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。十和田湖国立公園協会（散策マップ）。"
   },
   {
@@ -4737,11 +4737,11 @@
     "factType": "fee",
     "value": "日帰り入浴 大人700円、小人300円。タオル販売200円。",
     "sourceUrl": "https://www.tsurunoyu.com/FONDMENT/t-onsen.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。鶴の湯温泉公式サイト。"
   },
   {
@@ -4750,11 +4750,11 @@
     "factType": "closedDays",
     "value": "毎週月曜日は風呂清掃のため日帰り入浴休み（月曜が祝祭日の場合は直近の平日）。",
     "sourceUrl": "https://www.tsurunoyu.com/FONDMENT/t-onsen.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。鶴の湯温泉公式サイト。"
   },
   {
@@ -4763,11 +4763,11 @@
     "factType": "access",
     "value": "JR田沢湖駅前から羽後交通バス乳頭温泉行（1時間に1本）。宿泊者は田沢湖駅到着時に電話すると、アルパこまくさバス停まで送迎車が迎えに来る。",
     "sourceUrl": "https://www.tsurunoyu.com/FONDMENT/t-ko-tu.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。鶴の湯温泉公式サイト（交通案内）。"
   },
   {
@@ -4775,26 +4775,26 @@
     "spotId": "spot-senkoji",
     "factType": "openingHours",
     "value": "9:00〜17:00。",
-    "sourceUrl": "https://dive-hiroshima.com/explore/1503/",
-    "checkedAt": null,
+    "sourceUrl": "https://www.senkouji.jp/",
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。 2026-12-23 再調査: 旧出典ページは取得できず、寺院公式サイトで確認。"
   },
   {
     "id": "fact-senkoji-access",
     "spotId": "spot-senkoji",
     "factType": "access",
-    "value": "千光寺山ロープウェイ山頂駅から文学のこみちを通って徒歩約5分。千光寺公園駐車場（有料）から徒歩約10分。",
-    "sourceUrl": "https://dive-hiroshima.com/explore/1503/",
-    "checkedAt": null,
+    "value": "山麓から徒歩約15分。千光寺公園駐車場（普通車・軽自動車800円、土日祝1,000円）から徒歩約5分。",
+    "sourceUrl": "https://www.senkouji.jp/",
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。 2026-12-23 再調査: 寺院公式サイトの記載に更新。"
   },
   {
     "id": "fact-senkojikoen-openinghours",
@@ -4813,27 +4813,27 @@
     "id": "fact-senkojikoen-access",
     "spotId": "spot-senkojikoen",
     "factType": "access",
-    "value": "JR尾道駅からバス3分「長江口」下車、千光寺山ロープウェイで3分。駐車場は常設70台（有料）、行楽シーズンは満車の場合あり。",
-    "sourceUrl": "https://dive-hiroshima.com/explore/1555/",
-    "checkedAt": null,
+    "value": "JR尾道駅から「千光寺公園行き」バスで約15分。または徒歩約15分の千光寺山ロープウェイ山麓駅からロープウェイを利用。車は尾道バイパス長江インターから約10分、山頂駐車場は有料。",
+    "sourceUrl": "https://mt-senkoji-rw.jp/access/",
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。 2026-12-23 再調査: ロープウェイ公式サイトの交通案内に更新。"
   },
   {
     "id": "fact-senkojikoen-other",
     "spotId": "spot-senkojikoen",
     "factType": "other",
-    "value": "千光寺山ロープウェイ：9:00〜17:15、15分ごとに運行。大人片道500円・往復700円、小人片道250円・往復350円。無休（荒天・点検時は臨時運休あり）。",
-    "sourceUrl": "https://dive-hiroshima.com/explore/152/",
-    "checkedAt": null,
+    "value": "千光寺山ロープウェイ：中学生以上は片道500円・往復700円、小学生以下は片道250円・往復350円。毎年12月に年次点検による運休がある（2026年は12月7日〜25日）。",
+    "sourceUrl": "https://mt-senkoji-rw.jp/fare/",
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。 2026-12-23 再調査: ロープウェイ公式サイトの運賃と運休のお知らせで確認。運行時間は確認できず削除。"
   },
   {
     "id": "fact-nekonohosomichi-access",
@@ -4841,11 +4841,11 @@
     "factType": "access",
     "value": "JR尾道駅から徒歩約15分。JR新尾道駅から車で約15分。",
     "sourceUrl": "https://dive-hiroshima.com/explore/4730/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。"
   },
   {
@@ -4854,11 +4854,11 @@
     "factType": "access",
     "value": "JR尾道駅から徒歩3分。",
     "sourceUrl": "https://dive-hiroshima.com/explore/387/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。"
   },
   {
@@ -4867,11 +4867,11 @@
     "factType": "openingHours",
     "value": "通常拝観 9:00〜16:00（受付終了15:45）。特別拝観（要予約）9:00〜15:00。",
     "sourceUrl": "https://dive-hiroshima.com/explore/1520/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。"
   },
   {
@@ -4880,25 +4880,25 @@
     "factType": "closedDays",
     "value": "無休。",
     "sourceUrl": "https://dive-hiroshima.com/explore/1520/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。"
   },
   {
     "id": "fact-jodoji-fee",
     "spotId": "spot-jodoji",
     "factType": "fee",
-    "value": "通常拝観 大人300円・中学生以下150円、特別拝観 大人800円・中学生以下400円。2027年1月1日から通常拝観 大人500円・中学生以下250円、特別拝観 大人1,000円・中学生以下500円に改訂予定。",
+    "value": "通常拝観 大人300円・中学生以下150円、特別拝観 大人800円・中学生以下400円。2027年1月1日から通常拝観 大人500円・中学生以下250円、特別拝観 大人1,000円・中学生以下500円。",
     "sourceUrl": "https://dive-hiroshima.com/explore/1520/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": true,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。改訂後に再確認が必要。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。改訂後に再確認が必要。 2026-12-23 再調査: 改訂後の料金と適用日を確認。"
   },
   {
     "id": "fact-saikokuji-openinghours",
@@ -4906,11 +4906,11 @@
     "factType": "openingHours",
     "value": "参拝 8:00〜17:00、納経受付 9:00〜17:00（持佛堂内拝は9:00〜16:30）。",
     "sourceUrl": "https://dive-hiroshima.com/explore/1498/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。"
   },
   {
@@ -4919,11 +4919,11 @@
     "factType": "fee",
     "value": "持佛堂拝観料 500円（お茶・茶菓子付き）、1,000円（庭園拝観・抹茶・茶菓子付き）。",
     "sourceUrl": "https://dive-hiroshima.com/explore/1498/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。"
   },
   {
@@ -4932,11 +4932,11 @@
     "factType": "access",
     "value": "JR尾道駅からおのみちバス「西国寺下」下車徒歩約5分。表参道・仁王門付近に駐車場はなく、車は裏参道から。",
     "sourceUrl": "https://dive-hiroshima.com/explore/1498/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。"
   },
   {
@@ -4958,11 +4958,11 @@
     "factType": "openingHours",
     "value": "9:00〜17:00（入館は16:30まで）。",
     "sourceUrl": "https://dive-hiroshima.com/explore/164/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。"
   },
   {
@@ -4971,25 +4971,25 @@
     "factType": "closedDays",
     "value": "月曜日（祝日の場合は開館）、12月29日〜1月3日。",
     "sourceUrl": "https://dive-hiroshima.com/explore/164/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。"
   },
   {
     "id": "fact-onomichimuseum-fee",
     "spotId": "spot-onomichimuseum",
     "factType": "fee",
-    "value": "展覧会ごとに設定。",
+    "value": "展覧会ごとに設定。中学生以下は無料。",
     "sourceUrl": "https://dive-hiroshima.com/explore/164/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。 2026-12-23 再調査: 中学生以下無料の記載を追加。"
   },
   {
     "id": "fact-saijosakagura-openinghours",
@@ -4997,11 +4997,11 @@
     "factType": "openingHours",
     "value": "蔵により異なる。",
     "sourceUrl": "https://dive-hiroshima.com/explore/1199/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。"
   },
   {
@@ -5010,11 +5010,11 @@
     "factType": "closedDays",
     "value": "酒まつり翌日、年末年始など。",
     "sourceUrl": "https://dive-hiroshima.com/explore/1199/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。"
   },
   {
@@ -5023,11 +5023,11 @@
     "factType": "fee",
     "value": "有料試飲の料金は蔵により異なる。",
     "sourceUrl": "https://dive-hiroshima.com/explore/1199/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。"
   },
   {
@@ -5036,11 +5036,11 @@
     "factType": "access",
     "value": "JR山陽本線西条駅からすぐ。",
     "sourceUrl": "https://dive-hiroshima.com/explore/1199/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。"
   },
   {
@@ -5049,11 +5049,11 @@
     "factType": "openingHours",
     "value": "10:00〜18:00（入場は17:45まで）。",
     "sourceUrl": "https://dive-hiroshima.com/explore/81/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。"
   },
   {
@@ -5062,11 +5062,11 @@
     "factType": "closedDays",
     "value": "不定休。",
     "sourceUrl": "https://dive-hiroshima.com/explore/81/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。"
   },
   {
@@ -5075,11 +5075,11 @@
     "factType": "fee",
     "value": "見学無料。",
     "sourceUrl": "https://dive-hiroshima.com/explore/81/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。"
   },
   {
@@ -5088,11 +5088,11 @@
     "factType": "access",
     "value": "JR山陽本線西条駅から徒歩3分。",
     "sourceUrl": "https://dive-hiroshima.com/explore/81/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。Dive! Hiroshima（広島県観光連盟）。"
   },
   {
@@ -5101,11 +5101,11 @@
     "factType": "other",
     "value": "来島者へのルール：ごみは持ち帰る。石垣で囲まれた家の敷地に入らない。水着など露出の多い服装で集落を歩かない。宿泊施設以外での野宿・キャンプは禁止。動植物は観察のみ。オン（聖域）には立ち入らない。",
     "sourceUrl": "https://www.mlit.go.jp/tagengo-db/R1-03052.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。観光庁 多言語解説文データベース（環境省作成）。"
   },
   {
@@ -5114,11 +5114,11 @@
     "factType": "access",
     "value": "竹富港から自転車で約15分。",
     "sourceUrl": "https://painusima.com/2135/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。竹富町観光協会。"
   },
   {
@@ -5127,11 +5127,11 @@
     "factType": "other",
     "value": "潮の流れが速いため遊泳注意。",
     "sourceUrl": "https://painusima.com/2135/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。竹富町観光協会。"
   },
   {
@@ -5140,11 +5140,11 @@
     "factType": "access",
     "value": "池田港から車で約20分、公共バスで約30分。馬木散策路駐車場（無料）あり。",
     "sourceUrl": "https://shodoshima.or.jp/sightseeing/spot/hishio-no-sato/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": true,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。小豆島観光協会。旧サイトからの引き継ぎ情報との注記あり。"
   },
   {
@@ -5153,11 +5153,11 @@
     "factType": "openingHours",
     "value": "9:00〜17:00。",
     "sourceUrl": "https://shodoshima.or.jp/sightseeing/spot/cms-439/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": true,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。小豆島観光協会。旧サイトからの引き継ぎ情報との注記あり。"
   },
   {
@@ -5166,11 +5166,11 @@
     "factType": "closedDays",
     "value": "年中無休。",
     "sourceUrl": "https://shodoshima.or.jp/sightseeing/spot/cms-439/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": true,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。小豆島観光協会。旧サイトからの引き継ぎ情報との注記あり。"
   },
   {
@@ -5179,11 +5179,11 @@
     "factType": "fee",
     "value": "見学無料。",
     "sourceUrl": "https://shodoshima.or.jp/sightseeing/spot/cms-439/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": true,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。小豆島観光協会。旧サイトからの引き継ぎ情報との注記あり。"
   },
   {
@@ -5192,11 +5192,11 @@
     "factType": "reservation",
     "value": "予約不要。見学前に納豆を食べないよう求めている。",
     "sourceUrl": "https://shodoshima.or.jp/sightseeing/spot/cms-439/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": true,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。小豆島観光協会。旧サイトからの引き継ぎ情報との注記あり。"
   },
   {
@@ -5205,25 +5205,25 @@
     "factType": "access",
     "value": "坂手港から車で約10分。バス停「安田上」から徒歩7分。",
     "sourceUrl": "https://shodoshima.or.jp/sightseeing/spot/cms-439/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": true,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。小豆島観光協会。旧サイトからの引き継ぎ情報との注記あり。"
   },
   {
     "id": "fact-marukinkinenkan-openinghours",
     "spotId": "spot-marukinkinenkan",
     "factType": "openingHours",
-    "value": "9:00〜16:00（2026年は7月20日〜8月31日、10月16日〜11月30日は16:30閉館）。",
+    "value": "9:00〜16:00（時期により16:30閉館）。",
     "sourceUrl": "https://shodoshima.or.jp/sightseeing/spot/cms-242/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": true,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。小豆島観光協会。旧サイトからの引き継ぎ情報との注記あり。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。小豆島観光協会。旧サイトからの引き継ぎ情報との注記あり。 2026-12-23 再調査: 2026年の期間指定は終了しているため一般化。"
   },
   {
     "id": "fact-marukinkinenkan-fee",
@@ -5231,11 +5231,11 @@
     "factType": "fee",
     "value": "大人（中学生以上）500円、子ども（小学生）250円、幼児無料。15名以上の団体は大人450円、子ども200円。",
     "sourceUrl": "https://shodoshima.or.jp/sightseeing/spot/cms-242/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": true,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。小豆島観光協会。旧サイトからの引き継ぎ情報との注記あり。"
   },
   {
@@ -5244,11 +5244,11 @@
     "factType": "access",
     "value": "坂手港から車で3分、池田港から20分。",
     "sourceUrl": "https://shodoshima.or.jp/sightseeing/spot/cms-242/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": true,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。小豆島観光協会。旧サイトからの引き継ぎ情報との注記あり。"
   },
   {
@@ -5257,12 +5257,12 @@
     "factType": "closedDays",
     "value": "2026年は1月1日、1月13日、2月10日、2月24日、6月9日、6月16日。不定休の場合あり。",
     "sourceUrl": "https://shodoshima.or.jp/sightseeing/spot/cms-242/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": "2026-12-31",
     "needsRecheck": true,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。小豆島観光協会。旧サイトからの引き継ぎ情報との注記あり。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。小豆島観光協会。旧サイトからの引き継ぎ情報との注記あり。 2026-12-23 再調査: 2026年の休館日のみ掲載。"
   },
   {
     "id": "fact-yobukoasaichi-openinghours",
@@ -5309,11 +5309,11 @@
     "factType": "openingHours",
     "value": "蔵見学は3月〜11月が10:00、11:00、13:00、14:00、15:00、16:00、12月〜2月が11:00、13:00、15:00の各回（約30分）。酒蔵ショップ 9:30〜16:30。",
     "sourceUrl": "https://sake-suehiro.co.jp/museum",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。末廣酒造公式サイト。"
   },
   {
@@ -5322,11 +5322,11 @@
     "factType": "closedDays",
     "value": "第2水曜日（蔵喫茶「杏」は毎週水曜日と第1・第3木曜日、祝日は営業）。",
     "sourceUrl": "https://sake-suehiro.co.jp/museum",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。末廣酒造公式サイト。"
   },
   {
@@ -5335,11 +5335,11 @@
     "factType": "reservation",
     "value": "蔵見学は予約不要（団体は要予約）。",
     "sourceUrl": "https://sake-suehiro.co.jp/museum",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。末廣酒造公式サイト。"
   },
   {
@@ -5348,11 +5348,11 @@
     "factType": "access",
     "value": "JR会津若松駅から市内周遊バス「ハイカラさん」七日町中央バス停から徒歩5分。会津若松ICから車で15分。",
     "sourceUrl": "https://sake-suehiro.co.jp/museum",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。末廣酒造公式サイト。"
   },
   {
@@ -5361,11 +5361,11 @@
     "factType": "other",
     "value": "店の検索は喜多方観光物産協会の「喜多方ラーメン案内所」「ラーメンマップ」で案内している。営業時間は店ごとに異なる。",
     "sourceUrl": "http://www.kitakata-kanko.jp/wp/?page_id=103",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。喜多方観光物産協会。"
   },
   {
@@ -5374,11 +5374,11 @@
     "factType": "openingHours",
     "value": "10:00〜16:00。",
     "sourceUrl": "https://www.kyoto-uji-kankou.or.jp/taihoan.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。宇治市観光協会。"
   },
   {
@@ -5387,11 +5387,11 @@
     "factType": "seasonalOperation",
     "value": "開席期間は1月10日〜12月20日。毎月末日（土日祝日の場合は月末の最終平日）はメンテナンスのため休席。",
     "sourceUrl": "https://www.kyoto-uji-kankou.or.jp/taihoan.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。宇治市観光協会。"
   },
   {
@@ -5400,11 +5400,11 @@
     "factType": "fee",
     "value": "薄茶 1,500円、濃茶と薄茶セット 4,000円、煎茶 1,500円、玉露 1,800円（いずれも税込）。",
     "sourceUrl": "https://www.kyoto-uji-kankou.or.jp/taihoan.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。宇治市観光協会。"
   },
   {
@@ -5413,25 +5413,25 @@
     "factType": "reservation",
     "value": "予約フォームで事前予約し、当日に対鳳庵正面の宇治市観光センターで茶席券と引き換える。薄茶・煎茶・玉露は当日受付も可。濃茶と薄茶セットは3日前までに要予約（2名から）。",
     "sourceUrl": "https://www.kyoto-uji-kankou.or.jp/taihoan.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。宇治市観光協会。"
   },
   {
     "id": "fact-tsuen-other",
     "spotId": "spot-tsuen",
     "factType": "other",
-    "value": "臨時休業は公式サイトのお知らせで案内している。",
+    "value": "休業日は公式サイトのお知らせで案内している。",
     "sourceUrl": "https://www.tsuentea.com/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": true,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。通圓公式サイト。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。通圓公式サイト。 2026-12-23 再調査: お知らせ欄に休業案内があることを確認。"
   },
   {
     "id": "fact-koshoji-openinghours",
@@ -5439,25 +5439,25 @@
     "factType": "openingHours",
     "value": "拝観受付 10:00〜16:00。",
     "sourceUrl": "https://www.uji-koushouji.jp/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。興聖寺公式サイト。"
   },
   {
     "id": "fact-koshoji-access",
     "spotId": "spot-koshoji",
     "factType": "access",
-    "value": "京阪宇治線宇治駅から徒歩約15分、JR奈良線宇治駅から徒歩約25分。駐車場あり。",
+    "value": "京阪宇治線宇治駅から徒歩約15〜20分、JR奈良線宇治駅から徒歩約25〜30分。駐車場あり。",
     "sourceUrl": "https://www.uji-koushouji.jp/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。興聖寺公式サイト。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。興聖寺公式サイト。 2026-12-23 再調査: 公式サイト内に2通りの所要時間があるため幅で記載。"
   },
   {
     "id": "fact-miyagawaasaichi-openinghours",
@@ -5465,11 +5465,11 @@
     "factType": "openingHours",
     "value": "4月〜11月 7:00〜12:00、12月〜3月 8:00〜12:00。売り切れ次第終了する店あり。",
     "sourceUrl": "https://www.kankou-gifu.jp/spot/detail_1241.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。岐阜県観光公式サイト。"
   },
   {
@@ -5478,11 +5478,11 @@
     "factType": "closedDays",
     "value": "年中無休。",
     "sourceUrl": "https://www.kankou-gifu.jp/spot/detail_1241.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。岐阜県観光公式サイト。"
   },
   {
@@ -5491,11 +5491,11 @@
     "factType": "access",
     "value": "高山駅から徒歩10分。",
     "sourceUrl": "https://www.kankou-gifu.jp/spot/detail_1241.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。岐阜県観光公式サイト。"
   },
   {
@@ -5504,11 +5504,11 @@
     "factType": "openingHours",
     "value": "1月〜4月 6:00〜14:00過ぎ、5月〜12月 5:00〜14:00過ぎ。店舗により異なる。",
     "sourceUrl": "https://www.hakodate-asaichi.com/about/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。函館朝市公式サイト。"
   },
   {
@@ -5517,51 +5517,51 @@
     "factType": "closedDays",
     "value": "年中無休。店舗により異なる。",
     "sourceUrl": "https://www.hakodate-asaichi.com/about/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。函館朝市公式サイト。"
   },
   {
     "id": "fact-hakodateasaichi-access",
     "spotId": "spot-hakodateasaichi",
     "factType": "access",
-    "value": "JR函館駅から徒歩約1分、市電函館駅前電停から徒歩約2分。駐車場は約350台（20分100円、組合加盟店で2,200円以上の利用で60分無料）。",
+    "value": "JR函館駅から徒歩約1分、市電函館駅前電停から徒歩約2分。函館朝市駅前駐車場・函館朝市駐車場は通常20分100円（組合加盟店で1店舗2,200円以上の利用で60分無料）。",
     "sourceUrl": "https://www.hakodate-asaichi.com/access/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。函館朝市公式サイト（アクセス・概要ページ）。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。函館朝市公式サイト（アクセス・概要ページ）。 2026-12-23 再調査: ページで確認できない駐車台数を削除。"
   },
   {
     "id": "fact-ginzanonsen-access",
     "spotId": "spot-ginzanonsen",
     "factType": "access",
-    "value": "車は東北中央自動車道尾花沢ICから約30分。県道29号線（背あぶり峠）は利用しないよう案内あり。国道347号は冬期閉鎖。鉄道はJR大石田駅からバスで約40分（尾花沢乗換）。",
+    "value": "車は東北中央自動車道 尾花沢ICから約30分。県道29号線（背あぶり峠）は通行しないよう案内あり。国道347号は冬期通行止め。鉄道はJR大石田駅からバスで尾花沢乗り換え。",
     "sourceUrl": "https://www.ginzanonsen.jp/access/",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。銀山温泉公式サイト（アクセス）。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。銀山温泉公式サイト（アクセス）。 2026-12-23 再調査: 公式のアクセスページで確認。"
   },
   {
     "id": "fact-ginzanonsen-seasonaloperation",
     "spotId": "spot-ginzanonsen",
     "factType": "seasonalOperation",
-    "value": "2025〜2026年度は冬季（2025年12月20日〜2026年3月1日）に県道188号線の大正浪漫館〜銀山温泉間で日帰り客のマイカー・県外タクシー等の進入を規制し、大正浪漫館の駐車場からシャトルバス（20分間隔）に乗り換える方式を実施した。2026〜2027年度の期間・内容は要確認。",
-    "sourceUrl": "https://www.ginzanonsen.jp/%E3%80%90%E8%8B%B1%E4%B8%AD%E8%AA%9E%E3%80%912025%E5%86%AC%E3%83%9E%E3%82%A4%E3%82%AB%E3%83%BC%E8%A6%8F%E5%88%B6%E6%A1%88%E5%86%852.pdf",
-    "checkedAt": null,
+    "value": "2026年12月19日〜2027年3月7日（降雪により延長の可能性あり）はマイカー規制。日帰り客は大正ろまん館で駐車し、時間指定のシャトルバスに乗り換える。往復は事前予約で700〜1,200円、当日は1,000〜1,500円（往路の時間帯による）。予約は乗車前日の17:00まで、当日券は空席がある場合のみ。大正ろまん館から温泉街まで歩かないよう案内されている。",
+    "sourceUrl": "https://www.ginzanonsen.jp/winter/2026/",
+    "checkedAt": "2026-12-23",
     "validFrom": null,
-    "validUntil": null,
+    "validUntil": "2027-03-07",
     "needsRecheck": true,
-    "reviewStatus": "unreviewed",
-    "notes": "2026-12-11 取得。銀山温泉組合の Park & Ride 案内PDF（2025〜2026年度版）。公式トップに冬季入場券の購入案内リンクもあり、内容未確認。"
+    "reviewStatus": "approved",
+    "notes": "2026-12-11 取得。銀山温泉組合の Park & Ride 案内PDF（2025〜2026年度版）。公式トップに冬季入場券の購入案内リンクもあり、内容未確認。 2026-12-23 再調査: 2026〜2027年の公式冬季交通案内に更新。"
   },
   {
     "id": "fact-ginzanonsen-other",
@@ -5569,11 +5569,63 @@
     "factType": "other",
     "value": "初雪からみどりの日（山開き）までは足場が悪く、坑道（銀鉱洞）方面へ入山できない。",
     "sourceUrl": "https://www.ginzanonsen.jp/ginzan/walk.html",
-    "checkedAt": null,
+    "checkedAt": "2026-12-23",
     "validFrom": null,
     "validUntil": null,
     "needsRecheck": false,
-    "reviewStatus": "unreviewed",
+    "reviewStatus": "approved",
     "notes": "2026-12-11 取得。銀山温泉公式サイト（散策）。"
+  },
+  {
+    "id": "fact-tadachinotaki-seasonaloperation",
+    "spotId": "spot-tadachinotaki",
+    "factType": "seasonalOperation",
+    "value": "2026年12月〜2027年2月は、伐採作業と冬期の凍結・積雪のため全日通行止め。土日祝も入山不可。",
+    "sourceUrl": "https://nagiso.jp/tadachinotaki_close_2026/",
+    "checkedAt": "2026-12-23",
+    "validFrom": null,
+    "validUntil": "2027-02-28",
+    "needsRecheck": false,
+    "reviewStatus": "approved",
+    "notes": "2026-12-23 取得。"
+  },
+  {
+    "id": "fact-wakihonjin-okuya-openinghours",
+    "spotId": "spot-wakihonjin-okuya",
+    "factType": "openingHours",
+    "value": "9:00〜17:00（受付は16:45まで）。",
+    "sourceUrl": "https://nagiso.jp/topics/okuya/",
+    "checkedAt": "2026-12-23",
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "approved",
+    "notes": "2026-12-23 取得。"
+  },
+  {
+    "id": "fact-wakihonjin-okuya-closeddays",
+    "spotId": "spot-wakihonjin-okuya",
+    "factType": "closedDays",
+    "value": "第2・第4木曜日（祝日の場合は開館）、年末年始（12/29〜1/3）。",
+    "sourceUrl": "https://nagiso.jp/topics/okuya/",
+    "checkedAt": "2026-12-23",
+    "validFrom": null,
+    "validUntil": null,
+    "needsRecheck": false,
+    "reviewStatus": "approved",
+    "notes": "2026-12-23 取得。"
+  },
+  {
+    "id": "fact-tsumagojuku-roadwork",
+    "spotId": "spot-tsumagojuku",
+    "factType": "other",
+    "value": "2027年1月12日〜4月20日は道路工事のため、平日と祝日の8:00〜17:00は宿場内が車両通行止め（歩行者は通行可）。",
+    "sourceUrl": "https://tsumago.jp/roadworks_2026/",
+    "checkedAt": "2026-12-23",
+    "validFrom": null,
+    "validUntil": "2027-04-20",
+    "needsRecheck": false,
+    "reviewStatus": "approved",
+    "notes": "2026-12-23 取得。"
   }
 ]

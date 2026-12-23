@@ -8,7 +8,7 @@ import { pageMetadata } from "@/lib/metadata"
 import { paths } from "@/lib/routing"
 
 export const metadata: Metadata = pageMetadata({
-  title: "記事",
+  title: "国内旅行の記事一覧",
   description:
     "複数の出典と地域の背景から、日本の場所の価値を読み解く levart の編集記事。",
   path: paths.articles(),

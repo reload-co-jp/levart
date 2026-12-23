@@ -26,6 +26,32 @@ describe("buildSitemap", () => {
   })
 })
 
+describe("buildSitemap listing pages and images", () => {
+  const site = "https://levart.reload.co.jp"
+
+  it("excludes listing pages without content", () => {
+    const pub = createPublicDataset(loadFixtures(), NOW)
+    const urls = buildSitemap({ ...pub, routes: [], themes: [] }, site).map(
+      (e) => e.url
+    )
+    expect(urls).not.toContain(`${site}/routes/`)
+    expect(urls).not.toContain(`${site}/themes/`)
+    expect(buildSitemap(pub, site).map((e) => e.url)).toContain(
+      `${site}/routes/`
+    )
+  })
+
+  it("lists public cover images only", () => {
+    const entries = buildSitemap(createPublicDataset(loadFixtures(), NOW), site)
+    const entry = (slug: string) =>
+      entries.find((e) => e.url === `${site}/spots/${slug}/`)
+    expect(entry("fx-spot-a")?.images).toEqual([
+      `${site}/images/fx-img-cleared.jpg`,
+    ])
+    expect(entry("fx-spot-b")).not.toHaveProperty("images")
+  })
+})
+
 describe("link check", () => {
   it("extracts root-relative targets only", () => {
     expect(

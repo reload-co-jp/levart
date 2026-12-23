@@ -9,7 +9,7 @@ import { paths } from "@/lib/routing"
 import * as s from "./page.css"
 
 export const metadata: Metadata = pageMetadata({
-  title: "地域から探す",
+  title: "都道府県・地域から観光スポットを探す",
   description:
     "levart で紹介している場所を、都道府県・市区町村などの地域から探せます。",
   path: paths.areas(),

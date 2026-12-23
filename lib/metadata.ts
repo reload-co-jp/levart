@@ -1,6 +1,6 @@
 import type { Metadata } from "next"
 import type { PublicDataset } from "./data/public-dataset"
-import type { Image, Spot } from "./data/schema"
+import type { Area, Image, Spot } from "./data/schema"
 import { SITE_NAME } from "./site"
 
 type OgImage = Pick<Image, "file" | "alt">
@@ -16,6 +16,7 @@ export const pageMetadata = ({
   path,
   image,
   article,
+  index = true,
 }: {
   title: string
   description: string
@@ -24,9 +25,12 @@ export const pageMetadata = ({
   image?: OgImage | null
   /** Set for article-like pages (`og:type=article`). */
   article?: { publishedTime?: string | null; modifiedTime?: string | null }
+  /** False keeps an empty listing page out of search results. */
+  index?: boolean
 }): Metadata => ({
   title,
   description,
+  ...(!index && { robots: { index: false, follow: true } }),
   alternates: { canonical: path },
   openGraph: {
     siteName: SITE_NAME,
@@ -79,3 +83,55 @@ export const withPrefecture = (
 
 export const spotTitle = (pub: PublicDataset, spot: Spot) =>
   withPrefecture(pub, spot.name, spot.areaId)
+
+const DESCRIPTION_LENGTH = 120
+
+/**
+ * Search result text for a spot: the summary, where it is, and as many whole
+ * sentences of the overview as fit.
+ */
+export const spotDescription = (pub: PublicDataset, spot: Spot) => {
+  const place = [
+    ...pub.areaTree.ancestorsOf(spot.areaId),
+    pub.areaTree.byId.get(spot.areaId),
+  ]
+    .filter((a) => a && a.areaType !== "country")
+    .map((a) => a!.name)
+    .join("")
+  let text = `${spot.summary.replace(/。?$/, "。")}${place && `所在地は${place}。`}`
+  const sentences = (spot.overview ?? "").replace(/\s*\n\s*/g, "").match(
+    // A 。 inside brackets does not end the sentence.
+    /(?:（[^）]*）|「[^」]*」|[^。])+。?/g
+  )
+  for (const sentence of sentences ?? []) {
+    if (text.length + sentence.length > DESCRIPTION_LENGTH) break
+    text += sentence
+  }
+  return text
+}
+
+/** Title and description of an area page, built from what it lists. */
+export const areaMetadataText = (
+  pub: PublicDataset,
+  area: Area,
+  spots: Pick<Spot, "name">[]
+) => {
+  const name = withPrefecture(pub, area.name, area.id)
+  if (spots.length === 0) {
+    return {
+      title: name,
+      description:
+        area.description ?? `${name}で levart が紹介している記事・ルート。`,
+    }
+  }
+  const examples = spots
+    .slice(0, 4)
+    .map((s) => s.name)
+    .join("、")
+  return {
+    title: `${name}の観光スポット`,
+    description:
+      area.description ??
+      `${name}の観光スポット${spots.length}件を紹介。${examples}${spots.length > 4 ? "など" : ""}の概要をまとめています。`,
+  }
+}

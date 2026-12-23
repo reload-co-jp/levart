@@ -12,6 +12,7 @@ export const metadata: Metadata = pageMetadata({
   description:
     "levart 編集部が設定した特集・切り口から、日本の場所と旅を探せます。",
   path: paths.themes(),
+  index: themesWithContent(getPublicDataset()).length > 0,
 })
 
 const Page = () => {

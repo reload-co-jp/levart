@@ -9,7 +9,7 @@ import { pageMetadata } from "@/lib/metadata"
 import { paths } from "@/lib/routing"
 
 export const metadata: Metadata = pageMetadata({
-  title: "スポット",
+  title: "日本各地の観光スポット一覧",
   description:
     "levart が出典と内容を確認して紹介している、日本各地の場所・施設・体験の一覧。ジャンルや体験価値から探せます。",
   path: paths.spots(),

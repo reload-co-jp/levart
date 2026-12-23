@@ -21,7 +21,7 @@
     "coverImageId": "img-daimonzaka-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-09",
-    "updatedAt": "2026-12-09"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-okunoin",
@@ -45,7 +45,7 @@
     "coverImageId": "img-okunoin-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-09",
-    "updatedAt": "2026-12-09"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-naraijuku",
@@ -73,7 +73,7 @@
     "coverImageId": "img-naraijuku-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-09",
-    "updatedAt": "2026-12-09"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-tsumagojuku",
@@ -101,7 +101,7 @@
     "coverImageId": "img-tsumagojuku-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-09",
-    "updatedAt": "2026-12-09"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-iya-kazurabashi",
@@ -125,7 +125,7 @@
     "coverImageId": "img-iya-kazurabashi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-09",
-    "updatedAt": "2026-12-09"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-magomejuku",
@@ -153,7 +153,7 @@
     "coverImageId": "img-magomejuku-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-09",
-    "updatedAt": "2026-12-09"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-okuiya-nijukazurabashi",
@@ -177,7 +177,7 @@
     "coverImageId": "img-okuiya-nijukazurabashi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-09",
-    "updatedAt": "2026-12-09"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-nachinotaki",
@@ -201,7 +201,7 @@
     "coverImageId": "img-nachinotaki-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-09",
-    "updatedAt": "2026-12-09"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-nagoro-kakashinosato",
@@ -228,7 +228,7 @@
     "coverImageId": "img-nagoro-kakashinosato-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-ochiai-shuraku",
@@ -256,7 +256,7 @@
     "coverImageId": "img-ochiai-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-oboke",
@@ -277,7 +277,7 @@
     "coverImageId": "img-oboke-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-danjogaran",
@@ -304,7 +304,7 @@
     "coverImageId": "img-danjogaran-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-kumanohongutaisha",
@@ -328,7 +328,7 @@
     "coverImageId": "img-kumanohongutaisha-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-oyunohara",
@@ -376,7 +376,7 @@
     "coverImageId": "img-seigantoji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-kumanonachitaisha",
@@ -400,7 +400,7 @@
     "coverImageId": "img-kumanonachitaisha-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-tsurugisan",
@@ -428,7 +428,7 @@
     "coverImageId": "img-tsurugisan-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-asake-jutaku",
@@ -452,7 +452,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-nezamenotoko",
@@ -476,7 +476,7 @@
     "coverImageId": "img-nezamenotoko-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-tsuboyu",
@@ -500,7 +500,7 @@
     "coverImageId": "img-tsuboyu-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-kamikurajinja",
@@ -524,7 +524,7 @@
     "coverImageId": "img-kamikurajinja-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-kumanohayatamataisha",
@@ -548,7 +548,7 @@
     "coverImageId": "img-kumanohayatamataisha-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-kongobuji",
@@ -575,7 +575,7 @@
     "coverImageId": "img-kongobuji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-takijirioji",
@@ -599,7 +599,7 @@
     "coverImageId": "img-takijirioji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-chikatsuyuoji",
@@ -626,7 +626,7 @@
     "coverImageId": "img-chikatsuyuoji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-tsugizakuraoji",
@@ -650,7 +650,7 @@
     "coverImageId": "img-tsugizakuraoji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-hosshinmonoji",
@@ -674,7 +674,7 @@
     "coverImageId": "img-hosshinmonoji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-fushiogamioji",
@@ -685,7 +685,7 @@
     "overview": "熊野古道中辺路の王子跡。田辺市熊野ツーリズムビューローによると、巡礼者はこの見晴らし台で初めて目的地の熊野本宮大社を目にし、ひざまずいて拝んだことから「伏拝」の名があるとされる。谷底には、1889年の水害まで熊野本宮大社が建っていた大斎原が見える。\n\n発心門王子から熊野本宮大社へ向かう約7kmの道の途中にある。",
     "editorialPerspective": "確認したブログの筆者は、茶畑や段々畑が広がる伏拝の集落を抜けた先で伏拝王子に着き、谷の向こうに小さく見える本宮大社を写真に収めている。王子のそばでは地元の人が営む茶店で温泉水で淹れたコーヒーを飲み、持参の弁当を食べさせてもらったと書いている。別の筆者は、発心門王子からここまでの約2時間で、車1台と巡礼者1人にしか会わなかったと記している。\n\n巡礼者が何日も歩いた末に目的地を初めて見た場所、という意味を知って立つと、遠くに見える本宮の小ささがかえって印象に残る。",
     "background": {
-      "body": "田辺市熊野ツーリズムビューローによると、約1000年前、歌人の和泉式部が参詣の途中、伏拝王子で月の障りとなり、参拝できないことを嘆く歌を詠んだ。その夜、熊野の神が夢に現れ、神は不浄を嫌わないと歌で答えたと伝えられる。熊野が身分や性別を問わず人々を受け入れてきたことを示す話とされ、見晴らし台には和泉式部の供養塔がある。",
+      "body": "田辺市熊野ツーリズムビューローによると、約1000年前、歌人の和泉式部が参詣の途中、伏拝王子で月の障りとなり、参拝できないことを嘆く歌を詠んだ。その夜、熊野の神が現れ、神は不浄を嫌わないと歌で答えたと伝えられる。熊野が身分や性別を問わず人々を受け入れてきたことを示す話とされ、見晴らし台には和泉式部の碑がある。",
       "sourceIds": ["src-tbkumano-oji"]
     },
     "spotType": "other",
@@ -722,7 +722,7 @@
     "coverImageId": "img-yunomineonsen-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-kawayuonsen",
@@ -750,7 +750,7 @@
     "coverImageId": "img-kawayuonsen-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-akasawa",
@@ -778,7 +778,7 @@
     "coverImageId": "img-akasawa-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-fukushimasekisho",
@@ -805,7 +805,7 @@
     "coverImageId": "img-fukushimasekisho-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-yamamuradaikan",
@@ -829,7 +829,7 @@
     "coverImageId": "img-yamamuradaikan-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-kumanogawakawabune",
@@ -857,7 +857,7 @@
     "coverImageId": "img-kumanogawa-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-toriitoge",
@@ -885,7 +885,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-fudarakusanji",
@@ -909,7 +909,7 @@
     "coverImageId": "img-fudarakusanji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-nyonindo",
@@ -933,7 +933,7 @@
     "coverImageId": "img-nyonindo-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-koyasan-daimon",
@@ -984,7 +984,7 @@
     "coverImageId": "img-tokugawareidai-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-kisohirasawa",
@@ -1036,7 +1036,7 @@
     "coverImageId": "img-reihokan-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-kongosanmaiin",
@@ -1064,7 +1064,7 @@
     "coverImageId": "img-kongosanmaiin-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-momosukebashi",
@@ -1092,7 +1092,7 @@
     "coverImageId": "img-momosukebashi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-tosonkinenkan",
@@ -1113,7 +1113,7 @@
     "coverImageId": "img-tosonkinenkan-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-gyubadoji",
@@ -1134,7 +1134,7 @@
     "coverImageId": "img-gyubadoji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-iyakei-shonbenkozo",
@@ -1155,7 +1155,7 @@
     "coverImageId": "img-iyakei-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-wakihonjin-okuya",
@@ -1182,7 +1182,7 @@
     "coverImageId": "img-wakihonjinokuya-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-goryokan",
@@ -1206,7 +1206,7 @@
     "coverImageId": "img-goryokan-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-yamashitake",
@@ -1230,7 +1230,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-kaidakyodokan",
@@ -1251,7 +1251,7 @@
     "coverImageId": "img-kaidakyodokan-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-kisoomochabijutsukan",
@@ -1272,7 +1272,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-kisonoohashi",
@@ -1296,7 +1296,7 @@
     "coverImageId": "img-kisonoohashi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-tadachinotaki",
@@ -1317,7 +1317,7 @@
     "coverImageId": "img-tadachinotaki-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-miyanokoshihonjin",
@@ -1341,7 +1341,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-tanakatei",
@@ -1365,7 +1365,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-yoshinakakan",
@@ -1386,7 +1386,7 @@
     "coverImageId": "img-yoshinakakan-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-satoterasu-mitake",
@@ -1407,7 +1407,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-higashiiya-minzokushiryokan",
@@ -1428,7 +1428,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-chiiori",
@@ -1452,7 +1452,7 @@
     "coverImageId": "img-chiiori-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-kimurake",
@@ -1476,7 +1476,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-kyukoneke",
@@ -1500,7 +1500,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-kyukitake",
@@ -1524,7 +1524,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-nagaokake",
@@ -1548,7 +1548,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-awashi-unkai",
@@ -1569,7 +1569,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-tsubojirieki",
@@ -1590,7 +1590,7 @@
     "coverImageId": "img-tsubojirieki-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-biwanotaki",
@@ -1611,7 +1611,7 @@
     "coverImageId": "img-biwanotaki-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-hashikuraji",
@@ -1632,7 +1632,7 @@
     "coverImageId": "img-hashikuraji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-unpenji",
@@ -1653,7 +1653,7 @@
     "coverImageId": "img-unpenji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-awaikeda-udatsu",
@@ -1678,7 +1678,7 @@
     "coverImageId": "img-awaikeda-udatsu-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-yokaiyashiki",
@@ -1702,7 +1702,7 @@
     "coverImageId": "img-yokaiyashiki-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-konakijiji",
@@ -1723,7 +1723,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-hokosugi",
@@ -1744,7 +1744,7 @@
     "coverImageId": "img-hokosugi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-shiozukakogen",
@@ -1765,7 +1765,7 @@
     "coverImageId": "img-shiozukakogen-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-kurozoshitsugen",
@@ -1786,7 +1786,7 @@
     "coverImageId": "img-kurozoshitsugen-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-miune",
@@ -1828,7 +1828,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-tachino-chuokozosen",
@@ -1849,7 +1849,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-kenmijinja",
@@ -1870,7 +1870,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-heikeyashiki-minzoku",
@@ -1894,7 +1894,7 @@
     "coverImageId": "img-heikeyashiki-minzoku-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-takaharakumanojinja",
@@ -1918,7 +1918,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-nonakanoshimizu",
@@ -1939,7 +1939,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-toganokijaya",
@@ -1963,7 +1963,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-hidehirazakura",
@@ -2005,7 +2005,7 @@
     "coverImageId": "img-tokeijinja-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-watarase-onsen",
@@ -2026,7 +2026,7 @@
     "coverImageId": "img-watarase-onsen-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-ryujin-onsen",
@@ -2047,7 +2047,7 @@
     "coverImageId": "img-ryujin-onsen-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-myohozan-amidaji",
@@ -2152,7 +2152,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-kamitoiya",
@@ -2176,7 +2176,7 @@
     "coverImageId": "img-kamitoiya-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-nakamuratei",
@@ -2200,7 +2200,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-narakawa-minzoku",
@@ -2221,7 +2221,7 @@
     "coverImageId": "img-narakawa-minzoku-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-nihyakujizo",
@@ -2356,7 +2356,7 @@
     "coverImageId": "img-magome-wakihonjin-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-shimizuya",
@@ -2377,7 +2377,7 @@
     "coverImageId": "img-shimizuya-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-eishoji",
@@ -2464,7 +2464,7 @@
     "coverImageId": "img-seigantoji-sanjunoto-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-bentenjima",
@@ -2485,7 +2485,7 @@
     "coverImageId": "img-bentenjima-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-myooin",
@@ -2506,7 +2506,7 @@
     "coverImageId": "img-myooin-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-saizenin",
@@ -2572,7 +2572,7 @@
     "coverImageId": "img-nishimurake-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-chapmantei",
@@ -2593,7 +2593,7 @@
     "coverImageId": "img-chapmantei-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-shingu-rekimin",
@@ -2617,7 +2617,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-shirakawago-ogimachi",
@@ -2668,7 +2668,7 @@
     "coverImageId": "img-wadake-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-kandake",
@@ -2692,7 +2692,7 @@
     "coverImageId": "img-kandake-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-nagaseke",
@@ -2716,7 +2716,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-myozenji",
@@ -2740,7 +2740,7 @@
     "coverImageId": "img-myozenji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-minkaen",
@@ -2764,7 +2764,7 @@
     "coverImageId": "img-minkaen-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-kyutoyamake",
@@ -2788,7 +2788,7 @@
     "coverImageId": "img-kyutoyamake-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-ainokura",
@@ -2812,7 +2812,7 @@
     "coverImageId": "img-ainokura-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-suganuma",
@@ -2836,7 +2836,7 @@
     "coverImageId": "img-suganuma-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-iwaseke",
@@ -2884,7 +2884,7 @@
     "coverImageId": "img-gyotokuji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-murakamike",
@@ -3002,7 +3002,7 @@
     "coverImageId": "img-sanjingosaiden-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-haguro-gojunoto",
@@ -3051,7 +3051,7 @@
     "coverImageId": "img-haguro-ishidan-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-haguro-zuishinmon",
@@ -3117,7 +3117,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-dewasanzan-museum",
@@ -3138,7 +3138,7 @@
     "coverImageId": "img-dewasanzan-museum-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-gassanhongu",
@@ -3163,7 +3163,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-midagahara",
@@ -3184,7 +3184,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-chichu",
@@ -3205,7 +3205,7 @@
     "coverImageId": "img-chichu-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-leeufan",
@@ -3226,7 +3226,7 @@
     "coverImageId": "img-leeufan-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-benessehouse",
@@ -3247,7 +3247,7 @@
     "coverImageId": "img-benessehouse-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-ieproject",
@@ -3271,7 +3271,7 @@
     "coverImageId": "img-ieproject-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-andomuseum",
@@ -3292,7 +3292,7 @@
     "coverImageId": "img-andomuseum-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-iloveyu",
@@ -3313,7 +3313,7 @@
     "coverImageId": "img-iloveyu-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-nnmoa",
@@ -3334,7 +3334,7 @@
     "coverImageId": "img-nnmoa-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-teshima-artmuseum",
@@ -3355,7 +3355,7 @@
     "coverImageId": "img-teshima-artmuseum-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-boltanski",
@@ -3376,7 +3376,7 @@
     "coverImageId": "img-boltanski-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-teshima-yokoohouse",
@@ -3397,7 +3397,7 @@
     "coverImageId": "img-teshima-yokoohouse-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-shiratani",
@@ -3418,7 +3418,7 @@
     "coverImageId": "img-shiratani-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-yakusugiland",
@@ -3439,7 +3439,7 @@
     "coverImageId": "img-yakusugiland-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-jomonsugi",
@@ -3460,7 +3460,7 @@
     "coverImageId": "img-jomonsugi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-wilsonkabu",
@@ -3481,7 +3481,7 @@
     "coverImageId": "img-wilsonkabu-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-kigensugi",
@@ -3502,7 +3502,7 @@
     "coverImageId": "img-kigensugi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-miyanouradake",
@@ -3523,7 +3523,7 @@
     "coverImageId": "img-miyanouradake-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-ookonotaki",
@@ -3544,7 +3544,7 @@
     "coverImageId": "img-ookonotaki-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-senpironotaki",
@@ -3565,7 +3565,7 @@
     "coverImageId": "img-senpironotaki-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-torokinotaki",
@@ -3586,7 +3586,7 @@
     "coverImageId": "img-torokinotaki-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-nagatainakahama",
@@ -3607,7 +3607,7 @@
     "coverImageId": "img-nagatainakahama-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-seiburindo",
@@ -3628,7 +3628,7 @@
     "coverImageId": "img-seiburindo-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-hirauchikaichu",
@@ -3649,7 +3649,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-yakusugimuseum",
@@ -3670,7 +3670,7 @@
     "coverImageId": "img-yakusugimuseum-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-yakushimarekimin",
@@ -3691,7 +3691,7 @@
     "coverImageId": "img-yakushimarekimin-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-sidotti",
@@ -3712,7 +3712,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-ushidokomoisho",
@@ -3733,7 +3733,7 @@
     "coverImageId": "img-ushidokomoisho-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-yudomari",
@@ -3754,7 +3754,7 @@
     "coverImageId": "img-yudomari-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-ouchijuku",
@@ -3778,7 +3778,7 @@
     "coverImageId": "img-ouchijuku-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-oirasekeiryu",
@@ -3799,7 +3799,7 @@
     "coverImageId": "img-oirasekeiryu-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-choshiotaki",
@@ -3904,7 +3904,7 @@
     "coverImageId": "img-tsurunoyu-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-senkoji",
@@ -3925,7 +3925,7 @@
     "coverImageId": "img-senkoji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-senkojikoen",
@@ -3946,7 +3946,7 @@
     "coverImageId": "img-senkojikoen-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-nekonohosomichi",
@@ -3970,7 +3970,7 @@
     "coverImageId": "img-nekonohosomichi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-onomichihondori",
@@ -3994,7 +3994,7 @@
     "coverImageId": "img-onomichihondori-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-jodoji",
@@ -4015,7 +4015,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-saikokuji",
@@ -4036,7 +4036,7 @@
     "coverImageId": "img-saikokuji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-onomichiu2",
@@ -4078,7 +4078,7 @@
     "coverImageId": "img-onomichimuseum-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-saijosakagura",
@@ -4102,7 +4102,7 @@
     "coverImageId": "img-saijosakagura-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-kamotsuru",
@@ -4123,7 +4123,7 @@
     "coverImageId": "img-kamotsuru-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-taketomishuraku",
@@ -4147,7 +4147,7 @@
     "coverImageId": "img-taketomishuraku-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-kaijihama",
@@ -4168,7 +4168,7 @@
     "coverImageId": "img-kaijihama-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-hishionosato",
@@ -4193,7 +4193,7 @@
     "coverImageId": "img-hishionosato-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-yamaroku",
@@ -4217,7 +4217,7 @@
     "coverImageId": "img-yamaroku-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-marukinkinenkan",
@@ -4241,7 +4241,7 @@
     "coverImageId": "img-marukinkinenkan-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-yobukoasaichi",
@@ -4289,7 +4289,7 @@
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-kitakataasara",
@@ -4313,7 +4313,7 @@
     "coverImageId": "img-kitakataasara-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-taihoan",
@@ -4334,7 +4334,7 @@
     "coverImageId": "img-taihoan-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-tsuen",
@@ -4358,7 +4358,7 @@
     "coverImageId": "img-tsuen-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-koshoji",
@@ -4379,7 +4379,7 @@
     "coverImageId": "img-koshoji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-miyagawaasaichi",
@@ -4403,7 +4403,7 @@
     "coverImageId": "img-miyagawaasaichi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-hakodateasaichi",
@@ -4427,7 +4427,7 @@
     "coverImageId": "img-hakodateasaichi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "spot-ginzanonsen",
@@ -4452,6 +4452,6 @@
     "coverImageId": "img-ginzanonsen-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-23"
   }
 ]

@@ -10,6 +10,7 @@ export const metadata: Metadata = pageMetadata({
   title: "ルート",
   description: "levart で紹介している場所をつないだ、回遊・旅行ルート。",
   path: paths.routes(),
+  index: getPublicDataset().routes.length > 0,
 })
 
 const Page = () => {
