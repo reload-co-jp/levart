@@ -13,8 +13,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-okunoin-2",
@@ -30,8 +30,8 @@
     "caveats": "暗い参道で不安を感じ、引き返しかけたと記述。",
     "effortReward": "怖さで引き返しかけたが、御廟まで進んで読経に加わったことを印象深く記述。",
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-okunoin-3",
@@ -47,8 +47,8 @@
     "caveats": "本文に「奥之院」の名称はなく、高野山の墓地として書かれている。",
     "effortReward": null,
     "spotMatchConfidence": "medium",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-okunoin-4",
@@ -64,8 +64,8 @@
     "caveats": "ツアー終了後は夜の参道を入口まで各自で戻る必要がある（石灯籠の明かりで道は分かる）と記述。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-tsumagojuku-1",
@@ -132,8 +132,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-tsumagojuku-5",
@@ -149,8 +149,8 @@
     "caveats": "周辺に熊がいるため熊よけの鈴の使用を勧めている。5月は雨が多いと記述。",
     "effortReward": null,
     "spotMatchConfidence": "medium",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-naraijuku-1",
@@ -166,8 +166,8 @@
     "caveats": "名古屋〜長野間の特急は奈良井に停まらず、塩尻か木曽福島で普通列車に乗り換える必要があると記述。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-naraijuku-2",
@@ -180,11 +180,11 @@
     "sentiment": "mixed",
     "evidenceSummary": "陶器や木の器の店は手頃な価格だったと記述する一方、土人形の店では作り手が亡くなり継ぐ人がいないと聞き、寂しく感じたと書いている。",
     "expectationGap": null,
-    "caveats": "写真のキャプションに、閉まっている家があると記載。",
+    "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-daimonzaka-1",
@@ -200,8 +200,8 @@
     "caveats": "石が欠けていたり不揃いだったりしてつまずきやすい。日曜日はバスの団体客で混雑していた。",
     "effortReward": "車で上まで行ける便利さと引き換えにしても、大門坂を歩くことは譲らなかったと記述。",
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-daimonzaka-2",
@@ -234,8 +234,8 @@
     "caveats": "雨の後は板が滑りやすい（一般的な注意として記載）。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-iya-kazurabashi-2",
@@ -251,8 +251,8 @@
     "caveats": "貴重品や手袋は事前にしまっておくよう勧めている。筆者は渡った橋の中で最も「怖い」と評価しているが、比較に奥祖谷の橋が含まれるかは本文から明確でない。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-magomejuku-1",
@@ -268,8 +268,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-magomejuku-2",
@@ -285,8 +285,8 @@
     "caveats": "道沿いの熊よけの鈴の音が頻繁に響き、冗談まじりに熊への不安を書いている。",
     "effortReward": null,
     "spotMatchConfidence": "medium",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-tsumagojuku-6",
@@ -302,8 +302,8 @@
     "caveats": "宿の夕食は献立を選べない形式で、馬刺しや昆虫食などが出ることがあるため、苦手な場合は事前に伝えるよう勧めている。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-okuiya-nijukazurabashi-1",
@@ -319,8 +319,8 @@
     "caveats": "ロープで引く木製の渡し（野猿）は訪問時に使えなかったと記述。途中の名頃かかしの里へ向かう道について、1台しか通れない狭い区間があると注意している。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-nachinotaki-1",
@@ -336,8 +336,8 @@
     "caveats": "記事中の拝観料（300円）・神盃の料金は公式情報と異なる場合がある。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-nagoro-kakashinosato-1",
@@ -353,8 +353,8 @@
     "caveats": "集落に入る道は1本で、車がすれ違えないほど狭い区間があると記述。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-nagoro-kakashinosato-2",
@@ -370,8 +370,8 @@
     "caveats": "途中の道には1台しか通れない狭い区間があり、後退や待避所への移動が必要になる場合があると注意している。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-ochiai-shuraku-1",
@@ -387,8 +387,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-danjogaran-1",
@@ -404,8 +404,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-kumanohongutaisha-1",
@@ -421,8 +421,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-oyunohara-1",
@@ -438,8 +438,8 @@
     "caveats": "大日越で湯の峰温泉へ歩くことも考えたが、日暮れまでに時間が足りずバスにしたと記述。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-seigantoji-1",
@@ -455,8 +455,8 @@
     "caveats": "本堂内は撮影禁止だったが、中の宝物も見るよう勧めている。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-seigantoji-2",
@@ -472,8 +472,8 @@
     "caveats": "記事中の三重塔の入館料（300円）は、青岸渡寺の公式情報（大人500円）と異なる。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-kumanonachitaisha-1",
@@ -489,8 +489,8 @@
     "caveats": "山の風があっても日差しが強く、長い石段で体力を消耗したと記述。",
     "effortReward": "車やタクシーで上まで来られることは分かっていても、大門坂を歩くことと引き換えにはしなかったと記述。",
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-tsurugisan-1",
@@ -506,8 +506,8 @@
     "caveats": "リフト沿いの登山道ではリフトの場内放送が聞こえるとしている。秋は非常に混むため、できれば平日に訪れるよう勧めている。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-nezamenotoko-1",
@@ -523,8 +523,8 @@
     "caveats": "信頼できる公共交通はないと思うと書いているが、Go! NAGANO は JR上松駅からバス・タクシーで5分（徒歩25分）と案内している。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-tsuboyu-1",
@@ -540,8 +540,8 @@
     "caveats": "本文の料金（大人750円）と時間（6:00〜21:30）は掲載当時のもので、現在の公式情報（大人800円、6:00〜21:00）と異なる。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-kamikurajinja-1",
@@ -557,8 +557,8 @@
     "caveats": "ロープウェイや緩やかな車道のような別の道はないため、足に自信のない人には訪れにくいと書いている（公式サイトは比較的なだらかな女坂も案内している）。",
     "effortReward": "positive",
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-kongobuji-1",
@@ -574,8 +574,8 @@
     "caveats": "本文の拝観時間（8:30〜16:00）は掲載当時のもので、現在の公式情報（8:30〜17:00、受付16:30まで）と異なる。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-kongobuji-2",
@@ -591,8 +591,8 @@
     "caveats": "主殿の内部の拝観については書かれていない。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-takijirioji-1",
@@ -608,8 +608,8 @@
     "caveats": "田辺市の地域活性化の取り組みのメンバーと同行した記事で、スポーツ用品メーカーのサイトに掲載されている。",
     "effortReward": "mixed",
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-takijirioji-2",
@@ -625,8 +625,8 @@
     "caveats": "バスや荷物配送の時間を合わせるのに気を使ったと書いている。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-chikatsuyuoji-1",
@@ -642,8 +642,8 @@
     "caveats": "近露王子そのものについての記述はなく、集落を通過した際の記述。",
     "effortReward": null,
     "spotMatchConfidence": "medium",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-tsugizakuraoji-1",
@@ -659,8 +659,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-hosshinmonoji-1",
@@ -676,8 +676,8 @@
     "caveats": "王子社そのものについての記述はない。",
     "effortReward": null,
     "spotMatchConfidence": "medium",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-fushiogamioji-1",
@@ -693,8 +693,8 @@
     "caveats": "茶店の営業日・時間は書かれていない。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-fushiogamioji-2",
@@ -710,8 +710,8 @@
     "caveats": "伏拝王子そのものについての記述は少ない。",
     "effortReward": null,
     "spotMatchConfidence": "medium",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-hosshinmonoji-2",
@@ -727,8 +727,8 @@
     "caveats": "人気のコースで、同じバスで数組が来たため先に出発してもらったと書いている。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-yunomineonsen-1",
@@ -744,8 +744,8 @@
     "caveats": "宿の名前は書かれていない。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-kawayuonsen-1",
@@ -761,8 +761,8 @@
     "caveats": "本格的な湯船を掘るには少なくとも5時間かかると書いている。ズボンの裾が汚れるため着替えを持参するよう勧めている。",
     "effortReward": "mixed",
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-fukushimasekisho-1",
@@ -778,8 +778,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-yamamuradaikan-1",
@@ -795,8 +795,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-kumanogawakawabune-1",
@@ -812,8 +812,8 @@
     "caveats": "乗船した旨の明示はない。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-toriitoge-1",
@@ -829,8 +829,8 @@
     "caveats": "霧氷は冬の朝の気象条件による。歩いた年は明記なし。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-koyasan-daimon-1",
@@ -846,8 +846,8 @@
     "caveats": "一覧ページの抜粋のみ確認。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-koyasan-daimon-2",
@@ -863,8 +863,8 @@
     "caveats": "一覧ページの抜粋のみ確認。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-kisohirasawa-1",
@@ -880,8 +880,8 @@
     "caveats": "県の公式観光サイトの取材記事。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-kongosanmaiin-1",
@@ -897,8 +897,8 @@
     "caveats": "一覧ページで確認できた範囲の要約。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-kongosanmaiin-2",
@@ -914,8 +914,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-kongosanmaiin-3",
@@ -931,8 +931,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-gyubadoji-1",
@@ -948,8 +948,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-iyakei-shonbenkozo-1",
@@ -965,8 +965,8 @@
     "caveats": "本文の渓谷描写は三好市公式観光サイトと同じ表現で、筆者自身の記述ではない可能性がある。体験に関する記述の多くはコメント欄の筆者の返信。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-wakihonjin-okuya-1",
@@ -982,8 +982,8 @@
     "caveats": "一覧ページの抜粋のみ確認。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-wakihonjin-okuya-2",
@@ -999,8 +999,8 @@
     "caveats": "一覧ページの抜粋のみ確認。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-tadachinotaki-1",
@@ -1016,8 +1016,8 @@
     "caveats": "手入れの行き届かない道で、壊れた橋がいくつかあると記す。車のほうがはるかに楽で、田立駅から登山口まではかなり遠いとしている。",
     "effortReward": "往復6.8km・5時間（利用者提供の値）。",
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-ouchijuku-1",
@@ -1033,8 +1033,8 @@
     "caveats": "店の多くが閉まった時間帯の体験。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-ouchijuku-2",
@@ -1050,8 +1050,8 @@
     "caveats": "冬期は雪道の運転に注意が必要との記述。訪問日の記載なし。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-oirasekeiryu-1",
@@ -1067,8 +1067,8 @@
     "caveats": "最盛期前でも混雑していたとの記述。",
     "effortReward": "全区間は数時間かかるため、バスを併用して体力に合わせて計画できるとしている。",
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-oirasekeiryu-2",
@@ -1084,8 +1084,8 @@
     "caveats": "筆者はホテルの招待で滞在。熊への注意を促す看板があったと記述。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-oirasekeiryu-3",
@@ -1101,8 +1101,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-choshiotaki-1",
@@ -1118,8 +1118,8 @@
     "caveats": "筆者はホテルの招待で滞在。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-choshiotaki-2",
@@ -1135,8 +1135,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-kumoinotaki-1",
@@ -1152,8 +1152,8 @@
     "caveats": "筆者はホテルの招待で滞在。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-kumoinotaki-2",
@@ -1169,8 +1169,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-ishigedo-1",
@@ -1186,8 +1186,8 @@
     "caveats": "筆者はホテルの招待で滞在。熊への注意看板あり。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-towadako-1",
@@ -1203,8 +1203,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-towadako-2",
@@ -1220,8 +1220,8 @@
     "caveats": "天候の影響を受けた体験。筆者はホテルの招待で滞在。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-tsurunoyu-1",
@@ -1237,8 +1237,8 @@
     "caveats": "川沿いの部屋は水音が大きいとの記述。予約は人気のため早めの手配が必要とし、毎月1日に6か月先の予約が始まると記載しているが、公式情報では未確認。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-onomichiu2-1",
@@ -1254,8 +1254,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-onomichihondori-1",
@@ -1271,8 +1271,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-onomichihondori-2",
@@ -1288,8 +1288,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-nekonohosomichi-1",
@@ -1305,8 +1305,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-nekonohosomichi-2",
@@ -1322,8 +1322,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-senkojikoen-1",
@@ -1339,8 +1339,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-senkojikoen-2",
@@ -1356,8 +1356,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-onomichimuseum-1",
@@ -1373,8 +1373,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-jodoji-1",
@@ -1390,8 +1390,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-saikokuji-1",
@@ -1407,8 +1407,8 @@
     "caveats": "歩きやすい靴が必要との記述。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-kamotsuru-1",
@@ -1424,8 +1424,8 @@
     "caveats": "記事内に送客による収益の開示あり。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-saijosakagura-1",
@@ -1441,8 +1441,8 @@
     "caveats": "通りの描写は一般的な紹介に近く、筆者の体験としての記述は限られる。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-taketomishuraku-1",
@@ -1458,8 +1458,8 @@
     "caveats": "筆者は星のや竹富島の招待で滞在。竹富町観光協会の掲載では新田観光の水牛車観光は休業中とされている。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-kaijihama-1",
@@ -1475,8 +1475,8 @@
     "caveats": "浜で食べ物を広げるとカラスや猫が寄ってくるとの記述。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-kaijihama-2",
@@ -1492,8 +1492,8 @@
     "caveats": "筆者は星のや竹富島の招待で滞在。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-yamaroku-1",
@@ -1509,8 +1509,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-yamaroku-2",
@@ -1526,8 +1526,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-marukinkinenkan-1",
@@ -1543,8 +1543,8 @@
     "caveats": "記載の入館料（210円）は公式情報（大人500円）と異なり、古い情報の可能性。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-hishionosato-1",
@@ -1560,8 +1560,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-yobukoasaichi-1",
@@ -1577,8 +1577,8 @@
     "caveats": "料理店のイカのコース料理を1人300ドル以上と記述しているが、金額は誤記の可能性があり未確認。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-yobukoasaichi-2",
@@ -1594,8 +1594,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-suehirokaeigura-1",
@@ -1611,8 +1611,8 @@
     "caveats": "復興庁の東北発信事業の記事。取材の手配関係は明記されていない。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-kitakataasara-1",
@@ -1628,8 +1628,8 @@
     "caveats": "特定の店（坂内食堂本店）のレビュー。体験の詳細は記述されていない。",
     "effortReward": null,
     "spotMatchConfidence": "medium",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-taketomishuraku-2",
@@ -1645,8 +1645,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-taihoan-1",
@@ -1662,8 +1662,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-taihoan-2",
@@ -1679,8 +1679,8 @@
     "caveats": "記載の料金（500円）は現在の公式料金と異なり、古い情報の可能性。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-taihoan-3",
@@ -1696,8 +1696,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-tsuen-1",
@@ -1713,8 +1713,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-koshoji-1",
@@ -1730,8 +1730,8 @@
     "caveats": "坐禅は事前予約して参加。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-miyagawaasaichi-1",
@@ -1747,8 +1747,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-miyagawaasaichi-2",
@@ -1764,8 +1764,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-miyagawaasaichi-3",
@@ -1781,8 +1781,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-hakodateasaichi-1",
@@ -1798,8 +1798,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-hakodateasaichi-2",
@@ -1815,8 +1815,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-hakodateasaichi-3",
@@ -1824,16 +1824,16 @@
     "spotId": "spot-hakodateasaichi",
     "firsthandStatus": "firsthand",
     "experienceType": "visit",
-    "experienceContext": "海鮮丼の朝食",
+    "experienceContext": "朝市を訪れ、海鮮を食べた",
     "aspectTagIds": ["localLife"],
     "sentiment": "positive",
-    "evidenceSummary": "タラバガニ、ウニ、鮭がのった海鮮丼を食べ、新鮮だったと記述。",
+    "evidenceSummary": "タラバガニ、ウニ、鮭など海鮮の種類が多く、海鮮丼も注文でき、どれも新鮮でおいしかったと記述。",
     "expectationGap": null,
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-hakodateasaichi-4",
@@ -1849,8 +1849,8 @@
     "caveats": null,
     "effortReward": null,
     "spotMatchConfidence": "medium",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "ev-ginzanonsen-1",
@@ -1858,7 +1858,7 @@
     "spotId": "spot-ginzanonsen",
     "firsthandStatus": "firsthand",
     "experienceType": "visit",
-    "experienceContext": "夏に仙台から大石田経由で日帰り",
+    "experienceContext": "夏、仙台滞在中に大石田経由で訪問",
     "aspectTagIds": ["quietness", "effortReward"],
     "sentiment": "positive",
     "evidenceSummary": "大石田から本数の少ないバスを乗り継いで訪れたと記述。夏は訪問者が少なく静かで、そば屋で食事をし、滝まで歩き、能登屋旅館前の赤い橋を人通りのない状態で撮影できたとしている。",
@@ -1866,7 +1866,7 @@
     "caveats": "バスの本数が少なく、時刻の事前確認が必要。冬季は混雑と交通規制がある。",
     "effortReward": null,
     "spotMatchConfidence": "high",
-    "reviewStatus": "unreviewed",
-    "checkedAt": null
+    "reviewStatus": "approved",
+    "checkedAt": "2026-12-23"
   }
 ]
