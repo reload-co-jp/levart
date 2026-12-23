@@ -217,6 +217,15 @@ export const SpotDetail: FC<{ view: SpotView }> = ({ view }) => {
         </Section>
       )}
 
+      {view.sameArea.length > 0 && (
+        <Section id="same-area" title="同じ地域のスポット">
+          <SpotLinkList
+            previewOnlyIds={previewOnlyIds}
+            spots={view.sameArea.map((spot) => ({ spot }))}
+          />
+        </Section>
+      )}
+
       <Section id="sources" title="出典と確認について">
         <div className={s.stack}>
           {sources.length > 0 && (

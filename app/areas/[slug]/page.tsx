@@ -11,7 +11,7 @@ import { getPublicDataset } from "@/lib/data/production"
 import { areasWithContent } from "@/lib/data/public-dataset"
 import { listSpotSummaries } from "@/lib/data/spot-view"
 import { buildAreaView } from "@/lib/data/views"
-import { firstSpotImage, pageMetadata, withPrefecture } from "@/lib/metadata"
+import { areaMetadataText, firstSpotImage, pageMetadata } from "@/lib/metadata"
 import { paths, staticSlugParams } from "@/lib/routing"
 import { JsonLd } from "@/components/elements/json-ld"
 import { breadcrumbJsonLd } from "@/lib/structured-data"
@@ -23,9 +23,6 @@ export const dynamicParams = false
 export const generateStaticParams = async () =>
   staticSlugParams(areasWithContent(getPublicDataset()).map((a) => a.slug))
 
-const describe = (name: string, description: string | null) =>
-  description ?? `${name}で levart が紹介している場所・記事・ルート。`
-
 export const generateMetadata = async ({
   params,
 }: Props): Promise<Metadata> => {
@@ -33,8 +30,7 @@ export const generateMetadata = async ({
   const view = buildAreaView(pub, (await params).slug)
   if (!view) return { robots: { index: false } }
   return pageMetadata({
-    title: withPrefecture(pub, view.area.name, view.area.id),
-    description: describe(view.area.name, view.area.description),
+    ...areaMetadataText(pub, view.area, view.spots),
     path: paths.area(view.area.slug),
     image: firstSpotImage(pub, view.spots),
   })

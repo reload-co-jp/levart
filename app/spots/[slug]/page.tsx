@@ -4,7 +4,12 @@ import { JsonLd } from "@/components/elements/json-ld"
 import { SpotDetail } from "@/components/sections/spot/spot-detail"
 import { getPublicDataset } from "@/lib/data/production"
 import { buildSpotView, findPublicSpot } from "@/lib/data/spot-view"
-import { firstSpotImage, pageMetadata, spotTitle } from "@/lib/metadata"
+import {
+  firstSpotImage,
+  pageMetadata,
+  spotDescription,
+  spotTitle,
+} from "@/lib/metadata"
 import { paths, staticSlugParams } from "@/lib/routing"
 import { breadcrumbJsonLd, spotJsonLd } from "@/lib/structured-data"
 
@@ -24,7 +29,7 @@ export const generateMetadata = async ({
   if (!spot) return { robots: { index: false } }
   return pageMetadata({
     title: spotTitle(pub, spot),
-    description: spot.summary,
+    description: spotDescription(pub, spot),
     path: paths.spot(spot.slug),
     image: firstSpotImage(pub, [spot]),
     article: { modifiedTime: spot.updatedAt },

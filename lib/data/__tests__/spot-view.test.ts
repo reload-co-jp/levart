@@ -1,7 +1,11 @@
 // @vitest-environment node
 import { describe, expect, it } from "vitest"
 import { createPublicDataset } from "../public-dataset"
-import { buildSpotView, listSpotSummaries } from "../spot-view"
+import {
+  buildSpotView,
+  findSameAreaSpots,
+  listSpotSummaries,
+} from "../spot-view"
 import { NOW, loadFixtures } from "./helpers"
 
 const pub = () => createPublicDataset(loadFixtures(), NOW)
@@ -61,6 +65,24 @@ describe("buildSpotView", () => {
     const view = buildSpotView(pub(), "fx-spot-b")!
     expect(view.evidence).toEqual([])
     expect(view.coverImage).toBeNull() // rights not cleared
+  })
+})
+
+describe("findSameAreaSpots", () => {
+  it("widens to parent areas and leaves out the spot and excluded ones", () => {
+    const p = pub()
+    const spot = p.spots.find((s) => s.slug === "fx-spot-a")!
+    expect(findSameAreaSpots(p, spot).map((s) => s.slug)).toEqual(["fx-spot-b"])
+    expect(findSameAreaSpots(p, spot, new Set(["fx-spot-city"]))).toEqual([])
+  })
+
+  it("starts after the spot itself and wraps around", () => {
+    const p = pub()
+    const [base] = p.spots
+    const spots = ["1", "2", "3"].map((id) => ({ ...base, id }))
+    expect(
+      findSameAreaSpots({ ...p, spots }, spots[1]).map((s) => s.id)
+    ).toEqual(["3", "1"])
   })
 })
 
