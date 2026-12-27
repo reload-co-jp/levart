@@ -4,8 +4,8 @@
   "description": "外からの視点で新しい旅と価値観を「再」発見する国内旅行メディア",
   "type": "module",
   "scripts": {
-    "dev": "next dev",
-    "build": "pnpm validate:data && next build && pnpm check:links",
+    "dev": "pnpm images:variants && next dev",
+    "build": "pnpm validate:data && pnpm images:variants && next build && pnpm check:links",
     "start": "next start",
     "lint": "eslint",
     "format": "prettier --write .",
@@ -14,6 +14,7 @@
     "validate:data": "tsx scripts/validate-data.ts",
     "check:links": "tsx scripts/check-links.ts",
     "images:size": "tsx scripts/image-sizes.ts",
+    "images:variants": "tsx scripts/image-variants.ts",
     "images:commons": "tsx scripts/commons-images.ts",
     "data:status": "tsx scripts/data-status.ts",
     "test": "vitest run",
@@ -49,6 +50,7 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "jsdom": "^31.3.0",
     "prettier": "^3.10.2",
+    "sharp": "0.35.6",
     "tsx": "^4.23.15",
     "typescript-eslint": "^8.75.0",
     "vitest": "^5.1.2"

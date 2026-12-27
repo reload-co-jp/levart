@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { Breadcrumbs } from "@/components/elements/breadcrumbs"
 import * as page from "@/components/elements/page.css"
 import { PageHeader } from "@/components/elements/page-header"
 import { ArticleList } from "@/components/sections/lists/lists"
@@ -19,7 +20,8 @@ const Page = () => {
   const articles = listArticles(pub)
   return (
     <div className={page.container}>
-      <PageHeader title="記事" />
+      <Breadcrumbs items={[{ name: "記事", path: paths.articles() }]} />
+      <PageHeader title="国内旅行の記事" />
       {articles.length > 0 ? (
         <ArticleList
           articles={articles}

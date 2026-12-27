@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import Link from "next/link"
+import { Breadcrumbs } from "@/components/elements/breadcrumbs"
 import * as page from "@/components/elements/page.css"
 import { PageHeader } from "@/components/elements/page-header"
 import { getPublicDataset } from "@/lib/data/production"
@@ -30,6 +31,7 @@ const Page = () => {
   const roots = buildAreaIndex(getPublicDataset())
   return (
     <div className={page.container}>
+      <Breadcrumbs items={[{ name: "地域", path: paths.areas() }]} />
       <PageHeader
         title="地域から探す"
         lead="掲載中のスポットや記事がある地域を表示しています。"

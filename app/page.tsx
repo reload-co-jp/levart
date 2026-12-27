@@ -1,28 +1,46 @@
+import type { Metadata } from "next"
 import Link from "next/link"
 import { FC } from "react"
 import { JsonLd } from "@/components/elements/json-ld"
 import { Section } from "@/components/elements/section"
+import { StoredImage } from "@/components/elements/stored-image"
 import * as page from "@/components/elements/page.css"
 import {
   ArticleList,
   AreaLinks,
+  GenreLinks,
   RouteList,
 } from "@/components/sections/lists/lists"
 import { ThemeList } from "@/components/sections/lists/theme-list"
 import { SpotIndex } from "@/components/sections/spot/spot-index"
 import { getPublicDataset } from "@/lib/data/production"
-import { listSpotSummaries } from "@/lib/data/spot-view"
-import { buildHomeView } from "@/lib/data/views"
+import { listSpotCards } from "@/lib/data/spot-view"
+import { buildHomeView, imageById } from "@/lib/data/views"
+import { pageMetadata } from "@/lib/metadata"
 import { paths } from "@/lib/routing"
-import { SITE_SUBCOPY } from "@/lib/site"
+import { SITE_DESCRIPTION, SITE_SUBCOPY, SITE_TITLE } from "@/lib/site"
 import { websiteJsonLd } from "@/lib/structured-data"
 import * as s from "./page.css"
 
-const PILLARS = [
-  { name: "Discover", text: "世界や地域の視点から、新しい魅力を発見する。" },
-  { name: "Reframe", text: "当たり前だと思っていた日本の価値を捉え直す。" },
-  { name: "Explore", text: "発見を、実際の旅や体験につなげる。" },
-]
+/** The newest article that has a cover photo, shown in the hero. */
+const heroOf = (pub: ReturnType<typeof getPublicDataset>) => {
+  for (const article of buildHomeView(pub).articles) {
+    const image = imageById(pub, article.coverImageId)
+    if (image) return { article, image }
+  }
+  return null
+}
+
+export const generateMetadata = (): Metadata => ({
+  ...pageMetadata({
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    path: paths.home(),
+    image: heroOf(getPublicDataset())?.image,
+  }),
+  // The site name is already part of the title.
+  title: { absolute: SITE_TITLE },
+})
 
 const More: FC<{ href: string; children: string }> = ({ href, children }) => (
   <p className={s.more}>
@@ -35,32 +53,48 @@ const More: FC<{ href: string; children: string }> = ({ href, children }) => (
 const Page: FC = () => {
   const pub = getPublicDataset()
   const home = buildHomeView(pub)
-  const spotIds = new Set(home.spots.map((sp) => sp.id))
-  const spotItems = listSpotSummaries(pub).filter((i) => spotIds.has(i.spot.id))
+  const hero = heroOf(pub)
+  const spotItems = listSpotCards(pub, home.spots)
   const hasContent = home.spots.length > 0 || home.articles.length > 0
 
   return (
     <>
       <JsonLd data={websiteJsonLd()} />
-      <section className={s.hero}>
-        <h1 className={s.heading}>{SITE_SUBCOPY}</h1>
-        <p className={s.lead}>
-          海外メディアや旅行者の体験、地域の歴史・文化・自然など複数の視点から、日本の場所や旅の価値を捉え直します。
-        </p>
-        <span className={s.scroll} aria-hidden="true" lang="en">
-          SCROLL
-        </span>
-      </section>
-      <ul className={s.pillars}>
-        {PILLARS.map((p) => (
-          <li key={p.name} className={s.pillar}>
-            <p className={s.pillarName} lang="en">
-              {p.name}
+      <section className={hero ? s.heroWithImage : s.hero}>
+        <div className={s.heroText}>
+          <h1 className={s.heading}>{SITE_SUBCOPY}</h1>
+          <p className={s.lead}>
+            海外メディアや旅行者の体験、地域の歴史・文化・自然。複数の視点から日本の観光スポットを捉え直す、国内旅行メディアです。
+          </p>
+          {hasContent && (
+            <p className={s.actions}>
+              <Link href={paths.areas()} className={s.primary}>
+                地域から探す
+              </Link>
+              <Link href={paths.spots()} className={s.secondary}>
+                スポット一覧
+              </Link>
             </p>
-            <p className={s.pillarText}>{p.text}</p>
-          </li>
-        ))}
-      </ul>
+          )}
+        </div>
+        {hero && (
+          <figure className={s.heroFigure}>
+            <StoredImage
+              image={hero.image}
+              className={s.heroImage}
+              priority
+              sizes="(min-width: 72em) 536px, (min-width: 48em) 46vw, 92vw"
+            />
+            <figcaption className={s.heroCaption}>
+              <Link href={paths.article(hero.article.slug)}>
+                {hero.article.title}
+              </Link>
+              <br />
+              {hero.image.creditText}（{hero.image.license}）
+            </figcaption>
+          </figure>
+        )}
+      </section>
 
       {!hasContent && (
         <p className={s.emptyState}>
@@ -70,8 +104,18 @@ const Page: FC = () => {
 
       {hasContent && (
         <div className={page.container}>
+          {home.areas.length > 0 && (
+            <Section id="home-areas" title="都道府県から探す">
+              <AreaLinks areas={home.areas} label="都道府県" />
+            </Section>
+          )}
+          {home.genres.length > 0 && (
+            <Section id="home-genres" title="ジャンルから探す">
+              <GenreLinks genres={home.genres} label="ジャンル" />
+            </Section>
+          )}
           {home.articles.length > 0 && (
-            <Section centered id="home-articles" title="新しい記事">
+            <Section id="home-articles" title="新しい記事">
               <ArticleList
                 previewOnlyIds={pub.preview?.previewOnlyIds}
                 articles={home.articles}
@@ -81,32 +125,31 @@ const Page: FC = () => {
             </Section>
           )}
           {spotItems.length > 0 && (
-            <Section centered id="home-spots" title="最近更新したスポット">
+            <Section id="home-spots" title="最近更新したスポット">
               <SpotIndex items={spotItems} headingLevel="h3" />
-              <More href={paths.spots()}>
-                スポット一覧へ（ジャンル・体験価値で探す）
-              </More>
+              <More href={paths.spots()}>スポット一覧へ</More>
             </Section>
           )}
           {home.themes.length > 0 && (
-            <Section centered id="home-themes" title="特集">
+            <Section id="home-themes" title="特集">
               <ThemeList themes={home.themes} />
             </Section>
           )}
-          {home.areas.length > 0 && (
-            <Section centered id="home-areas" title="地域から探す">
-              <AreaLinks areas={home.areas} label="地域" />
-              <More href={paths.areas()}>地域一覧へ</More>
-            </Section>
-          )}
           {home.routes.length > 0 && (
-            <Section centered id="home-routes" title="ルート">
+            <Section id="home-routes" title="ルート">
               <RouteList
                 previewOnlyIds={pub.preview?.previewOnlyIds}
                 routes={home.routes}
               />
             </Section>
           )}
+          <Section id="home-about" title="levartについて">
+            <p>
+              levart（travel
+              の逆読み）は、当たり前だと思っていた日本の価値を、外からの視点と確認できた出典をもとに捉え直すメディアです。体験談・事実・編集部の解釈を区別して掲載しています。
+            </p>
+            <More href={paths.about()}>編集方針を読む</More>
+          </Section>
         </div>
       )}
     </>

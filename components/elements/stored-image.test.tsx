@@ -32,6 +32,23 @@ describe("StoredImage", () => {
     expect(img).toHaveAttribute("src", "/images/fx.jpg")
   })
 
+  it("offers the smaller copies that exist for its size", () => {
+    render(<StoredImage image={image()} sizes="50vw" />)
+    const img = screen.getByAltText("【架空】代替テキスト")
+    expect(img).toHaveAttribute(
+      "srcset",
+      "/images-generated/480/fx.webp 480w, /images-generated/960/fx.webp 960w, /images/fx.jpg 1200w"
+    )
+    expect(img).toHaveAttribute("sizes", "50vw")
+  })
+
+  it("offers no copies for small images", () => {
+    render(<StoredImage image={image({ width: 400, height: 300 })} />)
+    expect(screen.getByAltText("【架空】代替テキスト")).not.toHaveAttribute(
+      "srcset"
+    )
+  })
+
   it("reserves a fallback box when the size is unknown", () => {
     render(
       <StoredImage

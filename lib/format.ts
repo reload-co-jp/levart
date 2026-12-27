@@ -29,6 +29,17 @@ export const factTypeLabels: Record<FactType, string> = {
   other: "その他",
 }
 
+const HEADLINE_FACTS: FactType[] = ["access", "fee", "openingHours"]
+
+/**
+ * What a page can answer about a visit, e.g. `アクセス・料金`. Names only
+ * the kinds of facts given, so that a title never promises missing ones.
+ */
+export const factHeadline = (facts: { factType: FactType }[]): string =>
+  HEADLINE_FACTS.filter((type) => facts.some((f) => f.factType === type))
+    .map((type) => factTypeLabels[type])
+    .join("・")
+
 export const firsthandLabels = {
   firsthand: "投稿者自身の体験",
   secondhand: "伝聞・引用",

@@ -27,12 +27,14 @@ globalStyle(`${body} h2`, {
   marginTop: vars.space.xl,
   fontFamily: vars.font.rounded,
   fontSize: vars.fontSize.xl,
+  fontWeight: 500,
   lineHeight: 1.5,
 })
 globalStyle(`${body} h3`, {
   marginTop: vars.space.lg,
   fontFamily: vars.font.rounded,
   fontSize: vars.fontSize.lg,
+  fontWeight: 500,
 })
 globalStyle(`${body} blockquote`, {
   paddingLeft: vars.space.md,

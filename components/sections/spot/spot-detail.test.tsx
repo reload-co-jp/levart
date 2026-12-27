@@ -54,7 +54,7 @@ describe("SpotDetail", () => {
 
   it("marks facts that need re-checking", () => {
     render(<SpotDetail view={viewFor("fx-spot-a")} />)
-    const visit = screen.getByRole("region", { name: "訪問のための情報" })
+    const visit = screen.getByRole("region", { name: "料金・営業時間" })
     expect(within(visit).getAllByText("要再確認")).toHaveLength(1)
     expect(within(visit).getByText(/最終確認 2026年1月1日/)).toBeInTheDocument()
     expect(within(visit).getByText(/確認 2026年11月1日/)).toBeInTheDocument()
@@ -98,12 +98,31 @@ describe("spotJsonLd", () => {
       "@type": "PostalAddress",
       addressCountry: "JP",
       addressRegion: "【架空】テスト県",
+      addressLocality: "【架空】テスト市",
     })
     expect(JSON.stringify(data)).not.toMatch(/rating|review/i)
   })
 })
 
 describe("SpotDetail related content", () => {
+  it("lists its sections and links genres and breadcrumbs", () => {
+    render(<SpotDetail view={viewFor("fx-spot-a")} />)
+    const toc = screen.getByRole("navigation", { name: "このページの内容" })
+    for (const link of within(toc).getAllByRole("link")) {
+      const id = link.getAttribute("href")!.slice(1)
+      expect(document.getElementById(id)).toHaveTextContent(link.textContent!)
+    }
+    expect(screen.getByRole("link", { name: "【架空】自然" })).toHaveAttribute(
+      "href",
+      expect.stringMatching(/^\/genres\/fx-nature\/?$/)
+    )
+    const crumbs = screen.getByRole("navigation", { name: "パンくずリスト" })
+    expect(within(crumbs).getByText("【架空】fx-spot-a")).toHaveAttribute(
+      "aria-current",
+      "page"
+    )
+  })
+
   it("links areas, nearby spots, articles and routes", () => {
     render(<SpotDetail view={viewFor("fx-spot-a")} />)
     expect(

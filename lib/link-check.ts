@@ -8,11 +8,17 @@ const listHtml = (dir: string): string[] =>
     return e.name.endsWith(".html") ? [full] : []
   })
 
-/** Internal (root-relative) href/src values in an HTML string. */
+/** Internal (root-relative) href/src/srcset values in an HTML string. */
 export const extractInternalTargets = (html: string): string[] => {
   const targets = new Set<string>()
   for (const m of html.matchAll(/\s(?:href|src)="(\/[^"#?]*)/g)) {
     if (!m[1].startsWith("//")) targets.add(decodeURI(m[1]))
+  }
+  for (const m of html.matchAll(/\ssrcset="([^"]*)"/gi)) {
+    for (const candidate of m[1].split(",")) {
+      const url = candidate.trim().split(/\s+/)[0]
+      if (/^\/(?!\/)/.test(url)) targets.add(decodeURI(url))
+    }
   }
   return [...targets]
 }

@@ -6,6 +6,7 @@ import {
   spotsInArea,
 } from "./public-dataset"
 import { type NearbySpot, findNearbySpots } from "./geo"
+import { type SpotCard, toSpotCard } from "./spot-card"
 import { isFactShownAsCurrent } from "./spot-fact"
 import type {
   Area,
@@ -47,6 +48,8 @@ export type SpotView = {
   nearby: NearbySpot[]
   /** Other public spots in the same municipality, then the same prefecture. */
   sameArea: Spot[]
+  /** The same spots as cards. */
+  sameAreaCards: SpotCard[]
   /** Latest check date across evidence, sources and shown facts. */
   lastCheckedAt: string | null
   /** Preview mode only: records on this page that are not public yet. */
@@ -135,6 +138,11 @@ export const buildSpotView = (
   ].filter((a): a is Area => !!a)
 
   const nearby = findNearbySpots(spot, pub.spots)
+  const sameArea = findSameAreaSpots(
+    pub,
+    spot,
+    new Set(nearby.map((n) => n.spot.id))
+  )
 
   return {
     spot,
@@ -152,11 +160,8 @@ export const buildSpotView = (
     ),
     routes: pub.routes.filter((r) => r.stops.some((s) => s.spotId === spot.id)),
     nearby,
-    sameArea: findSameAreaSpots(
-      pub,
-      spot,
-      new Set(nearby.map((n) => n.spot.id))
-    ),
+    sameArea,
+    sameAreaCards: sameArea.map((s) => toSpotCard(summarizeSpot(pub, s))),
     lastCheckedAt: latest([
       ...evidence.map((ev) => ev.checkedAt),
       ...sources.map((s) => s.checkedAt),
@@ -165,6 +170,23 @@ export const buildSpotView = (
     previewOnlyIds: pub.preview?.previewOnlyIds ?? new Set(),
   }
 }
+
+const summarizeSpot = (pub: PublicDataset, spot: Spot) => ({
+  spot,
+  areaPath: [
+    ...pub.areaTree.ancestorsOf(spot.areaId),
+    pub.areaTree.byId.get(spot.areaId),
+  ].filter((a): a is Area => !!a),
+  coverImage: pub.images.find((i) => i.id === spot.coverImageId) ?? null,
+  /** Preview mode only: the spot is not public yet. */
+  previewOnly: pub.preview?.previewOnlyIds.has(spot.id) ?? false,
+  /** Experience values mentioned in this spot's public evidence. */
+  aspectTagIds: [
+    ...new Set(evidenceForSpot(pub, spot.id).flatMap((ev) => ev.aspectTagIds)),
+  ],
+})
+
+export type SpotSummary = ReturnType<typeof summarizeSpot>
 
 /** Spots for the index page, ordered by area then name. */
 export const listSpotSummaries = (pub: PublicDataset) => {
@@ -175,22 +197,16 @@ export const listSpotSummaries = (pub: PublicDataset) => {
         (areaOrder.get(a.areaId) ?? 0) - (areaOrder.get(b.areaId) ?? 0) ||
         a.name.localeCompare(b.name, "ja")
     )
-    .map((spot) => ({
-      spot,
-      areaPath: [
-        ...pub.areaTree.ancestorsOf(spot.areaId),
-        pub.areaTree.byId.get(spot.areaId),
-      ].filter((a): a is Area => !!a),
-      coverImage: pub.images.find((i) => i.id === spot.coverImageId) ?? null,
-      /** Preview mode only: the spot is not public yet. */
-      previewOnly: pub.preview?.previewOnlyIds.has(spot.id) ?? false,
-      /** Experience values mentioned in this spot's public evidence. */
-      aspectTagIds: [
-        ...new Set(
-          evidenceForSpot(pub, spot.id).flatMap((ev) => ev.aspectTagIds)
-        ),
-      ],
-    }))
+    .map((spot) => summarizeSpot(pub, spot))
 }
 
-export type SpotSummary = ReturnType<typeof listSpotSummaries>[number]
+/** Cards for listing pages; `spots` narrows them, keeping the list order. */
+export const listSpotCards = (
+  pub: PublicDataset,
+  spots: Spot[] = pub.spots
+): SpotCard[] => {
+  const ids = new Set(spots.map((s) => s.id))
+  return listSpotSummaries(pub)
+    .filter((i) => ids.has(i.spot.id))
+    .map(toSpotCard)
+}

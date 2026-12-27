@@ -5,6 +5,7 @@ import { NOW, loadFixtures } from "./data/__tests__/helpers"
 import {
   areaMetadataText,
   firstSpotImage,
+  genreMetadataText,
   pageMetadata,
   spotDescription,
   spotTitle,
@@ -52,8 +53,16 @@ describe("pageMetadata", () => {
 })
 
 describe("spotTitle", () => {
-  it("adds the prefecture the spot lies in", () => {
+  it("adds the prefecture and the practical information shown", () => {
     const p = pub()
+    const spot = p.spots.find((s) => s.slug === "fx-spot-a")!
+    expect(spotTitle(p, spot)).toBe(
+      `${spot.name}（【架空】テスト県）の料金・営業時間`
+    )
+  })
+
+  it("promises no practical information when there is none", () => {
+    const p = { ...pub(), spotFacts: [] }
     const spot = p.spots.find((s) => s.slug === "fx-spot-a")!
     expect(spotTitle(p, spot)).toBe(`${spot.name}（【架空】テスト県）`)
   })
@@ -98,6 +107,17 @@ describe("areaMetadataText", () => {
     )
     expect(text.description).toContain("5件を紹介。a、b、c、dなどの")
     expect(areaMetadataText(p, area, []).title).not.toContain("スポット")
+  })
+})
+
+describe("genreMetadataText", () => {
+  it("names the prefectures and spots it lists", () => {
+    const p = pub()
+    const text = genreMetadataText(p, p.genres[0], p.spots)
+    expect(text.title).toBe(
+      "【架空】自然の国内旅行スポット（【架空】テスト県）"
+    )
+    expect(text.description).toContain("スポット2件")
   })
 })
 

@@ -1,23 +1,8 @@
-import { globalStyle, style } from "@vanilla-extract/css"
+import { style } from "@vanilla-extract/css"
 import { media, vars } from "@/styles/tokens.css"
 
 export const header = style({
-  paddingBlock: `${vars.space.xl} ${vars.space.lg}`,
-})
-
-export const breadcrumb = style({
-  display: "flex",
-  flexWrap: "wrap",
-  gap: vars.space.sm,
-  listStyle: "none",
-  padding: 0,
-  color: vars.color.inkMuted,
-  fontSize: vars.fontSize.sm,
-})
-
-globalStyle(`${breadcrumb} > li + li::before`, {
-  content: '"/"',
-  marginRight: vars.space.sm,
+  paddingBlock: `${vars.space.lg} ${vars.space.md}`,
 })
 
 export const name = style({
@@ -37,8 +22,7 @@ export const alternateNames = style({
 export const summary = style({
   marginTop: vars.space.md,
   maxWidth: vars.layout.readingWidth,
-  fontSize: vars.fontSize.lg,
-  lineHeight: 1.9,
+  fontSize: "1.125rem",
 })
 
 export const tags = style({
@@ -167,6 +151,7 @@ export const stack = style({
 export const row = style({ display: "contents" })
 
 export const prose = style({
+  maxWidth: "46rem",
   display: "grid",
   gap: vars.space.md,
 })

@@ -2,8 +2,7 @@ import { style } from "@vanilla-extract/css"
 import { vars } from "@/styles/tokens.css"
 
 export const header = style({
-  paddingBlock: `${vars.space.xl} ${vars.space.lg}`,
-  textAlign: "center",
+  paddingBlock: `${vars.space.lg} ${vars.space.md}`,
 })
 
 export const kicker = style({
@@ -14,17 +13,14 @@ export const kicker = style({
 
 export const heading = style({
   fontFamily: vars.font.rounded,
-  fontSize: vars.fontSize.xl,
+  fontSize: vars.fontSize.display,
   fontWeight: 500,
   lineHeight: 1.4,
-  letterSpacing: "0.06em",
+  letterSpacing: "0.02em",
 })
 
 export const lead = style({
   marginTop: vars.space.md,
   maxWidth: vars.layout.readingWidth,
-  marginInline: "auto",
   color: vars.color.inkMuted,
-  fontSize: vars.fontSize.sm,
-  textAlign: "left",
 })

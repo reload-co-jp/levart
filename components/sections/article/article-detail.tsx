@@ -1,6 +1,7 @@
 import Link from "next/link"
 import { StoredImage } from "@/components/elements/stored-image"
 import { FC, ReactNode } from "react"
+import { Breadcrumbs } from "@/components/elements/breadcrumbs"
 import * as page from "@/components/elements/page.css"
 import { PreviewPending } from "@/components/elements/preview-action"
 import { PageHeader } from "@/components/elements/page-header"
@@ -47,6 +48,12 @@ export const ArticleDetail: FC<{ view: ArticleView; body: ReactNode }> = ({
           </PreviewPending>
         </p>
       )}
+      <Breadcrumbs
+        items={[
+          { name: "記事", path: paths.articles() },
+          { name: article.title, path: paths.article(article.slug) },
+        ]}
+      />
       <PageHeader
         title={article.title}
         kicker={
@@ -68,7 +75,12 @@ export const ArticleDetail: FC<{ view: ArticleView; body: ReactNode }> = ({
       )}
       {coverImage && (
         <figure className={spot.figure}>
-          <StoredImage image={coverImage} className={spot.image} />
+          <StoredImage
+            image={coverImage}
+            className={spot.image}
+            priority
+            sizes="(min-width: 72em) 1072px, 92vw"
+          />
           <figcaption className={spot.caption}>
             {coverImage.creditText}（{coverImage.license}）
           </figcaption>

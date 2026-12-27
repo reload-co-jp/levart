@@ -6,7 +6,9 @@ import {
   articlesInArea,
   articlesWithTheme,
   areasWithContent,
+  genresWithContent,
   spotsInArea,
+  spotsWithGenre,
   spotsWithTheme,
   themesWithContent,
 } from "./public-dataset"
@@ -98,6 +100,14 @@ export const buildAreaIndex = (pub: PublicDataset): AreaNode[] => {
     .map((a) => ({ area: a, children: children(a.id) }))
 }
 
+/** Prefectures (or other top entries) with pages, below the country. */
+export const topLevelAreas = (pub: PublicDataset): Area[] =>
+  buildAreaIndex(pub).flatMap((root) =>
+    root.area.areaType === "country"
+      ? root.children.map((c) => c.area)
+      : [root.area]
+  )
+
 // --- Theme ----------------------------------------------------------------
 
 export const buildThemeView = (pub: PublicDataset, slug: string) => {
@@ -111,6 +121,13 @@ export const buildThemeView = (pub: PublicDataset, slug: string) => {
   }
 }
 export type ThemeView = NonNullable<ReturnType<typeof buildThemeView>>
+
+// --- Genre ----------------------------------------------------------------
+
+export const buildGenreView = (pub: PublicDataset, slug: string) => {
+  const genre = genresWithContent(pub).find((g) => g.slug === slug)
+  return genre ? { genre, spots: spotsWithGenre(pub, genre.id) } : null
+}
 
 // --- Article --------------------------------------------------------------
 
@@ -181,10 +198,7 @@ export const buildHomeView = (pub: PublicDataset) => ({
     .sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))
     .slice(0, HOME_SPOT_LIMIT),
   themes: themesWithContent(pub),
-  areas: buildAreaIndex(pub).flatMap((root) =>
-    root.area.areaType === "country"
-      ? root.children.map((c) => c.area)
-      : [root.area]
-  ),
+  genres: genresWithContent(pub),
+  areas: topLevelAreas(pub),
   routes: pub.routes,
 })

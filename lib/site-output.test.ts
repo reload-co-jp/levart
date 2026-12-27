@@ -15,7 +15,8 @@ describe("buildSitemap", () => {
       "https://levart.reload.co.jp"
     ).map((e) => e.url)
     expect(urls).toContain("https://levart.reload.co.jp/spots/fx-spot-a/")
-    expect(urls).toContain("https://levart.reload.co.jp/areas/fx-town/")
+    expect(urls).toContain("https://levart.reload.co.jp/areas/fx-city/")
+    expect(urls).toContain("https://levart.reload.co.jp/genres/fx-nature/")
     expect(urls).toContain(
       "https://levart.reload.co.jp/articles/fx-article-published/"
     )
@@ -41,6 +42,14 @@ describe("buildSitemap listing pages and images", () => {
     )
   })
 
+  it("excludes the country page and areas with a single entry", () => {
+    const pub = { ...createPublicDataset(loadFixtures(), NOW), articles: [] }
+    const urls = buildSitemap(pub, site).map((e) => e.url)
+    expect(urls).toContain(`${site}/areas/fx-pref/`)
+    expect(urls).not.toContain(`${site}/areas/fx-country/`)
+    expect(urls).not.toContain(`${site}/areas/fx-town/`)
+  })
+
   it("lists public cover images only", () => {
     const entries = buildSitemap(createPublicDataset(loadFixtures(), NOW), site)
     const entry = (slug: string) =>
@@ -59,6 +68,14 @@ describe("link check", () => {
         '<a href="/spots/a/">x</a><a href="https://e.com/">y</a><img src="/images/b.jpg"><a href="//cdn/x">z</a><a href="/areas/c/#top">'
       ).sort()
     ).toEqual(["/areas/c/", "/images/b.jpg", "/spots/a/"])
+  })
+
+  it("extracts srcset candidates", () => {
+    expect(
+      extractInternalTargets(
+        '<img srcSet="/images-generated/480/a.webp 480w, /images/a.jpg 1600w">'
+      ).sort()
+    ).toEqual(["/images-generated/480/a.webp", "/images/a.jpg"])
   })
 
   it("reports missing pages", () => {

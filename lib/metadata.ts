@@ -1,6 +1,8 @@
 import type { Metadata } from "next"
-import type { PublicDataset } from "./data/public-dataset"
-import type { Area, Image, Spot } from "./data/schema"
+import { type PublicDataset, factsForSpot } from "./data/public-dataset"
+import type { Area, Genre, Image, Spot } from "./data/schema"
+import { isFactShownAsCurrent } from "./data/spot-fact"
+import { factHeadline } from "./format"
 import { SITE_NAME } from "./site"
 
 type OgImage = Pick<Image, "file" | "alt">
@@ -49,6 +51,7 @@ export const pageMetadata = ({
         }
       : { type: "website" }),
   },
+  twitter: { card: image ? "summary_large_image" : "summary" },
 })
 
 /** The first public cover image among the given spots, in their order. */
@@ -81,8 +84,14 @@ export const withPrefecture = (
     : name
 }
 
-export const spotTitle = (pub: PublicDataset, spot: Spot) =>
-  withPrefecture(pub, spot.name, spot.areaId)
+/** Name and place, then the practical information the page has. */
+export const spotTitle = (pub: PublicDataset, spot: Spot) => {
+  const headline = factHeadline(
+    factsForSpot(pub, spot.id).filter((f) => isFactShownAsCurrent(f.status))
+  )
+  const name = withPrefecture(pub, spot.name, spot.areaId)
+  return headline ? `${name}の${headline}` : name
+}
 
 const DESCRIPTION_LENGTH = 120
 
@@ -133,5 +142,40 @@ export const areaMetadataText = (
     description:
       area.description ??
       `${name}の観光スポット${spots.length}件を紹介。${examples}${spots.length > 4 ? "など" : ""}の概要をまとめています。`,
+  }
+}
+
+/** Prefectures the spots lie in, without repeats, in the spots' order. */
+const prefectureNames = (
+  pub: PublicDataset,
+  spots: Pick<Spot, "areaId">[]
+): string[] => [
+  ...new Set(
+    spots.flatMap((s) =>
+      [
+        ...pub.areaTree.ancestorsOf(s.areaId),
+        pub.areaTree.byId.get(s.areaId),
+      ].flatMap((a) => (a?.areaType === "prefecture" ? [a.name] : []))
+    )
+  ),
+]
+
+/** Title and description of a genre page, built from what it lists. */
+export const genreMetadataText = (
+  pub: PublicDataset,
+  genre: Genre,
+  spots: Pick<Spot, "name" | "areaId">[]
+) => {
+  const prefectures = prefectureNames(pub, spots)
+  const etc = (names: string[], limit: number) =>
+    `${names.slice(0, limit).join("・")}${names.length > limit ? "など" : ""}`
+  return {
+    title: `${genre.name}の国内旅行スポット（${etc(prefectures, 3)}）`,
+    description:
+      genre.description ??
+      `「${genre.name}」のスポット${spots.length}件を都道府県別に紹介。${etc(
+        spots.map((s) => s.name),
+        4
+      )}の概要と、確認できた訪問情報をまとめています。`,
   }
 }

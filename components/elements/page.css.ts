@@ -36,28 +36,7 @@ export const sectionHeading = style({
   borderImage: `linear-gradient(90deg, ${vars.color.button} 0, ${vars.color.button} 60px, #a7a9b2 60px, #a7a9b2 100%) 1`,
 })
 
-/** Centered heading with three pastel dots above it. */
-export const sectionHeadingCentered = style({
-  fontFamily: vars.font.rounded,
-  fontSize: vars.fontSize.xl,
-  fontWeight: 500,
-  lineHeight: 1.3,
-  letterSpacing: "0.08em",
-  textAlign: "center",
-  marginBottom: vars.space.lg,
-  "::before": {
-    content: '""',
-    display: "block",
-    width: "8px",
-    height: "8px",
-    margin: `0 auto ${vars.space.md}`,
-    borderRadius: "50%",
-    background: vars.color.button,
-    boxShadow: `-16px 0 0 ${vars.color.accentSoft}, 16px 0 0 ${vars.color.lavender}`,
-  },
-})
-
-/** Gray pill link with a circled arrow, used for "see more" links. */
+/** Teal pill link with a circled arrow, used for "see more" links. */
 export const pillButton = style({
   position: "relative",
   display: "flex",
@@ -67,9 +46,9 @@ export const pillButton = style({
   minWidth: "16rem",
   marginInline: "auto",
   padding: "0.9em 3rem",
-  border: `1px solid ${vars.color.button}`,
+  border: `1px solid ${vars.color.accent}`,
   borderRadius: vars.radius.pill,
-  background: vars.color.button,
+  background: vars.color.accent,
   color: vars.color.surface,
   fontSize: vars.fontSize.sm,
   lineHeight: 1.2,
@@ -77,7 +56,7 @@ export const pillButton = style({
   transition: "background .3s, color .3s",
   ":hover": {
     background: vars.color.surface,
-    color: vars.color.button,
+    color: vars.color.accent,
   },
   /* Circle */
   "::before": {

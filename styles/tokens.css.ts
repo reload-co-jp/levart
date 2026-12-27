@@ -9,25 +9,26 @@ export const vars = createGlobalTheme(":root", {
     ink: "#333333",
     inkMuted: "#646774",
     rule: "#cccccc",
-    /** Teal used for hover and focus. */
-    accent: "#32979e",
+    /** Teal for primary buttons, hover and focus. 4.5:1 or more on white. */
+    accent: "#1f7177",
     accentInk: "#ffffff",
     /** Soft pastel tints for secondary buttons and highlights. */
     accentSoft: "#aedce0",
     lavender: "#e3c6e5",
-    /** Neutral gray for pill buttons and tag outlines. */
-    button: "#7c7c7c",
+    /** Neutral gray for tag outlines and pressed filters. */
+    button: "#646774",
     link: "#53619e",
   },
   font: {
     /**
      * Rounded "Kiwi Maru" (loaded with next/font in app/layout.tsx as
-     * `--font-kiwi-maru`) for all text, with OS fonts as fallback.
+     * `--font-kiwi-maru`) for headings, with OS fonts as fallback.
      */
     rounded:
       'var(--font-kiwi-maru), "Hiragino Maru Gothic ProN", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", YuGothic, Meiryo, sans-serif',
     /**
-     * OS fonts. `system-ui` is avoided: on some locales it renders kanji
+     * OS fonts for body text, so that it shows without waiting for a
+     * download. `system-ui` is avoided: on some locales it renders kanji
      * with non-Japanese glyph shapes.
      */
     sans: '-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic UI", "Yu Gothic", YuGothic, Meiryo, sans-serif',
@@ -39,7 +40,7 @@ export const vars = createGlobalTheme(":root", {
     md: "1rem",
     lg: "1.25rem",
     xl: "clamp(1.5rem, 1.2rem + 1.2vw, 2rem)",
-    display: "clamp(2rem, 1.4rem + 3vw, 3.5rem)",
+    display: "clamp(1.75rem, 1.4rem + 1.8vw, 2.75rem)",
   },
   space: {
     xs: "0.25rem",
@@ -66,6 +67,7 @@ export const vars = createGlobalTheme(":root", {
 
 /** Use in `@media` keys: `{ "@media": { [media.md]: {...} } }`. */
 export const media = {
+  sm: "screen and (min-width: 36em)",
   md: "screen and (min-width: 48em)",
   lg: "screen and (min-width: 64em)",
 }
