@@ -38,6 +38,8 @@ export const SiteLinks: FC<{ areas: Area[]; genres: Genre[] }> = ({
       title="サイト情報"
       items={[
         { name: "levartについて・編集方針", href: paths.about() },
+        { name: "運営者情報", href: `${paths.about()}#operator` },
+        { name: "プライバシーポリシー", href: paths.privacy() },
         { name: "参考にしたレビュー", href: paths.reviews() },
         { name: "掲載データの統計", href: paths.stats() },
       ]}

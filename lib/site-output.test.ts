@@ -23,6 +23,7 @@ describe("buildSitemap", () => {
     expect(urls).not.toContain("https://levart.reload.co.jp/spots/fx-spot-c/") // draft
     expect(urls).not.toContain("https://levart.reload.co.jp/areas/fx-empty/") // no content
     expect(urls.some((u) => u.endsWith("/_/"))).toBe(false)
+    expect(urls).toContain("https://levart.reload.co.jp/privacy/")
     expect(new Set(urls).size).toBe(urls.length)
   })
 })

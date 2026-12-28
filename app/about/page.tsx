@@ -5,12 +5,14 @@ import * as page from "@/components/elements/page.css"
 import { PageHeader } from "@/components/elements/page-header"
 import { Section } from "@/components/elements/section"
 import { pageMetadata } from "@/lib/metadata"
+import * as spot from "@/components/sections/spot/spot.css"
 import { paths } from "@/lib/routing"
+import { OPERATOR } from "@/lib/site"
 
 export const metadata: Metadata = pageMetadata({
-  title: "levartについて・編集方針",
+  title: "levartについて・編集方針・運営者情報",
   description:
-    "国内旅行メディア levart の考え方と、出典の確認、体験談の扱い、実用情報の更新、画像と広告の表示についての編集方針。",
+    "国内旅行メディア levart の考え方と、出典の確認、体験談の扱い、実用情報の更新、画像と広告の表示についての編集方針、運営者情報。",
   path: paths.about(),
 })
 
@@ -60,6 +62,34 @@ const Page = () => (
         </p>
         <p>
           記事に広告・提供・アフィリエイトなどの商業的な関係がある場合は、その記事に明記します。商業的な関係によって、評価や掲載の判断を変えることはありません。
+        </p>
+      </div>
+    </Section>
+    <Section id="operator" title="運営者情報">
+      <div className={page.stack}>
+        <dl className={spot.factList}>
+          <dt className={spot.detailTerm}>運営者</dt>
+          <dd className={spot.factValue}>
+            <a href={OPERATOR.url} rel="noopener noreferrer">
+              {OPERATOR.name}（{OPERATOR.nameEn}）
+            </a>
+          </dd>
+          <dt className={spot.detailTerm}>代表者</dt>
+          <dd className={spot.factValue}>{OPERATOR.representative}</dd>
+          <dt className={spot.detailTerm}>所在地</dt>
+          <dd className={spot.factValue}>{OPERATOR.address}</dd>
+          <dt className={spot.detailTerm}>お問い合わせ</dt>
+          <dd className={spot.factValue}>
+            <a href={OPERATOR.url} rel="noopener noreferrer">
+              {OPERATOR.name}のサイト
+            </a>
+            にある「お問い合わせ」フォームからご連絡ください。掲載内容の訂正や情報提供も受け付けています。
+          </dd>
+        </dl>
+        <p>
+          アクセス解析や広告での情報の扱いは
+          <Link href={paths.privacy()}>プライバシーポリシー</Link>
+          をご覧ください。
         </p>
       </div>
     </Section>

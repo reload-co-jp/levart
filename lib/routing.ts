@@ -24,4 +24,5 @@ export const paths = {
   reviews: () => "/reviews/",
   stats: () => "/stats/",
   about: () => "/about/",
+  privacy: () => "/privacy/",
 }

@@ -1,13 +1,18 @@
 import type { SpotView } from "./data/spot-view"
 import type { ArticleView } from "./data/views"
 import { paths } from "./routing"
-import { SITE_DESCRIPTION, SITE_NAME, absoluteUrl } from "./site"
+import { OPERATOR, SITE_DESCRIPTION, SITE_NAME, absoluteUrl } from "./site"
 
 const organization = (siteUrl?: string) => ({
   "@type": "Organization",
   name: SITE_NAME,
   url: absoluteUrl(paths.home(), siteUrl),
   logo: absoluteUrl("/apple-icon.png", siteUrl),
+  parentOrganization: {
+    "@type": "Organization",
+    name: OPERATOR.name,
+    url: OPERATOR.url,
+  },
 })
 
 /**
