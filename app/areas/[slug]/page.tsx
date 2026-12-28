@@ -95,10 +95,12 @@ const Page = async ({ params }: Props) => {
       {items.length > 0 && (
         <Section id="spots" title={`${area.name}のスポット一覧`}>
           <div className={page.stack}>
-            <PositionSketch
-              spots={spots}
-              title={`${area.name}のスポットの位置関係`}
-            />
+            {!isCountry && (
+              <PositionSketch
+                spots={spots}
+                title={`${area.name}のスポットの位置関係`}
+              />
+            )}
             {isCountry ? (
               <SpotGroups items={items} headingLevel="h3" />
             ) : (

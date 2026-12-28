@@ -55,10 +55,28 @@ const Page = () => (
         </p>
       </div>
     </Section>
-    <Section id="images-ads" title="画像と広告">
+    <Section id="images-ads" title="画像・位置情報・広告">
       <div className={page.stack}>
         <p>
           画像は権利関係を確認したものだけを使用し、撮影者とライセンスを記載しています。
+        </p>
+        <p>
+          スポットの緯度・経度は、
+          <a href="https://www.wikidata.org/" rel="noopener noreferrer">
+            Wikidata
+          </a>
+          （CC0）、
+          <a
+            href="https://www.openstreetmap.org/copyright"
+            rel="noopener noreferrer"
+          >
+            © OpenStreetMap contributors
+          </a>
+          （ODbL）、
+          <a href="https://maps.gsi.go.jp/" rel="noopener noreferrer">
+            国土地理院
+          </a>
+          の情報をもとにしています。集落や渓谷など広がりのある場所は、代表的な地点を示しています。
         </p>
         <p>
           記事に広告・提供・アフィリエイトなどの商業的な関係がある場合は、その記事に明記します。商業的な関係によって、評価や掲載の判断を変えることはありません。

@@ -16,12 +16,17 @@
     "themeIds": [],
     "areaId": "area-nachikatsuura",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 33.670609,
+      "longitude": 135.896505,
+      "sourceUrl": "https://www.openstreetmap.org/way/124998079",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://nachikan.jp/spot/",
     "coverImageId": "img-daimonzaka-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-09",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-okunoin",
@@ -40,12 +45,17 @@
     "themeIds": [],
     "areaId": "area-koya",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 34.2175,
+      "longitude": 135.605,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q4333366",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.koyasan.or.jp/meguru/",
     "coverImageId": "img-okunoin-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-09",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-naraijuku",
@@ -68,12 +78,17 @@
     "themeIds": [],
     "areaId": "area-shiojiri",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 35.965278,
+      "longitude": 137.811389,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3336018",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.naraijuku.com/",
     "coverImageId": "img-naraijuku-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-09",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-tsumagojuku",
@@ -96,12 +111,17 @@
     "themeIds": [],
     "areaId": "area-nagiso",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 35.5753,
+      "longitude": 137.5951,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1079904",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-tsumagojuku-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-09",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-iya-kazurabashi",
@@ -120,12 +140,17 @@
     "themeIds": [],
     "areaId": "area-miyoshi-tokushima",
     "address": "徳島県三好市西祖谷山村善徳162-2",
-    "location": null,
+    "location": {
+      "latitude": 33.875278,
+      "longitude": 133.835278,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11263836",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://miyoshi-tourism.jp/spot/iyanokazurabashi/",
     "coverImageId": "img-iya-kazurabashi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-09",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-magomejuku",
@@ -148,12 +173,17 @@
     "themeIds": [],
     "areaId": "area-nakatsugawa",
     "address": "岐阜県中津川市馬籠",
-    "location": null,
+    "location": {
+      "latitude": 35.526549,
+      "longitude": 137.567476,
+      "sourceUrl": "https://www.openstreetmap.org/node/10914014076",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-magomejuku-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-09",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-okuiya-nijukazurabashi",
@@ -172,12 +202,17 @@
     "themeIds": [],
     "areaId": "area-miyoshi-tokushima",
     "address": "徳島県三好市東祖谷菅生620",
-    "location": null,
+    "location": {
+      "latitude": 33.8535,
+      "longitude": 134.045722,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11446081",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://miyoshi-tourism.jp/spot/24353/",
     "coverImageId": "img-okuiya-nijukazurabashi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-09",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-nachinotaki",
@@ -196,12 +231,17 @@
     "themeIds": [],
     "areaId": "area-nachikatsuura",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 33.674278,
+      "longitude": 135.887444,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11665784",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://kumanonachitaisha.or.jp/pavilion/waterfall/",
     "coverImageId": "img-nachinotaki-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-09",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-nagoro-kakashinosato",
@@ -223,12 +263,17 @@
     "themeIds": [],
     "areaId": "area-miyoshi-tokushima",
     "address": "徳島県三好市東祖谷菅生191",
-    "location": null,
+    "location": {
+      "latitude": 33.85591,
+      "longitude": 134.019827,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q28154087",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://miyoshi-tourism.jp/spot/107/",
     "coverImageId": "img-nagoro-kakashinosato-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-ochiai-shuraku",
@@ -251,12 +296,17 @@
     "themeIds": [],
     "areaId": "area-miyoshi-tokushima",
     "address": "徳島県三好市東祖谷落合",
-    "location": null,
+    "location": {
+      "latitude": 33.881727,
+      "longitude": 133.934913,
+      "sourceUrl": "https://www.openstreetmap.org/node/4972953423",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://miyoshi-tourism.jp/spot/119/",
     "coverImageId": "img-ochiai-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-oboke",
@@ -272,12 +322,17 @@
     "themeIds": [],
     "areaId": "area-miyoshi-tokushima",
     "address": "徳島県三好市山城町西宇1520",
-    "location": null,
+    "location": {
+      "latitude": 33.886667,
+      "longitude": 133.760556,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11436747",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://miyoshi-tourism.jp/spot/24284/",
     "coverImageId": "img-oboke-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-danjogaran",
@@ -299,12 +354,17 @@
     "themeIds": [],
     "areaId": "area-koya",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 34.213435,
+      "longitude": 135.57996,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q130802903",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.koyasan.or.jp/meguru/",
     "coverImageId": "img-danjogaran-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-kumanohongutaisha",
@@ -323,12 +383,17 @@
     "themeIds": [],
     "areaId": "area-tanabe",
     "address": "和歌山県田辺市本宮町本宮",
-    "location": null,
+    "location": {
+      "latitude": 33.840401,
+      "longitude": 135.773553,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q705035",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.hongutaisha.jp/",
     "coverImageId": "img-kumanohongutaisha-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-oyunohara",
@@ -347,12 +412,17 @@
     "themeIds": [],
     "areaId": "area-tanabe",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 33.834655,
+      "longitude": 135.774411,
+      "sourceUrl": "https://www.openstreetmap.org/way/299050053",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-oyunohara-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-seigantoji",
@@ -371,12 +441,17 @@
     "themeIds": [],
     "areaId": "area-nachikatsuura",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 33.66964,
+      "longitude": 135.889893,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1476235",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://seigantoji.or.jp/",
     "coverImageId": "img-seigantoji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-kumanonachitaisha",
@@ -395,12 +470,17 @@
     "themeIds": [],
     "areaId": "area-nachikatsuura",
     "address": "和歌山県東牟婁郡那智勝浦町那智山1",
-    "location": null,
+    "location": {
+      "latitude": 33.668568,
+      "longitude": 135.890493,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q710359",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://kumanonachitaisha.or.jp/",
     "coverImageId": "img-kumanonachitaisha-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-tsurugisan",
@@ -423,12 +503,17 @@
     "themeIds": [],
     "areaId": "area-miyoshi-tokushima",
     "address": "徳島県三好市東祖谷菅生",
-    "location": null,
+    "location": {
+      "latitude": 33.853611,
+      "longitude": 134.094167,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3695995",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://miyoshi-tourism.jp/spot/117/",
     "coverImageId": "img-tsurugisan-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-asake-jutaku",
@@ -447,12 +532,17 @@
     "themeIds": [],
     "areaId": "area-miyoshi-tokushima",
     "address": "徳島県三好市東祖谷阿佐244",
-    "location": null,
+    "location": {
+      "latitude": 33.844778,
+      "longitude": 133.901667,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q115187984",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://miyoshi-tourism.jp/spot/30/",
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-nezamenotoko",
@@ -471,12 +561,17 @@
     "themeIds": [],
     "areaId": "area-agematsu",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 35.772647,
+      "longitude": 137.69945,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11457580",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://db.go-nagano.net/en/topics_detail6/id=12316",
     "coverImageId": "img-nezamenotoko-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-tsuboyu",
@@ -495,12 +590,17 @@
     "themeIds": [],
     "areaId": "area-tanabe",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 33.82919,
+      "longitude": 135.757722,
+      "sourceUrl": "https://www.openstreetmap.org/way/350355099",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.tb-kumano.jp/en/?p=347",
     "coverImageId": "img-tsuboyu-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-kamikurajinja",
@@ -519,12 +619,17 @@
     "themeIds": [],
     "areaId": "area-shingu",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 33.72225,
+      "longitude": 135.982833,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11588748",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://kumanohayatama.jp/gotobiki/",
     "coverImageId": "img-kamikurajinja-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-kumanohayatamataisha",
@@ -543,12 +648,17 @@
     "themeIds": [],
     "areaId": "area-shingu",
     "address": "和歌山県新宮市新宮1",
-    "location": null,
+    "location": {
+      "latitude": 33.732086,
+      "longitude": 135.983605,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q335618",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://kumanohayatama.jp/",
     "coverImageId": "img-kumanohayatamataisha-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-kongobuji",
@@ -570,12 +680,17 @@
     "themeIds": [],
     "areaId": "area-koya",
     "address": "和歌山県伊都郡高野町高野山132",
-    "location": null,
+    "location": {
+      "latitude": 34.214081,
+      "longitude": 135.584092,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1203429",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.koyasan.or.jp/kongobuji/",
     "coverImageId": "img-kongobuji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-takijirioji",
@@ -594,12 +709,17 @@
     "themeIds": [],
     "areaId": "area-tanabe",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 33.775297,
+      "longitude": 135.503508,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3514339",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.tb-kumano.jp/en/?p=230",
     "coverImageId": "img-takijirioji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-chikatsuyuoji",
@@ -621,12 +741,17 @@
     "themeIds": [],
     "areaId": "area-tanabe",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 33.81441,
+      "longitude": 135.605628,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11639127",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.tb-kumano.jp/en/?p=230",
     "coverImageId": "img-chikatsuyuoji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-tsugizakuraoji",
@@ -645,12 +770,17 @@
     "themeIds": [],
     "areaId": "area-tanabe",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 33.828528,
+      "longitude": 135.634167,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11607012",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.tb-kumano.jp/en/?p=230",
     "coverImageId": "img-tsugizakuraoji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-hosshinmonoji",
@@ -669,12 +799,17 @@
     "themeIds": [],
     "areaId": "area-tanabe",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 33.862222,
+      "longitude": 135.720694,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3141012",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.tb-kumano.jp/en/?p=230",
     "coverImageId": "img-hosshinmonoji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-fushiogamioji",
@@ -693,12 +828,17 @@
     "themeIds": [],
     "areaId": "area-tanabe",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 33.860205,
+      "longitude": 135.756818,
+      "sourceUrl": "https://www.openstreetmap.org/node/4856309922",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.tb-kumano.jp/en/?p=230",
     "coverImageId": "img-fushiogamioji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-yunomineonsen",
@@ -717,12 +857,17 @@
     "themeIds": [],
     "areaId": "area-tanabe",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 33.828917,
+      "longitude": 135.757444,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11563414",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.tb-kumano.jp/en/?p=347",
     "coverImageId": "img-yunomineonsen-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-kawayuonsen",
@@ -745,12 +890,17 @@
     "themeIds": [],
     "areaId": "area-tanabe",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 33.812944,
+      "longitude": 135.774833,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11478936",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.tb-kumano.jp/en/?p=345",
     "coverImageId": "img-kawayuonsen-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-akasawa",
@@ -773,12 +923,17 @@
     "themeIds": [],
     "areaId": "area-agematsu",
     "address": "長野県木曽郡上松町赤沢自然休養林",
-    "location": null,
+    "location": {
+      "latitude": 35.726722,
+      "longitude": 137.624056,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11635773",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.rinya.maff.go.jp/j/kokuyu_rinya/kokumin_mori/katuyo/reku/rekumori/akasawa.html",
     "coverImageId": "img-akasawa-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-fukushimasekisho",
@@ -800,12 +955,17 @@
     "themeIds": [],
     "areaId": "area-kiso-machi",
     "address": "長野県木曽郡木曽町福島5031-1",
-    "location": null,
+    "location": {
+      "latitude": 35.850837,
+      "longitude": 137.702987,
+      "sourceUrl": "https://www.openstreetmap.org/node/8356139625",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.town-kiso.com/facility/100024/",
     "coverImageId": "img-fukushimasekisho-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-yamamuradaikan",
@@ -824,12 +984,17 @@
     "themeIds": [],
     "areaId": "area-kiso-machi",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 35.851861,
+      "longitude": 137.698194,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q55521349",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.town-kiso.com/facility/100025/",
     "coverImageId": "img-yamamuradaikan-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-kumanogawakawabune",
@@ -852,12 +1017,17 @@
     "themeIds": [],
     "areaId": "area-shingu",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 33.790513,
+      "longitude": 135.896709,
+      "sourceUrl": "https://www.openstreetmap.org/way/1421062721",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.pref.wakayama.lg.jp/prefg/081300/d00214779.html",
     "coverImageId": "img-kumanogawa-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-toriitoge",
@@ -880,12 +1050,17 @@
     "themeIds": [],
     "areaId": "area-shiojiri",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 35.951667,
+      "longitude": 137.796389,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11674892",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-fudarakusanji",
@@ -904,12 +1079,17 @@
     "themeIds": [],
     "areaId": "area-nachikatsuura",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 33.644725,
+      "longitude": 135.934436,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2585020",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-fudarakusanji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-nyonindo",
@@ -928,12 +1108,17 @@
     "themeIds": [],
     "areaId": "area-koya",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 34.218885,
+      "longitude": 135.581109,
+      "sourceUrl": "https://www.openstreetmap.org/node/4853418822",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.koyasan.or.jp/meguru/",
     "coverImageId": "img-nyonindo-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-koyasan-daimon",
@@ -955,12 +1140,17 @@
     "themeIds": [],
     "areaId": "area-koya",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 34.21315,
+      "longitude": 135.572858,
+      "sourceUrl": "https://www.openstreetmap.org/way/179645279",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.koyasan.or.jp/meguru/",
     "coverImageId": "img-koyasandaimon-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-tokugawa-reidai",
@@ -979,12 +1169,17 @@
     "themeIds": [],
     "areaId": "area-koya",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 34.217444,
+      "longitude": 135.583111,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q84708549",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.koyasan.or.jp/meguru/",
     "coverImageId": "img-tokugawareidai-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-kisohirasawa",
@@ -1007,12 +1202,17 @@
     "themeIds": [],
     "areaId": "area-shiojiri",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 35.981944,
+      "longitude": 137.8325,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11518569",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-kisohirasawa-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-reihokan",
@@ -1031,12 +1231,17 @@
     "themeIds": [],
     "areaId": "area-koya",
     "address": "和歌山県伊都郡高野町高野山306",
-    "location": null,
+    "location": {
+      "latitude": 34.211278,
+      "longitude": 135.581472,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11673069",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://reihokan.or.jp/",
     "coverImageId": "img-reihokan-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-kongosanmaiin",
@@ -1059,12 +1264,17 @@
     "themeIds": [],
     "areaId": "area-koya",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 34.210194,
+      "longitude": 135.586972,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3198664",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.kongosanmaiin.or.jp/",
     "coverImageId": "img-kongosanmaiin-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-momosukebashi",
@@ -1087,12 +1297,17 @@
     "themeIds": [],
     "areaId": "area-nagiso",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 35.600833,
+      "longitude": 137.606944,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11536966",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-momosukebashi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-tosonkinenkan",
@@ -1108,12 +1323,17 @@
     "themeIds": [],
     "areaId": "area-nakatsugawa",
     "address": "岐阜県中津川市馬籠4256-1",
-    "location": null,
+    "location": {
+      "latitude": 35.526794,
+      "longitude": 137.567344,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11624320",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "http://toson.jp/",
     "coverImageId": "img-tosonkinenkan-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-gyubadoji",
@@ -1129,12 +1349,17 @@
     "themeIds": [],
     "areaId": "area-tanabe",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 33.810833,
+      "longitude": 135.601583,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11570255",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-gyubadoji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-iyakei-shonbenkozo",
@@ -1150,12 +1375,17 @@
     "themeIds": [],
     "areaId": "area-miyoshi-tokushima",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 33.923598,
+      "longitude": 133.818534,
+      "sourceUrl": "https://www.openstreetmap.org/node/4197431241",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://miyoshi-tourism.jp/spot/65/",
     "coverImageId": "img-iyakei-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-wakihonjin-okuya",
@@ -1177,12 +1407,17 @@
     "themeIds": [],
     "areaId": "area-nagiso",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 35.577715,
+      "longitude": 137.595459,
+      "sourceUrl": "https://www.openstreetmap.org/node/11811272729",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-wakihonjinokuya-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-10",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-goryokan",
@@ -1201,12 +1436,17 @@
     "themeIds": [],
     "areaId": "area-kiso-machi",
     "address": "長野県木曽郡木曽町福島5471番地1",
-    "location": null,
+    "location": {
+      "latitude": 35.853278,
+      "longitude": 137.703583,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q57338310",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.town-kiso.com/facility/100023/",
     "coverImageId": "img-goryokan-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-yamashitake",
@@ -1246,12 +1486,17 @@
     "themeIds": [],
     "areaId": "area-kiso-machi",
     "address": "長野県木曽郡木曽町開田高原末川1899番地4",
-    "location": null,
+    "location": {
+      "latitude": 35.938152,
+      "longitude": 137.632207,
+      "sourceUrl": "https://www.openstreetmap.org/way/972723097",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.town-kiso.com/facility/100028/",
     "coverImageId": "img-kaidakyodokan-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-kisoomochabijutsukan",
@@ -1291,12 +1536,17 @@
     "themeIds": [],
     "areaId": "area-shiojiri",
     "address": "長野県塩尻市奈良井1343-49",
-    "location": null,
+    "location": {
+      "latitude": 35.966077,
+      "longitude": 137.814074,
+      "sourceUrl": "https://www.openstreetmap.org/way/148008915",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.naraijuku.com/?p=576",
     "coverImageId": "img-kisonoohashi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-tadachinotaki",
@@ -1312,12 +1562,17 @@
     "themeIds": [],
     "areaId": "area-nagiso",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 35.629231,
+      "longitude": 137.546922,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11577218",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-tadachinotaki-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-miyanokoshihonjin",
@@ -1381,12 +1636,17 @@
     "themeIds": [],
     "areaId": "area-kiso-machi",
     "address": "長野県木曽郡木曽町日義290-1",
-    "location": null,
+    "location": {
+      "latitude": 35.889512,
+      "longitude": 137.760941,
+      "sourceUrl": "https://www.openstreetmap.org/way/242776081",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.town-kiso.com/facility/100037/",
     "coverImageId": "img-yoshinakakan-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-satoterasu-mitake",
@@ -1423,12 +1683,17 @@
     "themeIds": [],
     "areaId": "area-miyoshi-tokushima",
     "address": "徳島県三好市東祖谷京上14-3",
-    "location": null,
+    "location": {
+      "latitude": 33.868159,
+      "longitude": 133.906376,
+      "sourceUrl": "https://www.openstreetmap.org/node/3717934209",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://miyoshi-tourism.jp/spot/131/",
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-chiiori",
@@ -1447,12 +1712,17 @@
     "themeIds": [],
     "areaId": "area-miyoshi-tokushima",
     "address": "徳島県三好市東祖谷釣井209",
-    "location": null,
+    "location": {
+      "latitude": 33.86255,
+      "longitude": 133.859908,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q5097320",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "http://chiiori.org/",
     "coverImageId": "img-chiiori-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-kimurake",
@@ -1519,12 +1789,17 @@
     "themeIds": [],
     "areaId": "area-miyoshi-tokushima",
     "address": "徳島県三好市東祖谷大枝43",
-    "location": null,
+    "location": {
+      "latitude": 33.870584,
+      "longitude": 133.896853,
+      "sourceUrl": "https://www.openstreetmap.org/way/402396167",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://miyoshi-tourism.jp/spot/124/",
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-nagaokake",
@@ -1543,12 +1818,17 @@
     "themeIds": [],
     "areaId": "area-miyoshi-tokushima",
     "address": "徳島県三好市東祖谷落合89-1",
-    "location": null,
+    "location": {
+      "latitude": 33.881067,
+      "longitude": 133.93412,
+      "sourceUrl": "https://www.openstreetmap.org/node/3717907261",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://miyoshi-tourism.jp/spot/23994/",
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-awashi-unkai",
@@ -1585,12 +1865,17 @@
     "themeIds": [],
     "areaId": "area-miyoshi-tokushima",
     "address": "徳島県三好市池田町西山立谷",
-    "location": null,
+    "location": {
+      "latitude": 34.054,
+      "longitude": 133.824,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q900196",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-tsubojirieki-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-biwanotaki",
@@ -1606,12 +1891,17 @@
     "themeIds": [],
     "areaId": "area-miyoshi-tokushima",
     "address": "徳島県三好市西祖谷山村善徳",
-    "location": null,
+    "location": {
+      "latitude": 33.875278,
+      "longitude": 133.836389,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q111663982",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-biwanotaki-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-hashikuraji",
@@ -1627,12 +1917,17 @@
     "themeIds": [],
     "areaId": "area-miyoshi-tokushima",
     "address": "徳島県三好市池田町州津蔵谷1006",
-    "location": null,
+    "location": {
+      "latitude": 34.047822,
+      "longitude": 133.840961,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11603428",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "http://www.hashikura.or.jp/",
     "coverImageId": "img-hashikuraji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-unpenji",
@@ -1648,12 +1943,17 @@
     "themeIds": [],
     "areaId": "area-miyoshi-tokushima",
     "address": "徳島県三好市池田町白地ノロウチ763",
-    "location": null,
+    "location": {
+      "latitude": 34.035222,
+      "longitude": 133.723722,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11660090",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-unpenji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-awaikeda-udatsu",
@@ -1673,12 +1973,17 @@
     "themeIds": [],
     "areaId": "area-miyoshi-tokushima",
     "address": "徳島県三好市池田町マチ2465-1",
-    "location": null,
+    "location": {
+      "latitude": 34.029686,
+      "longitude": 133.808945,
+      "sourceUrl": "https://maps.gsi.go.jp/",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-awaikeda-udatsu-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-yokaiyashiki",
@@ -1697,12 +2002,17 @@
     "themeIds": [],
     "areaId": "area-miyoshi-tokushima",
     "address": "徳島県三好市山城町上名1553-1",
-    "location": null,
+    "location": {
+      "latitude": 33.881583,
+      "longitude": 133.760056,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11641228",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://yamashiro-info.jp/",
     "coverImageId": "img-yokaiyashiki-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-konakijiji",
@@ -1739,12 +2049,17 @@
     "themeIds": [],
     "areaId": "area-miyoshi-tokushima",
     "address": "徳島県三好市東祖谷大枝45",
-    "location": null,
+    "location": {
+      "latitude": 33.87012,
+      "longitude": 133.89676,
+      "sourceUrl": "https://www.openstreetmap.org/node/11302960513",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-hokosugi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-shiozukakogen",
@@ -1760,12 +2075,17 @@
     "themeIds": [],
     "areaId": "area-miyoshi-tokushima",
     "address": "徳島県三好市山城町平野",
-    "location": null,
+    "location": {
+      "latitude": 33.933106,
+      "longitude": 133.6765,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q5485846",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "http://www.shiozukakogen.com/",
     "coverImageId": "img-shiozukakogen-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-kurozoshitsugen",
@@ -1781,12 +2101,17 @@
     "themeIds": [],
     "areaId": "area-miyoshi-tokushima",
     "address": "徳島県三好市池田町漆川黒沢",
-    "location": null,
+    "location": {
+      "latitude": 33.976389,
+      "longitude": 133.831111,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q48761313",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-kurozoshitsugen-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-miune",
@@ -1802,12 +2127,17 @@
     "themeIds": [],
     "areaId": "area-miyoshi-tokushima",
     "address": "徳島県三好市東祖谷菅生",
-    "location": null,
+    "location": {
+      "latitude": 33.839444,
+      "longitude": 133.9875,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11355336",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-miune-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-jifukuji",
@@ -1823,12 +2153,17 @@
     "themeIds": [],
     "areaId": "area-miyoshi-tokushima",
     "address": "徳島県三好市井川町井内東2375",
-    "location": null,
+    "location": {
+      "latitude": 33.991167,
+      "longitude": 133.879833,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q65256519",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-tachino-chuokozosen",
@@ -1865,12 +2200,17 @@
     "themeIds": [],
     "areaId": "area-miyoshi-tokushima",
     "address": "徳島県三好市山城町寺野113",
-    "location": null,
+    "location": {
+      "latitude": 33.971171,
+      "longitude": 133.747953,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q48758279",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-heikeyashiki-minzoku",
@@ -1889,12 +2229,17 @@
     "themeIds": [],
     "areaId": "area-miyoshi-tokushima",
     "address": "徳島県三好市西祖谷山村東西岡46",
-    "location": null,
+    "location": {
+      "latitude": 33.883278,
+      "longitude": 133.781278,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q65266462",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://r.goope.jp/heike-1408",
     "coverImageId": "img-heikeyashiki-minzoku-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-takaharakumanojinja",
@@ -1913,12 +2258,17 @@
     "themeIds": [],
     "areaId": "area-tanabe",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 33.794303,
+      "longitude": 135.529239,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11668925",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-nonakanoshimizu",
@@ -1934,12 +2284,17 @@
     "themeIds": [],
     "areaId": "area-tanabe",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 33.827994,
+      "longitude": 135.634297,
+      "sourceUrl": "https://www.openstreetmap.org/node/3207311012",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-toganokijaya",
@@ -1958,12 +2313,17 @@
     "themeIds": [],
     "areaId": "area-tanabe",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 33.828256,
+      "longitude": 135.634547,
+      "sourceUrl": "https://www.openstreetmap.org/way/1217363779",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-hidehirazakura",
@@ -1979,12 +2339,17 @@
     "themeIds": [],
     "areaId": "area-tanabe",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 33.828575,
+      "longitude": 135.635298,
+      "sourceUrl": "https://www.openstreetmap.org/node/11279745107",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-tokeijinja",
@@ -2000,12 +2365,17 @@
     "themeIds": [],
     "areaId": "area-tanabe",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 33.729703,
+      "longitude": 135.383911,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11656593",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-tokeijinja-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-watarase-onsen",
@@ -2021,12 +2391,17 @@
     "themeIds": [],
     "areaId": "area-tanabe",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 33.8185,
+      "longitude": 135.766472,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11561949",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-watarase-onsen-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-ryujin-onsen",
@@ -2042,12 +2417,17 @@
     "themeIds": [],
     "areaId": "area-tanabe",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 33.956,
+      "longitude": 135.562,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11679329",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-ryujin-onsen-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-myohozan-amidaji",
@@ -2063,12 +2443,17 @@
     "themeIds": [],
     "areaId": "area-nachikatsuura",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 33.65575,
+      "longitude": 135.886917,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11657425",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-daishikyokai",
@@ -2126,12 +2511,17 @@
     "themeIds": [],
     "areaId": "area-shiojiri",
     "address": "長野県塩尻市大字奈良井",
-    "location": null,
+    "location": {
+      "latitude": 35.962024,
+      "longitude": 137.807886,
+      "sourceUrl": "https://www.openstreetmap.org/node/5844115085",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-taihoji",
@@ -2171,12 +2561,17 @@
     "themeIds": [],
     "areaId": "area-shiojiri",
     "address": "長野県塩尻市奈良井379",
-    "location": null,
+    "location": {
+      "latitude": 35.964707,
+      "longitude": 137.810432,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q140412066",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-kamitoiya-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-nakamuratei",
@@ -2216,12 +2611,17 @@
     "themeIds": [],
     "areaId": "area-shiojiri",
     "address": "長野県塩尻市奈良井68",
-    "location": null,
+    "location": {
+      "latitude": 35.961663,
+      "longitude": 137.808032,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q140402110",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-narakawa-minzoku-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-nihyakujizo",
@@ -2237,12 +2637,17 @@
     "themeIds": [],
     "areaId": "area-shiojiri",
     "address": "長野県塩尻市奈良井960",
-    "location": null,
+    "location": {
+      "latitude": 35.969894,
+      "longitude": 137.815217,
+      "sourceUrl": "https://www.openstreetmap.org/node/12196508101",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-nihyakujizo-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-onotaki",
@@ -2258,12 +2663,17 @@
     "themeIds": [],
     "areaId": "area-agematsu",
     "address": "長野県木曽郡上松町小野",
-    "location": null,
+    "location": {
+      "latitude": 35.761833,
+      "longitude": 137.707611,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q60230934",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-onotaki-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-kisonokakehashi",
@@ -2282,12 +2692,17 @@
     "themeIds": [],
     "areaId": "area-agematsu",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 35.807167,
+      "longitude": 137.687639,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11518533",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-kisonokakehashi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-gyokurinin",
@@ -2303,12 +2718,17 @@
     "themeIds": [],
     "areaId": "area-agematsu",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 35.78611,
+      "longitude": 137.696306,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q128866148",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-onibuchi-tekkyo",
@@ -2351,12 +2771,17 @@
     "themeIds": [],
     "areaId": "area-nakatsugawa",
     "address": "岐阜県中津川市馬籠4253-1",
-    "location": null,
+    "location": {
+      "latitude": 35.527002,
+      "longitude": 137.567692,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q107158498",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-magome-wakihonjin-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-shimizuya",
@@ -2372,12 +2797,17 @@
     "themeIds": [],
     "areaId": "area-nakatsugawa",
     "address": "岐阜県中津川市馬籠4282",
-    "location": null,
+    "location": {
+      "latitude": 35.52571,
+      "longitude": 137.566279,
+      "sourceUrl": "https://www.openstreetmap.org/node/1420993357",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-shimizuya-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-eishoji",
@@ -2393,12 +2823,17 @@
     "themeIds": [],
     "areaId": "area-nakatsugawa",
     "address": "岐阜県中津川市馬籠5358",
-    "location": null,
+    "location": {
+      "latitude": 35.52694,
+      "longitude": 137.56611,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q124496354",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-hamanomiyaoji",
@@ -2414,12 +2849,17 @@
     "themeIds": [],
     "areaId": "area-nachikatsuura",
     "address": "和歌山県東牟婁郡那智勝浦町浜ノ宮350",
-    "location": null,
+    "location": {
+      "latitude": 33.644903,
+      "longitude": 135.934406,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11568870",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-hamanomiyaoji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-miagatahikosha",
@@ -2435,12 +2875,17 @@
     "themeIds": [],
     "areaId": "area-nachikatsuura",
     "address": "和歌山県東牟婁郡那智勝浦町那智山1（熊野那智大社境内）",
-    "location": null,
+    "location": {
+      "latitude": 33.668463,
+      "longitude": 135.890061,
+      "sourceUrl": "https://www.openstreetmap.org/way/713730597",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-seigantoji-sanjunoto",
@@ -2459,12 +2904,17 @@
     "themeIds": [],
     "areaId": "area-nachikatsuura",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 33.671069,
+      "longitude": 135.888868,
+      "sourceUrl": "https://www.openstreetmap.org/way/351906993",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-seigantoji-sanjunoto-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-bentenjima",
@@ -2480,12 +2930,17 @@
     "themeIds": [],
     "areaId": "area-nachikatsuura",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 33.6345,
+      "longitude": 135.948972,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q106363078",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-bentenjima-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-myooin",
@@ -2501,12 +2956,17 @@
     "themeIds": [],
     "areaId": "area-koya",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 34.21475,
+      "longitude": 135.580611,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11512451",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-myooin-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-saizenin",
@@ -2522,12 +2982,17 @@
     "themeIds": [],
     "areaId": "area-koya",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 34.214339,
+      "longitude": 135.579627,
+      "sourceUrl": "https://www.openstreetmap.org/node/4795891626",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-saizenin-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-hokiin",
@@ -2543,12 +3008,17 @@
     "themeIds": [],
     "areaId": "area-koya",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 34.211472,
+      "longitude": 135.578278,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q41692620",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-hokiin-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-nishimurake",
@@ -2567,12 +3037,17 @@
     "themeIds": [],
     "areaId": "area-shingu",
     "address": "和歌山県新宮市丹鶴1丁目2-14",
-    "location": null,
+    "location": {
+      "latitude": 33.727861,
+      "longitude": 135.992639,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11628672",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.city.shingu.lg.jp/info/1020",
     "coverImageId": "img-nishimurake-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-chapmantei",
@@ -2588,12 +3063,17 @@
     "themeIds": [],
     "areaId": "area-shingu",
     "address": "和歌山県新宮市丹鶴一丁目3番2号",
-    "location": null,
+    "location": {
+      "latitude": 33.728088,
+      "longitude": 135.992752,
+      "sourceUrl": "https://maps.gsi.go.jp/",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.city.shingu.lg.jp/info/964",
     "coverImageId": "img-chapmantei-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-shingu-rekimin",
@@ -2612,12 +3092,17 @@
     "themeIds": [],
     "areaId": "area-shingu",
     "address": "和歌山県新宮市阿須賀1丁目2-28",
-    "location": null,
+    "location": {
+      "latitude": 33.72781,
+      "longitude": 135.997314,
+      "sourceUrl": "https://maps.gsi.go.jp/",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.city.shingu.lg.jp/info/918",
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-shirakawago-ogimachi",
@@ -2639,12 +3124,17 @@
     "themeIds": [],
     "areaId": "area-shirakawa-gifu",
     "address": "岐阜県大野郡白川村荻町",
-    "location": null,
+    "location": {
+      "latitude": 36.2583,
+      "longitude": 136.9083,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q66087931",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://shirakawa-go.gr.jp/highlights/",
     "coverImageId": "img-shirakawago-ogimachi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-wadake",
@@ -2663,12 +3153,17 @@
     "themeIds": [],
     "areaId": "area-shirakawa-gifu",
     "address": "岐阜県大野郡白川村荻町997",
-    "location": null,
+    "location": {
+      "latitude": 36.260067,
+      "longitude": 136.907628,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11417969",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-wadake-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-kandake",
@@ -2687,12 +3182,17 @@
     "themeIds": [],
     "areaId": "area-shirakawa-gifu",
     "address": "岐阜県大野郡白川村荻町796",
-    "location": null,
+    "location": {
+      "latitude": 36.257645,
+      "longitude": 136.907462,
+      "sourceUrl": "https://www.openstreetmap.org/node/5599670545",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-kandake-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-nagaseke",
@@ -2711,12 +3211,17 @@
     "themeIds": [],
     "areaId": "area-shirakawa-gifu",
     "address": "岐阜県大野郡白川村荻町823-2",
-    "location": null,
+    "location": {
+      "latitude": 36.257343,
+      "longitude": 136.907665,
+      "sourceUrl": "https://www.openstreetmap.org/way/236248713",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-myozenji",
@@ -2735,12 +3240,17 @@
     "themeIds": [],
     "areaId": "area-shirakawa-gifu",
     "address": "岐阜県大野郡白川村荻町679",
-    "location": null,
+    "location": {
+      "latitude": 36.256043,
+      "longitude": 136.9066,
+      "sourceUrl": "https://www.openstreetmap.org/way/236248630",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-myozenji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-minkaen",
@@ -2783,12 +3293,17 @@
     "themeIds": [],
     "areaId": "area-shirakawa-gifu",
     "address": "岐阜県大野郡白川村御母衣125",
-    "location": null,
+    "location": {
+      "latitude": 36.155351,
+      "longitude": 136.906615,
+      "sourceUrl": "https://www.openstreetmap.org/way/973228886",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-kyutoyamake-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-ainokura",
@@ -2807,12 +3322,17 @@
     "themeIds": [],
     "areaId": "area-nanto",
     "address": "富山県南砺市相倉",
-    "location": null,
+    "location": {
+      "latitude": 36.425,
+      "longitude": 136.9333,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q66087933",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-ainokura-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-suganuma",
@@ -2831,12 +3351,17 @@
     "themeIds": [],
     "areaId": "area-nanto",
     "address": "富山県南砺市菅沼",
-    "location": null,
+    "location": {
+      "latitude": 36.4056,
+      "longitude": 136.8861,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q66087934",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-suganuma-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-iwaseke",
@@ -2855,12 +3380,17 @@
     "themeIds": [],
     "areaId": "area-nanto",
     "address": "富山県南砺市西赤尾町",
-    "location": null,
+    "location": {
+      "latitude": 36.381125,
+      "longitude": 136.870625,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11475402",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-iwaseke-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-gyotokuji",
@@ -2879,12 +3409,17 @@
     "themeIds": [],
     "areaId": "area-nanto",
     "address": "富山県南砺市西赤尾町825",
-    "location": null,
+    "location": {
+      "latitude": 36.380386,
+      "longitude": 136.870697,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q128866289",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-gyotokuji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-murakamike",
@@ -2903,12 +3438,17 @@
     "themeIds": [],
     "areaId": "area-nanto",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 36.410567,
+      "longitude": 136.931006,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q127914154",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-murakamike-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-hakusangu",
@@ -2927,12 +3467,17 @@
     "themeIds": [],
     "areaId": "area-nanto",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 36.411186,
+      "longitude": 136.930589,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q127454568",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-hakusangu-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-rukeigoya",
@@ -2948,12 +3493,17 @@
     "themeIds": [],
     "areaId": "area-nanto",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 36.409368,
+      "longitude": 136.932535,
+      "sourceUrl": "https://www.openstreetmap.org/way/1342700022",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-rukeigoya-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-washinosato",
@@ -2973,12 +3523,17 @@
     "themeIds": [],
     "areaId": "area-nanto",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 36.445333,
+      "longitude": 136.974389,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11640801",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-washinosato-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-sanjingosaiden",
@@ -2997,12 +3552,17 @@
     "themeIds": [],
     "areaId": "area-tsuruoka",
     "address": "山形県鶴岡市羽黒町手向字手向7",
-    "location": null,
+    "location": {
+      "latitude": 38.702563,
+      "longitude": 139.981205,
+      "sourceUrl": "https://www.openstreetmap.org/node/3059398099",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "http://www.dewasanzan.jp/",
     "coverImageId": "img-sanjingosaiden-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-haguro-gojunoto",
@@ -3021,12 +3581,17 @@
     "themeIds": [],
     "areaId": "area-tsuruoka",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 38.70478,
+      "longitude": 139.9676,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11610424",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-haguro-gojunoto-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-haguro-ishidan",
@@ -3070,12 +3635,17 @@
     "themeIds": [],
     "areaId": "area-tsuruoka",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 38.705895,
+      "longitude": 139.964588,
+      "sourceUrl": "https://www.openstreetmap.org/way/301069342",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-haguro-minamidani",
@@ -3112,12 +3682,17 @@
     "themeIds": [],
     "areaId": "area-tsuruoka",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 38.70431,
+      "longitude": 139.972053,
+      "sourceUrl": "https://www.openstreetmap.org/node/871768618",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-dewasanzan-museum",
@@ -3133,12 +3708,17 @@
     "themeIds": [],
     "areaId": "area-tsuruoka",
     "address": "山形県鶴岡市羽黒町手向（羽黒山頂）",
-    "location": null,
+    "location": {
+      "latitude": 38.701667,
+      "longitude": 139.983083,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q65249244",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-dewasanzan-museum-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-gassanhongu",
@@ -3158,12 +3738,17 @@
     "themeIds": [],
     "areaId": "area-tsuruoka",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 38.548695,
+      "longitude": 140.026962,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11516052",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-midagahara",
@@ -3179,12 +3764,17 @@
     "themeIds": [],
     "areaId": "area-tsuruoka",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 38.586472,
+      "longitude": 140.016784,
+      "sourceUrl": "https://www.openstreetmap.org/way/615832902",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-chichu",
@@ -3200,12 +3790,17 @@
     "themeIds": [],
     "areaId": "area-naoshima",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 34.447803,
+      "longitude": 133.984761,
+      "sourceUrl": "https://www.openstreetmap.org/way/401738807",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://benesse-artsite.jp/art/chichu.html",
     "coverImageId": "img-chichu-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-leeufan",
@@ -3221,12 +3816,17 @@
     "themeIds": [],
     "areaId": "area-naoshima",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 34.448889,
+      "longitude": 133.988889,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11522528",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://benesse-artsite.jp/art/lee-ufan.html",
     "coverImageId": "img-leeufan-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-benessehouse",
@@ -3242,12 +3842,17 @@
     "themeIds": [],
     "areaId": "area-naoshima",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 34.445254,
+      "longitude": 133.990815,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q131630258",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://benesse-artsite.jp/art/benessehouse-museum.html",
     "coverImageId": "img-benessehouse-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-ieproject",
@@ -3266,12 +3871,17 @@
     "themeIds": [],
     "areaId": "area-naoshima",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 34.460207,
+      "longitude": 133.99747,
+      "sourceUrl": "https://www.openstreetmap.org/node/2401900367",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://benesse-artsite.jp/art/arthouse.html",
     "coverImageId": "img-ieproject-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-andomuseum",
@@ -3287,12 +3897,17 @@
     "themeIds": [],
     "areaId": "area-naoshima",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 34.459403,
+      "longitude": 133.997021,
+      "sourceUrl": "https://www.openstreetmap.org/node/2401898964",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://benesse-artsite.jp/art/ando-museum.html",
     "coverImageId": "img-andomuseum-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-iloveyu",
@@ -3308,12 +3923,17 @@
     "themeIds": [],
     "areaId": "area-naoshima",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 34.458028,
+      "longitude": 133.975194,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11581742",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://benesse-artsite.jp/art/naoshimasento.html",
     "coverImageId": "img-iloveyu-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-nnmoa",
@@ -3329,12 +3949,17 @@
     "themeIds": [],
     "areaId": "area-naoshima",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 34.458088,
+      "longitude": 133.998742,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q131677558",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://benesse-artsite.jp/art/nnmoa.html",
     "coverImageId": "img-nnmoa-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-teshima-artmuseum",
@@ -3350,12 +3975,17 @@
     "themeIds": [],
     "areaId": "area-tonosho",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 34.489845,
+      "longitude": 134.090313,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q2379884",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://benesse-artsite.jp/art/teshima-artmuseum.html",
     "coverImageId": "img-teshima-artmuseum-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-boltanski",
@@ -3371,12 +4001,17 @@
     "themeIds": [],
     "areaId": "area-tonosho",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 34.487875,
+      "longitude": 134.103109,
+      "sourceUrl": "https://www.openstreetmap.org/node/2916091602",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://benesse-artsite.jp/art/boltanski.html",
     "coverImageId": "img-boltanski-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-teshima-yokoohouse",
@@ -3392,12 +4027,17 @@
     "themeIds": [],
     "areaId": "area-tonosho",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 34.486861,
+      "longitude": 134.059611,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q17217541",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://benesse-artsite.jp/art/teshima-yokoohouse.html",
     "coverImageId": "img-teshima-yokoohouse-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-shiratani",
@@ -3413,12 +4053,17 @@
     "themeIds": [],
     "areaId": "area-yakushima",
     "address": "鹿児島県熊毛郡屋久島町宮之浦",
-    "location": null,
+    "location": {
+      "latitude": 30.37997,
+      "longitude": 130.57421,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11580376",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "http://y-rekumori.com/",
     "coverImageId": "img-shiratani-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-yakusugiland",
@@ -3434,12 +4079,17 @@
     "themeIds": [],
     "areaId": "area-yakushima",
     "address": "鹿児島県熊毛郡屋久島町安房 太忠嶽国有林内",
-    "location": null,
+    "location": {
+      "latitude": 30.30482,
+      "longitude": 130.57546,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q127698135",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "http://y-rekumori.com/",
     "coverImageId": "img-yakusugiland-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-jomonsugi",
@@ -3455,12 +4105,17 @@
     "themeIds": [],
     "areaId": "area-yakushima",
     "address": "鹿児島県熊毛郡屋久島町宮之浦",
-    "location": null,
+    "location": {
+      "latitude": 30.360833,
+      "longitude": 130.531944,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q589967",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-jomonsugi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-wilsonkabu",
@@ -3476,12 +4131,17 @@
     "themeIds": [],
     "areaId": "area-yakushima",
     "address": "鹿児島県熊毛郡屋久島町",
-    "location": null,
+    "location": {
+      "latitude": 30.356389,
+      "longitude": 130.541944,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11288187",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-wilsonkabu-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-kigensugi",
@@ -3497,12 +4157,17 @@
     "themeIds": [],
     "areaId": "area-yakushima",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 30.302739,
+      "longitude": 130.543572,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q106318003",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-kigensugi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-miyanouradake",
@@ -3518,12 +4183,17 @@
     "themeIds": [],
     "areaId": "area-yakushima",
     "address": "鹿児島県熊毛郡屋久島町中間",
-    "location": null,
+    "location": {
+      "latitude": 30.336116,
+      "longitude": 130.504206,
+      "sourceUrl": "https://www.openstreetmap.org/node/987483084",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-miyanouradake-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-ookonotaki",
@@ -3539,12 +4209,17 @@
     "themeIds": [],
     "areaId": "area-yakushima",
     "address": "鹿児島県熊毛郡屋久島町栗生",
-    "location": null,
+    "location": {
+      "latitude": 30.299986,
+      "longitude": 130.414136,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11435119",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-ookonotaki-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-senpironotaki",
@@ -3560,12 +4235,17 @@
     "themeIds": [],
     "areaId": "area-yakushima",
     "address": "鹿児島県熊毛郡屋久島町麦生",
-    "location": null,
+    "location": {
+      "latitude": 30.262444,
+      "longitude": 130.581889,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11405452",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-senpironotaki-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-torokinotaki",
@@ -3581,12 +4261,17 @@
     "themeIds": [],
     "areaId": "area-yakushima",
     "address": "鹿児島県熊毛郡屋久島町麦生",
-    "location": null,
+    "location": {
+      "latitude": 30.25066,
+      "longitude": 130.59065,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q63148453",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-torokinotaki-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-nagatainakahama",
@@ -3602,12 +4287,17 @@
     "themeIds": [],
     "areaId": "area-yakushima",
     "address": "鹿児島県熊毛郡屋久島町永田",
-    "location": null,
+    "location": {
+      "latitude": 30.409601,
+      "longitude": 130.43537,
+      "sourceUrl": "https://www.openstreetmap.org/way/1411757480",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "http://nagata-umigame.com/",
     "coverImageId": "img-nagatainakahama-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-seiburindo",
@@ -3644,12 +4334,17 @@
     "themeIds": [],
     "areaId": "area-yakushima",
     "address": "鹿児島県熊毛郡屋久島町平内",
-    "location": null,
+    "location": {
+      "latitude": 30.230833,
+      "longitude": 130.483333,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11482098",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-yakusugimuseum",
@@ -3665,12 +4360,17 @@
     "themeIds": [],
     "areaId": "area-yakushima",
     "address": "鹿児島県熊毛郡屋久島町安房2739-343",
-    "location": null,
+    "location": {
+      "latitude": 30.30909,
+      "longitude": 130.6329,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q127416253",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "http://www.yakusugi-museum.com/",
     "coverImageId": "img-yakusugimuseum-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-yakushimarekimin",
@@ -3686,12 +4386,17 @@
     "themeIds": [],
     "areaId": "area-yakushima",
     "address": "鹿児島県熊毛郡屋久島町宮之浦1593",
-    "location": null,
+    "location": {
+      "latitude": 30.420598,
+      "longitude": 130.568946,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q127608800",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-yakushimarekimin-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-sidotti",
@@ -3728,12 +4433,17 @@
     "themeIds": [],
     "areaId": "area-yakushima",
     "address": "鹿児島県熊毛郡屋久島町宮之浦",
-    "location": null,
+    "location": {
+      "latitude": 30.409145,
+      "longitude": 130.565198,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q130282873",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-ushidokomoisho-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-yudomari",
@@ -3749,12 +4459,17 @@
     "themeIds": [],
     "areaId": "area-yakushima",
     "address": "鹿児島県熊毛郡屋久島町湯泊1714-28",
-    "location": null,
+    "location": {
+      "latitude": 30.2342,
+      "longitude": 130.47767,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11563673",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-yudomari-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-ouchijuku",
@@ -3773,12 +4488,17 @@
     "themeIds": [],
     "areaId": "area-shimogo",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 37.334173,
+      "longitude": 139.860778,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3594058",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://ouchi-juku.com/",
     "coverImageId": "img-ouchijuku-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-oirasekeiryu",
@@ -3794,12 +4514,17 @@
     "themeIds": [],
     "areaId": "area-towada",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 40.525278,
+      "longitude": 140.9745,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q10942580",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://towadako.or.jp/towadako-oirase/",
     "coverImageId": "img-oirasekeiryu-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-choshiotaki",
@@ -3815,12 +4540,17 @@
     "themeIds": [],
     "areaId": "area-towada",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 40.488333,
+      "longitude": 140.950833,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q34750085",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-choshiotaki-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-kumoinotaki",
@@ -3836,12 +4566,17 @@
     "themeIds": [],
     "areaId": "area-towada",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 40.520293,
+      "longitude": 140.973099,
+      "sourceUrl": "https://www.openstreetmap.org/node/753051812",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-kumoinotaki-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-ishigedo",
@@ -3857,12 +4592,17 @@
     "themeIds": [],
     "areaId": "area-towada",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 40.54046,
+      "longitude": 140.978945,
+      "sourceUrl": "https://www.openstreetmap.org/node/2417882327",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-towadako",
@@ -3878,12 +4618,17 @@
     "themeIds": [],
     "areaId": "area-towada",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 40.466667,
+      "longitude": 140.866667,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q1196132",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://towadako.or.jp/towadako-oirase/",
     "coverImageId": "img-towadako-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-tsurunoyu",
@@ -3899,12 +4644,17 @@
     "themeIds": [],
     "areaId": "area-semboku",
     "address": "秋田県仙北市田沢湖田沢字先達沢国有林50",
-    "location": null,
+    "location": {
+      "latitude": 39.804846,
+      "longitude": 140.77945,
+      "sourceUrl": "https://www.openstreetmap.org/way/1205203068",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.tsurunoyu.com/",
     "coverImageId": "img-tsurunoyu-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-senkoji",
@@ -3920,12 +4670,17 @@
     "themeIds": [],
     "areaId": "area-onomichi",
     "address": "広島県尾道市東土堂町15-1",
-    "location": null,
+    "location": {
+      "latitude": 34.410925,
+      "longitude": 133.198783,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3478566",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-senkoji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-senkojikoen",
@@ -3941,12 +4696,17 @@
     "themeIds": [],
     "areaId": "area-onomichi",
     "address": "広島県尾道市西土堂町19-1",
-    "location": null,
+    "location": {
+      "latitude": 34.410278,
+      "longitude": 133.196667,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11405378",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-senkojikoen-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-nekonohosomichi",
@@ -3965,12 +4725,17 @@
     "themeIds": [],
     "areaId": "area-onomichi",
     "address": "広島県尾道市東土堂町15-17",
-    "location": null,
+    "location": {
+      "latitude": 34.410613,
+      "longitude": 133.200292,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q125536043",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-nekonohosomichi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-onomichihondori",
@@ -4010,12 +4775,17 @@
     "themeIds": [],
     "areaId": "area-onomichi",
     "address": "広島県尾道市東久保町20-28",
-    "location": null,
+    "location": {
+      "latitude": 34.412167,
+      "longitude": 133.210306,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q3191227",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-saikokuji",
@@ -4031,12 +4801,17 @@
     "themeIds": [],
     "areaId": "area-onomichi",
     "address": "広島県尾道市西久保町29-27",
-    "location": null,
+    "location": {
+      "latitude": 34.415917,
+      "longitude": 133.203389,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11627445",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-saikokuji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-onomichiu2",
@@ -4052,12 +4827,17 @@
     "themeIds": [],
     "areaId": "area-onomichi",
     "address": "広島県尾道市西御所町5-11",
-    "location": null,
+    "location": {
+      "latitude": 34.401944,
+      "longitude": 133.189861,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q66468232",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-onomichiu2-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-onomichimuseum",
@@ -4073,12 +4853,17 @@
     "themeIds": [],
     "areaId": "area-onomichi",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 34.409917,
+      "longitude": 133.1958,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11465485",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-onomichimuseum-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-saijosakagura",
@@ -4097,12 +4882,17 @@
     "themeIds": [],
     "areaId": "area-higashihiroshima",
     "address": "広島県東広島市西条本町",
-    "location": null,
+    "location": {
+      "latitude": 34.430604,
+      "longitude": 132.745036,
+      "sourceUrl": "https://www.openstreetmap.org/node/5902886361",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-saijosakagura-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-kamotsuru",
@@ -4118,12 +4908,17 @@
     "themeIds": [],
     "areaId": "area-higashihiroshima",
     "address": "広島県東広島市西条本町4-31",
-    "location": null,
+    "location": {
+      "latitude": 34.430498,
+      "longitude": 132.746208,
+      "sourceUrl": "https://www.openstreetmap.org/node/5903058834",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-kamotsuru-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-taketomishuraku",
@@ -4142,12 +4937,17 @@
     "themeIds": [],
     "areaId": "area-taketomi",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 24.330837,
+      "longitude": 124.085538,
+      "sourceUrl": "https://www.openstreetmap.org/node/2206169819",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": null,
     "coverImageId": "img-taketomishuraku-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-kaijihama",
@@ -4260,12 +5060,17 @@
     "themeIds": [],
     "areaId": "area-karatsu",
     "address": "佐賀県唐津市呼子町呼子朝市通り",
-    "location": null,
+    "location": {
+      "latitude": 33.537418,
+      "longitude": 129.895165,
+      "sourceUrl": "https://www.openstreetmap.org/way/185535394",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://yobuko-asaichi.saga.jp/",
     "coverImageId": "img-yobukoasaichi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-suehirokaeigura",
@@ -4284,12 +5089,17 @@
     "themeIds": [],
     "areaId": "area-aizuwakamatsu",
     "address": "福島県会津若松市日新町12-38",
-    "location": null,
+    "location": {
+      "latitude": 37.497936,
+      "longitude": 139.923138,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q86734889",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://sake-suehiro.co.jp/",
     "coverImageId": null,
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-kitakataasara",
@@ -4329,12 +5139,17 @@
     "themeIds": [],
     "areaId": "area-uji",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 34.888985,
+      "longitude": 135.808669,
+      "sourceUrl": "https://www.openstreetmap.org/way/332875357",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.kyoto-uji-kankou.or.jp/taihoan.html",
     "coverImageId": "img-taihoan-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-tsuen",
@@ -4353,12 +5168,17 @@
     "themeIds": [],
     "areaId": "area-uji",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 34.893252,
+      "longitude": 135.807247,
+      "sourceUrl": "https://www.openstreetmap.org/way/333067893",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.tsuentea.com/",
     "coverImageId": "img-tsuen-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-koshoji",
@@ -4374,12 +5194,17 @@
     "themeIds": [],
     "areaId": "area-uji",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 34.8901,
+      "longitude": 135.813,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11613456",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.uji-koushouji.jp/",
     "coverImageId": "img-koshoji-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-miyagawaasaichi",
@@ -4398,12 +5223,17 @@
     "themeIds": [],
     "areaId": "area-takayama",
     "address": "岐阜県高山市下三之町",
-    "location": null,
+    "location": {
+      "latitude": 36.1447,
+      "longitude": 137.25789,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q11454701",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "http://www.asaichi.net/",
     "coverImageId": "img-miyagawaasaichi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-hakodateasaichi",
@@ -4422,12 +5252,17 @@
     "themeIds": [],
     "areaId": "area-hakodate",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 41.772555,
+      "longitude": 140.725382,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q10896697",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.hakodate-asaichi.com/about/",
     "coverImageId": "img-hakodateasaichi-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "spot-ginzanonsen",
@@ -4447,11 +5282,16 @@
     "themeIds": [],
     "areaId": "area-obanazawa",
     "address": null,
-    "location": null,
+    "location": {
+      "latitude": 38.569722,
+      "longitude": 140.531111,
+      "sourceUrl": "https://www.wikidata.org/wiki/Q5563313",
+      "checkedAt": "2026-12-28"
+    },
     "officialUrl": "https://www.ginzanonsen.jp/",
     "coverImageId": "img-ginzanonsen-1",
     "publicationStatus": "published",
     "createdAt": "2026-12-11",
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-28"
   }
 ]

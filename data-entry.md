@@ -92,7 +92,12 @@ levart の本番データ（`data/` と `content/articles/`）を登録・更新
   "themeIds": [],
   "areaId": "area-example",
   "address": null,
-  "location": { "latitude": 35.0, "longitude": 135.0 },
+  "location": {
+    "latitude": 35.0,
+    "longitude": 135.0,
+    "sourceUrl": "https://www.wikidata.org/wiki/Q0",
+    "checkedAt": "2026-02-01"
+  },
   "officialUrl": null,
   "coverImageId": null,
   "publicationStatus": "draft",
@@ -103,7 +108,7 @@ levart の本番データ（`data/` と `content/articles/`）を登録・更新
 
 - `overview` は公開時に必須です。`editorialPerspective`・`background` は書ける内容がない場合 `null` にします（ページにはセクション自体が表示されません）。
 - レビューの内容を `overview` などに転記せず、ReviewEvidence として登録します。
-- `location` は地図サービスなどで位置を確認した緯度・経度（WGS84）です。確認できない場合は `null` にします。周辺スポットの計算や位置関係図には、座標のある Spot だけが使われます。
+- `location` は地図サービスなどで位置を確認した緯度・経度（WGS84）です。取得元を `sourceUrl`、確認日を `checkedAt` に記録します。広がりのある場所は代表的な地点とし、名称や住所の一致する地点を確認できない場合は推測せず `null` にします。周辺スポットの計算や位置関係図には、座標のある Spot だけが使われます。
 
 ### 4.3 ReviewEvidence
 
