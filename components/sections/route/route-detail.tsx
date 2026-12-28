@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { FC } from "react"
+import { Breadcrumbs } from "@/components/elements/breadcrumbs"
 import * as page from "@/components/elements/page.css"
 import { PreviewPending } from "@/components/elements/preview-action"
 import { PageHeader } from "@/components/elements/page-header"
@@ -22,11 +23,13 @@ export const RouteDetail: FC<{ view: RouteView }> = ({ view }) => {
           </PreviewPending>
         </p>
       )}
-      <PageHeader
-        title={route.title}
-        kicker={<Link href={paths.routes()}>ルート</Link>}
-        lead={route.description}
+      <Breadcrumbs
+        items={[
+          { name: "ルート", path: paths.routes() },
+          { name: route.title, path: paths.route(route.slug) },
+        ]}
       />
+      <PageHeader title={route.title} lead={route.description} />
       <Section id="stops" title="立ち寄る場所">
         <div className={page.stack}>
           <PositionSketch

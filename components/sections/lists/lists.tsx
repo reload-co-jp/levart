@@ -3,7 +3,14 @@ import { StoredImage } from "@/components/elements/stored-image"
 import { FC } from "react"
 import { PreviewPending } from "@/components/elements/preview-action"
 import type { PreviewAction } from "@/app/api/preview/route.dev"
-import type { Area, Article, Image, Route, Spot } from "@/lib/data/schema"
+import type {
+  Area,
+  Article,
+  Genre,
+  Image,
+  Route,
+  Spot,
+} from "@/lib/data/schema"
 import { formatDate } from "@/lib/format"
 import { paths } from "@/lib/routing"
 import * as s from "./lists.css"
@@ -25,7 +32,12 @@ type PreviewProps = { previewOnlyIds?: ReadonlySet<string> }
 
 const Thumb: FC<{ image: Image | null }> = ({ image }) =>
   image ? (
-    <StoredImage image={image} className={s.thumb} loading="lazy" />
+    <StoredImage
+      image={image}
+      className={s.thumb}
+      loading="lazy"
+      sizes="(min-width: 48em) 192px, 92vw"
+    />
   ) : null
 
 export const ArticleList: FC<
@@ -111,6 +123,19 @@ export const AreaLinks: FC<{ areas: Area[]; label: string }> = ({
     {areas.map((a) => (
       <li key={a.id}>
         <Link href={paths.area(a.slug)}>{a.name}</Link>
+      </li>
+    ))}
+  </ul>
+)
+
+export const GenreLinks: FC<{ genres: Genre[]; label: string }> = ({
+  genres,
+  label,
+}) => (
+  <ul className={s.inline} aria-label={label}>
+    {genres.map((g) => (
+      <li key={g.id}>
+        <Link href={paths.genre(g.slug)}>{g.name}</Link>
       </li>
     ))}
   </ul>

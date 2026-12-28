@@ -223,6 +223,17 @@ export const themesWithContent = (pub: PublicDataset) =>
 export const genresWithContent = (pub: PublicDataset) =>
   pub.genres.filter((g) => pub.spots.some((s) => s.genreIds.includes(g.id)))
 
+export const spotsWithGenre = (pub: PublicDataset, genreId: string) =>
+  pub.spots.filter((s) => s.genreIds.includes(genreId))
+
+/**
+ * Area pages offered to search engines. The country page repeats the spot
+ * list, and an area with a single entry repeats that entry's own page.
+ */
+export const isAreaIndexable = (pub: PublicDataset, area: Area) =>
+  area.areaType !== "country" &&
+  spotsInArea(pub, area.id).length + articlesInArea(pub, area.id).length > 1
+
 export const evidenceForSpot = (pub: PublicDataset, spotId: string) =>
   pub.reviewEvidence.filter((ev) => ev.spotId === spotId)
 

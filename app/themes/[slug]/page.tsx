@@ -1,6 +1,6 @@
 import type { Metadata } from "next"
-import Link from "next/link"
 import { notFound } from "next/navigation"
+import { Breadcrumbs } from "@/components/elements/breadcrumbs"
 import * as page from "@/components/elements/page.css"
 import { PageHeader } from "@/components/elements/page-header"
 import { Section } from "@/components/elements/section"
@@ -8,12 +8,10 @@ import { ArticleList, RouteList } from "@/components/sections/lists/lists"
 import { SpotIndex } from "@/components/sections/spot/spot-index"
 import { getPublicDataset } from "@/lib/data/production"
 import { themesWithContent } from "@/lib/data/public-dataset"
-import { listSpotSummaries } from "@/lib/data/spot-view"
+import { listSpotCards } from "@/lib/data/spot-view"
 import { buildThemeView } from "@/lib/data/views"
 import { firstSpotImage, pageMetadata } from "@/lib/metadata"
 import { paths, staticSlugParams } from "@/lib/routing"
-import { JsonLd } from "@/components/elements/json-ld"
-import { breadcrumbJsonLd } from "@/lib/structured-data"
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -42,21 +40,16 @@ const Page = async ({ params }: Props) => {
   const pub = getPublicDataset()
   const view = buildThemeView(pub, (await params).slug)
   if (!view) notFound()
-  const spotIds = new Set(view.spots.map((s) => s.id))
-  const items = listSpotSummaries(pub).filter((i) => spotIds.has(i.spot.id))
+  const items = listSpotCards(pub, view.spots)
   return (
     <div className={page.container}>
-      <JsonLd
-        data={breadcrumbJsonLd([
+      <Breadcrumbs
+        items={[
           { name: "特集", path: paths.themes() },
           { name: view.theme.name, path: paths.theme(view.theme.slug) },
-        ])}
+        ]}
       />
-      <PageHeader
-        title={view.theme.name}
-        kicker={<Link href={paths.themes()}>特集</Link>}
-        lead={view.theme.description}
-      />
+      <PageHeader title={view.theme.name} lead={view.theme.description} />
       {view.articles.length > 0 && (
         <Section id="articles" title="記事">
           <ArticleList

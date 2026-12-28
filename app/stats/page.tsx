@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import Link from "next/link"
+import { Breadcrumbs } from "@/components/elements/breadcrumbs"
 import * as page from "@/components/elements/page.css"
 import { PageHeader } from "@/components/elements/page-header"
 import {
@@ -28,6 +29,9 @@ const Page = () => {
   const hasEvidence = overview.evidence > 0
   return (
     <div className={page.container}>
+      <Breadcrumbs
+        items={[{ name: "掲載データの統計", path: paths.stats() }]}
+      />
       <PageHeader
         title="掲載データの統計"
         lead={`levart が確認して掲載しているデータを件数でまとめています（${formatDate(new Date().toISOString())}時点）。`}

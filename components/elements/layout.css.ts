@@ -41,11 +41,13 @@ export const titleLink = style({
   textDecoration: "none",
 })
 
+/** Hidden on narrow screens, where the sticky header must stay low. */
 export const tagline = style({
+  display: "none",
   color: vars.color.inkMuted,
   fontSize: vars.fontSize.xs,
   "@media": {
-    [media.md]: { fontSize: vars.fontSize.sm },
+    [media.lg]: { display: "block" },
   },
 })
 
@@ -59,34 +61,31 @@ export const footer = style({
   borderTop: `1px solid ${vars.color.rule}`,
   color: vars.color.inkMuted,
   fontSize: vars.fontSize.xs,
-  textAlign: "center",
 })
 
 export const footerInner = style({
   ...container,
+  display: "grid",
+  gap: vars.space.lg,
   paddingBlock: vars.space.xl,
 })
 
-/** Text menu separated by thin vertical rules. */
+/** Text menu separated by thin vertical rules; one scrollable line. */
 export const nav = style({
   width: "100%",
   fontSize: vars.fontSize.sm,
   display: "flex",
-  flexWrap: "wrap",
-  justifyContent: "center",
-  gap: `${vars.space.xs} 0`,
+  overflowX: "auto",
+  whiteSpace: "nowrap",
+  scrollbarWidth: "none",
   "@media": {
-    [media.md]: {
-      width: "auto",
-      marginLeft: "auto",
-      justifyContent: "flex-end",
-    },
+    [media.md]: { width: "auto", marginLeft: "auto" },
   },
 })
 
 globalStyle(`${nav} > a`, {
   position: "relative",
-  paddingInline: vars.space.md,
+  padding: `${vars.space.xs} 0.75rem`,
   color: vars.color.ink,
   textDecoration: "none",
 })
@@ -102,4 +101,8 @@ globalStyle(`${nav} > a + a::before`, {
   height: "1em",
   transform: "translateY(-50%)",
   background: vars.color.rule,
+})
+
+globalStyle(`${nav} > a:first-child`, {
+  "@media": { "screen and (max-width: 47.99em)": { paddingLeft: 0 } },
 })

@@ -14,6 +14,7 @@ export const paths = {
   spot: (slug: string) => `/spots/${slug}/`,
   areas: () => "/areas/",
   area: (slug: string) => `/areas/${slug}/`,
+  genre: (slug: string) => `/genres/${slug}/`,
   themes: () => "/themes/",
   theme: (slug: string) => `/themes/${slug}/`,
   articles: () => "/articles/",
@@ -22,4 +23,6 @@ export const paths = {
   route: (slug: string) => `/routes/${slug}/`,
   reviews: () => "/reviews/",
   stats: () => "/stats/",
+  about: () => "/about/",
+  privacy: () => "/privacy/",
 }

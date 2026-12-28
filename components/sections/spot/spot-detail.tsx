@@ -1,6 +1,8 @@
 import Link from "next/link"
 import { StoredImage } from "@/components/elements/stored-image"
 import { FC } from "react"
+import { Breadcrumbs } from "@/components/elements/breadcrumbs"
+import { PageToc } from "@/components/elements/page-toc"
 import { Paragraphs } from "@/components/elements/paragraphs"
 import { PreviewBadge } from "@/components/elements/preview-badge"
 import { PreviewActionButton } from "@/components/elements/preview-action"
@@ -15,10 +17,11 @@ import { paths } from "@/lib/routing"
 import { Section } from "@/components/elements/section"
 import * as page from "@/components/elements/page.css"
 import type { SpotView } from "@/lib/data/spot-view"
-import { formatDate, spotTypeLabels } from "@/lib/format"
+import { factHeadline, formatDate, spotTypeLabels } from "@/lib/format"
 import { EvidenceList } from "./evidence-list"
 import { SourceLink } from "./source-link"
 import { SpotFacts } from "./spot-facts"
+import { SpotIndex } from "./spot-index"
 import * as s from "./spot.css"
 
 export const SpotDetail: FC<{ view: SpotView }> = ({ view }) => {
@@ -42,18 +45,31 @@ export const SpotDetail: FC<{ view: SpotView }> = ({ view }) => {
         </PreviewActionButton>
       </>
     )
+  const visitTitle = factHeadline(facts) || "訪問のための情報"
+  const toc = [
+    spot.overview && { id: "overview", title: "概要" },
+    { id: "visit", title: visitTitle },
+    evidence.length > 0 && { id: "evidence", title: "確認できた体験の記述" },
+    spot.editorialPerspective && { id: "perspective", title: "編集部の視点" },
+    spot.background && { id: "background", title: "背景" },
+    view.nearby.length > 0 && { id: "nearby", title: "周辺のスポット" },
+    view.sameArea.length > 0 && {
+      id: "same-area",
+      title: "同じ地域のスポット",
+    },
+    { id: "sources", title: "出典と確認について" },
+  ].filter((item) => !!item)
   return (
     <article className={page.container}>
+      <Breadcrumbs
+        items={[
+          ...areaPath
+            .filter((a) => a.areaType !== "country")
+            .map((a) => ({ name: a.name, path: paths.area(a.slug) })),
+          { name: spot.name, path: paths.spot(spot.slug) },
+        ]}
+      />
       <header className={s.header}>
-        {areaPath.length > 0 && (
-          <ol className={s.breadcrumb} aria-label="所在地域">
-            {areaPath.map((area) => (
-              <li key={area.id}>
-                <Link href={paths.area(area.slug)}>{area.name}</Link>
-              </li>
-            ))}
-          </ol>
-        )}
         <h1 className={s.name}>
           {previewOnlyIds.has(spot.id) && (
             <>
@@ -75,7 +91,7 @@ export const SpotDetail: FC<{ view: SpotView }> = ({ view }) => {
           <li className={s.tag}>{spotTypeLabels[spot.spotType]}</li>
           {genres.map((g) => (
             <li key={g.id} className={s.tag}>
-              {g.name}
+              <Link href={paths.genre(g.slug)}>{g.name}</Link>
             </li>
           ))}
           {themes.map((t) => (
@@ -88,18 +104,66 @@ export const SpotDetail: FC<{ view: SpotView }> = ({ view }) => {
 
       {coverImage && (
         <figure className={s.figure}>
-          <StoredImage image={coverImage} className={s.image} />
+          <StoredImage
+            image={coverImage}
+            className={s.image}
+            priority
+            sizes="(min-width: 72em) 1072px, 92vw"
+          />
           <figcaption className={s.caption}>
             {coverImage.creditText}（{coverImage.license}）
           </figcaption>
         </figure>
       )}
 
+      <PageToc items={toc} />
+
       {spot.overview && (
         <Section id="overview" title="概要">
           <Paragraphs text={spot.overview} className={s.prose} />
         </Section>
       )}
+
+      <Section id="visit" title={visitTitle}>
+        <div className={s.stack}>
+          {facts.length > 0 ? (
+            <SpotFacts facts={facts} previewOnlyIds={previewOnlyIds} />
+          ) : (
+            <p className={page.note}>
+              公式情報で確認できた実用情報は、まだ掲載していません。
+            </p>
+          )}
+          {spot.address && <p>所在地: {spot.address}</p>}
+          {spot.location && (
+            <p>
+              地図で見る:{" "}
+              <a
+                href={mapLinks(spot.location).openStreetMap}
+                rel="noopener noreferrer"
+              >
+                OpenStreetMap
+              </a>
+              {" ・ "}
+              <a
+                href={mapLinks(spot.location).googleMaps}
+                rel="noopener noreferrer"
+              >
+                Google マップ
+              </a>
+            </p>
+          )}
+          {spot.officialUrl && (
+            <p>
+              <a href={spot.officialUrl} rel="noopener noreferrer">
+                公式サイト
+              </a>
+            </p>
+          )}
+          <p className={page.note}>
+            営業時間・料金などは変更される場合があります。訪問前に公式情報をご確認ください。
+          </p>
+        </div>
+      </Section>
 
       {evidence.length > 0 && (
         <Section id="evidence" title="確認できた体験の記述">
@@ -142,47 +206,6 @@ export const SpotDetail: FC<{ view: SpotView }> = ({ view }) => {
         </Section>
       )}
 
-      <Section id="visit" title="訪問のための情報">
-        <div className={s.stack}>
-          {facts.length > 0 ? (
-            <SpotFacts facts={facts} previewOnlyIds={previewOnlyIds} />
-          ) : (
-            <p className={page.note}>
-              公式情報で確認できた実用情報は、まだ掲載していません。
-            </p>
-          )}
-          {spot.address && <p>所在地: {spot.address}</p>}
-          {spot.location && (
-            <p>
-              地図で見る:{" "}
-              <a
-                href={mapLinks(spot.location).openStreetMap}
-                rel="noopener noreferrer"
-              >
-                OpenStreetMap
-              </a>
-              {" ・ "}
-              <a
-                href={mapLinks(spot.location).googleMaps}
-                rel="noopener noreferrer"
-              >
-                Google マップ
-              </a>
-            </p>
-          )}
-          {spot.officialUrl && (
-            <p>
-              <a href={spot.officialUrl} rel="noopener noreferrer">
-                公式サイト
-              </a>
-            </p>
-          )}
-          <p className={page.note}>
-            営業時間・料金などは変更される場合があります。訪問前に公式情報をご確認ください。
-          </p>
-        </div>
-      </Section>
-
       {view.articles.length > 0 && (
         <Section id="articles" title="この場所を扱う記事">
           <ArticleList
@@ -219,10 +242,7 @@ export const SpotDetail: FC<{ view: SpotView }> = ({ view }) => {
 
       {view.sameArea.length > 0 && (
         <Section id="same-area" title="同じ地域のスポット">
-          <SpotLinkList
-            previewOnlyIds={previewOnlyIds}
-            spots={view.sameArea.map((spot) => ({ spot }))}
-          />
+          <SpotIndex items={view.sameAreaCards} headingLevel="h3" />
         </Section>
       )}
 

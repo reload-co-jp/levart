@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { Breadcrumbs } from "@/components/elements/breadcrumbs"
 import * as page from "@/components/elements/page.css"
 import { PageHeader } from "@/components/elements/page-header"
 import { ThemeList } from "@/components/sections/lists/theme-list"
@@ -19,6 +20,7 @@ const Page = () => {
   const themes = themesWithContent(getPublicDataset())
   return (
     <div className={page.container}>
+      <Breadcrumbs items={[{ name: "特集", path: paths.themes() }]} />
       <PageHeader
         title="特集から探す"
         lead="編集部が設定した切り口から、場所や記事をたどれます。"

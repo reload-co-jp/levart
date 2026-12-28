@@ -88,24 +88,25 @@ levart（travel の逆読み）は、海外メディアや旅行者の体験、�
 ### 技術スタック
 
 - Next.js（App Router、静的書き出し）/ React / TypeScript
-- スタイリング: vanilla-extract（`*.css.ts`）。フォントは丸ゴシック系の Web フォント「Kiwi Maru」（`next/font/google` でビルド時に取り込み、自己ホスト）を使用し、OS 標準フォントをフォールバックに指定
+- スタイリング: vanilla-extract（`*.css.ts`）。見出しは丸ゴシック系の Web フォント「Kiwi Maru」（`next/font/google` でビルド時に取り込み、自己ホスト）、本文は表示を待たせないよう OS 標準フォントを使用
 - データ: リポジトリ内の JSON（`data/`）と MDX（`content/articles/`）。zod でスキーマを検証
 - テスト: Vitest / Testing Library
 - 公開: GitHub Pages（本番ドメイン `https://levart.reload.co.jp`、ルート直下で公開）
 
 ### コマンド
 
-| コマンド                       | 内容                                                                                                                               |
-| ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------- |
-| `pnpm dev`                     | 開発サーバー（未公開・未承認のデータも印付きで表示）                                                                               |
-| `pnpm build`                   | データ検証 → 静的書き出し（`out/`）→ 内部リンク検査                                                                                |
-| `pnpm validate:data`           | `data/` と `content/` のスキーマ・参照整合性・業務ルールを検証                                                                     |
-| `pnpm check:links`             | 書き出し済みの `out/` で内部リンク・画像の参照切れを検査                                                                           |
-| `pnpm images:size`             | 画像の width・height を実寸と照合（`--write` で記入・修正）                                                                        |
-| `pnpm images:commons`          | Wikimedia Commons から画像候補を検索・取り込み（`search` / `import`）。検索済みのスポットは `--refresh` を付けない限り再検索しない |
-| `pnpm data:status`             | 状態ごとの件数と要対応の項目（再確認が必要な実用情報など）を表示                                                                   |
-| `pnpm test`                    | テスト                                                                                                                             |
-| `pnpm typecheck` / `pnpm lint` | 型チェック / Lint                                                                                                                  |
+| コマンド                       | 内容                                                                                                                                                                              |
+| ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `pnpm dev`                     | 開発サーバー（未公開・未承認のデータも印付きで表示）                                                                                                                              |
+| `pnpm build`                   | データ検証 → 縮小画像の生成 → 静的書き出し（`out/`）→ 内部リンク検査                                                                                                              |
+| `pnpm validate:data`           | `data/` と `content/` のスキーマ・参照整合性・業務ルールを検証                                                                                                                    |
+| `pnpm check:links`             | 書き出し済みの `out/` で内部リンク・画像の参照切れを検査                                                                                                                          |
+| `pnpm images:size`             | 画像の width・height を実寸と照合（`--write` で記入・修正）                                                                                                                       |
+| `pnpm images:variants`         | 表示用の縮小画像（WebP）を `public/images-generated/` に生成（Git 管理外）。`pnpm dev`・`pnpm build` の開始時に自動実行。開発サーバーの起動中に画像を追加した場合は手動で実行する |
+| `pnpm images:commons`          | Wikimedia Commons から画像候補を検索・取り込み（`search` / `import`）。検索済みのスポットは `--refresh` を付けない限り再検索しない                                                |
+| `pnpm data:status`             | 状態ごとの件数と要対応の項目（再確認が必要な実用情報など）を表示                                                                                                                  |
+| `pnpm test`                    | テスト                                                                                                                                                                            |
+| `pnpm typecheck` / `pnpm lint` | 型チェック / Lint                                                                                                                                                                 |
 
 ### ディレクトリ
 

@@ -1,8 +1,24 @@
 import type { MetadataRoute } from "next"
 import type { PublicDataset } from "./data/public-dataset"
-import { areasWithContent, themesWithContent } from "./data/public-dataset"
+import {
+  areasWithContent,
+  genresWithContent,
+  isAreaIndexable,
+  spotsInArea,
+  spotsWithGenre,
+  themesWithContent,
+} from "./data/public-dataset"
 import { paths } from "./routing"
 import { absoluteUrl } from "./site"
+
+/** A listing page changes when one of its spots does. */
+const lastModified = (spots: { updatedAt: string }[]) => {
+  const latest = spots
+    .map((s) => s.updatedAt)
+    .sort()
+    .at(-1)
+  return latest ? { lastModified: latest } : {}
+}
 
 /** Public pages only. Placeholders and empty listing pages are excluded. */
 export const buildSitemap = (
@@ -25,12 +41,23 @@ export const buildSitemap = (
     ...(pub.routes.length > 0 ? [{ url: url(paths.routes()) }] : []),
     { url: url(paths.reviews()) },
     { url: url(paths.stats()) },
+    { url: url(paths.about()) },
+    { url: url(paths.privacy()) },
     ...pub.spots.map((s) => ({
       url: url(paths.spot(s.slug)),
       lastModified: s.updatedAt,
       ...images(s.coverImageId),
     })),
-    ...areasWithContent(pub).map((a) => ({ url: url(paths.area(a.slug)) })),
+    ...areasWithContent(pub)
+      .filter((a) => isAreaIndexable(pub, a))
+      .map((a) => ({
+        url: url(paths.area(a.slug)),
+        ...lastModified(spotsInArea(pub, a.id)),
+      })),
+    ...genresWithContent(pub).map((g) => ({
+      url: url(paths.genre(g.slug)),
+      ...lastModified(spotsWithGenre(pub, g.id)),
+    })),
     ...themes.map((t) => ({ url: url(paths.theme(t.slug)) })),
     ...pub.articles.map((a) => ({
       url: url(paths.article(a.slug)),

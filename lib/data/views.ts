@@ -6,7 +6,9 @@ import {
   articlesInArea,
   articlesWithTheme,
   areasWithContent,
+  genresWithContent,
   spotsInArea,
+  spotsWithGenre,
   spotsWithTheme,
   themesWithContent,
 } from "./public-dataset"
@@ -98,6 +100,14 @@ export const buildAreaIndex = (pub: PublicDataset): AreaNode[] => {
     .map((a) => ({ area: a, children: children(a.id) }))
 }
 
+/** Prefectures (or other top entries) with pages, below the country. */
+export const topLevelAreas = (pub: PublicDataset): Area[] =>
+  buildAreaIndex(pub).flatMap((root) =>
+    root.area.areaType === "country"
+      ? root.children.map((c) => c.area)
+      : [root.area]
+  )
+
 // --- Theme ----------------------------------------------------------------
 
 export const buildThemeView = (pub: PublicDataset, slug: string) => {
@@ -111,6 +121,13 @@ export const buildThemeView = (pub: PublicDataset, slug: string) => {
   }
 }
 export type ThemeView = NonNullable<ReturnType<typeof buildThemeView>>
+
+// --- Genre ----------------------------------------------------------------
+
+export const buildGenreView = (pub: PublicDataset, slug: string) => {
+  const genre = genresWithContent(pub).find((g) => g.slug === slug)
+  return genre ? { genre, spots: spotsWithGenre(pub, genre.id) } : null
+}
 
 // --- Article --------------------------------------------------------------
 
@@ -141,6 +158,33 @@ export type ArticleView = NonNullable<ReturnType<typeof buildArticleView>>
 
 export const listArticles = (pub: PublicDataset) =>
   [...pub.articles].sort(byPublishedDesc)
+
+/**
+ * Articles grouped by prefecture, in the order of the area data. Articles
+ * that cover several prefectures (or none) come last, with `prefecture: null`.
+ */
+export const groupArticlesByPrefecture = (
+  pub: PublicDataset
+): { prefecture: Area | null; articles: Article[] }[] => {
+  const withPage = areaPageIds(pub)
+  const groups = new Map<string | null, Article[]>()
+  for (const article of listArticles(pub)) {
+    const ids = new Set(
+      article.areaIds.map(
+        (id) =>
+          areaPathOf(pub, id).find((a) => a.areaType === "prefecture")?.id ??
+          null
+      )
+    )
+    const [only = null] = ids.size === 1 ? ids : []
+    const key = only !== null && withPage.has(only) ? only : null
+    groups.set(key, [...(groups.get(key) ?? []), article])
+  }
+  return [...pub.areas, null].flatMap((prefecture) => {
+    const articles = groups.get(prefecture?.id ?? null)
+    return articles ? [{ prefecture, articles }] : []
+  })
+}
 
 // --- Route ----------------------------------------------------------------
 
@@ -181,10 +225,7 @@ export const buildHomeView = (pub: PublicDataset) => ({
     .sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))
     .slice(0, HOME_SPOT_LIMIT),
   themes: themesWithContent(pub),
-  areas: buildAreaIndex(pub).flatMap((root) =>
-    root.area.areaType === "country"
-      ? root.children.map((c) => c.area)
-      : [root.area]
-  ),
+  genres: genresWithContent(pub),
+  areas: topLevelAreas(pub),
   routes: pub.routes,
 })

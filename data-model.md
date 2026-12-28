@@ -128,26 +128,26 @@ Spot の場所・対象のジャンル。固定の列挙値ではなくマスタ
 
 紹介対象となる場所・施設・地域・体験。
 
-| 属性                  | 意味                                                             |
-| --------------------- | ---------------------------------------------------------------- |
-| id                    | 一意なID                                                         |
-| slug                  | URL用識別子                                                      |
-| name                  | 表示名                                                           |
-| alternateNames        | 別名・表記揺れ                                                   |
-| summary               | 一覧・メタディスクリプション用の1〜2文の要約                     |
-| overview              | スポットの基本的な概要（編集部の記述）。公開時は必須             |
-| editorialPerspective  | 日本の読者にとっての新しい見方・再発見のポイント（編集部の解釈） |
-| background            | 歴史・文化・自然・地域などの背景情報。`{ body, sourceIds }`      |
-| spotType              | `facility` / `naturalFeature` / `area` / `experience` / `other`  |
-| genreIds              | Genre への参照（複数可）                                         |
-| themeIds              | Theme への参照（複数可）                                         |
-| areaId                | 所属 Area（最も具体的なもの）                                    |
-| address               | 住所                                                             |
-| location              | `{ latitude, longitude }`。未確認は `null`                       |
-| officialUrl           | 公式URL                                                          |
-| coverImageId          | 代表画像（Image への参照）                                       |
-| publicationStatus     | 公開状態                                                         |
-| createdAt / updatedAt | 作成・更新日時                                                   |
+| 属性                  | 意味                                                               |
+| --------------------- | ------------------------------------------------------------------ |
+| id                    | 一意なID                                                           |
+| slug                  | URL用識別子                                                        |
+| name                  | 表示名                                                             |
+| alternateNames        | 別名・表記揺れ                                                     |
+| summary               | 一覧・メタディスクリプション用の1〜2文の要約                       |
+| overview              | スポットの基本的な概要（編集部の記述）。公開時は必須               |
+| editorialPerspective  | 日本の読者にとっての新しい見方・再発見のポイント（編集部の解釈）   |
+| background            | 歴史・文化・自然・地域などの背景情報。`{ body, sourceIds }`        |
+| spotType              | `facility` / `naturalFeature` / `area` / `experience` / `other`    |
+| genreIds              | Genre への参照（複数可）                                           |
+| themeIds              | Theme への参照（複数可）                                           |
+| areaId                | 所属 Area（最も具体的なもの）                                      |
+| address               | 住所                                                               |
+| location              | `{ latitude, longitude, sourceUrl?, checkedAt? }`。未確認は `null` |
+| officialUrl           | 公式URL                                                            |
+| coverImageId          | 代表画像（Image への参照）                                         |
+| publicationStatus     | 公開状態                                                           |
+| createdAt / updatedAt | 作成・更新日時                                                     |
 
 #### Spot の編集情報
 
@@ -162,7 +162,7 @@ Spot の場所・対象のジャンル。固定の列挙値ではなくマスタ
 - 本文はプレーンテキストで、空行で段落を区切る。マークアップは解釈しない。
 - `background.sourceIds` には、公式・公的資料や記事などの Source を指定する。`approved` の Source のみ表示される。
 - 体験の記述は ReviewEvidence、実用情報は SpotFact、詳しい読み物は Article として管理し、これらの項目に転記しない。
-- `location` は地図ライブラリに依存しない緯度・経度（WGS84）として保持する。
+- `location` は地図ライブラリに依存しない緯度・経度（WGS84）として保持する。`sourceUrl`・`checkedAt` に取得元と確認日を記録する。取得元が OpenStreetMap の場合は「© OpenStreetMap contributors」の表示が必要（ODbL）。
 
 ### 4.4 SpotFact（変動情報）
 

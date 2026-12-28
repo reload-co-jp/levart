@@ -19,6 +19,9 @@ export const spotTypeSchema = z.enum([
 export const locationSchema = z.strictObject({
   latitude: z.number().min(-90).max(90),
   longitude: z.number().min(-180).max(180),
+  /** Where the coordinates were taken from, and when. */
+  sourceUrl: urlSchema.optional(),
+  checkedAt: dateSchema.optional(),
 })
 
 /**

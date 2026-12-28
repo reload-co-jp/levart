@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { Breadcrumbs } from "@/components/elements/breadcrumbs"
 import * as page from "@/components/elements/page.css"
 import { PageHeader } from "@/components/elements/page-header"
 import { RouteList } from "@/components/sections/lists/lists"
@@ -17,6 +18,7 @@ const Page = () => {
   const { routes, preview } = getPublicDataset()
   return (
     <div className={page.container}>
+      <Breadcrumbs items={[{ name: "ルート", path: paths.routes() }]} />
       <PageHeader title="ルート" />
       {routes.length > 0 ? (
         <RouteList

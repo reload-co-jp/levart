@@ -1,8 +1,8 @@
 "use client"
 
 import { FC, useState } from "react"
-import type { SpotSummary } from "@/lib/data/spot-view"
-import { SpotIndex } from "./spot-index"
+import type { SpotCard } from "@/lib/data/spot-card"
+import { SpotGroups } from "./spot-groups"
 import * as s from "./spot-filter.css"
 
 type Option = { id: string; name: string }
@@ -12,7 +12,7 @@ type Option = { id: string; name: string }
  * the full list is shown. Counts are not displayed.
  */
 export const SpotFilter: FC<{
-  items: SpotSummary[]
+  items: SpotCard[]
   genres: Option[]
   aspectTags: Option[]
 }> = ({ items, genres, aspectTags }) => {
@@ -21,7 +21,7 @@ export const SpotFilter: FC<{
 
   const visible = items.filter(
     (i) =>
-      (genre === null || i.spot.genreIds.includes(genre)) &&
+      (genre === null || i.genreIds.includes(genre)) &&
       (tag === null || i.aspectTagIds.includes(tag))
   )
 
@@ -65,7 +65,7 @@ export const SpotFilter: FC<{
         )}
       </div>
       {visible.length > 0 ? (
-        <SpotIndex items={visible} />
+        <SpotGroups items={visible} />
       ) : (
         <p className={s.empty}>条件に合うスポットはありません。</p>
       )}

@@ -1,7 +1,19 @@
 import type { SpotView } from "./data/spot-view"
 import type { ArticleView } from "./data/views"
 import { paths } from "./routing"
-import { SITE_DESCRIPTION, SITE_NAME, absoluteUrl } from "./site"
+import { OPERATOR, SITE_DESCRIPTION, SITE_NAME, absoluteUrl } from "./site"
+
+const organization = (siteUrl?: string) => ({
+  "@type": "Organization",
+  name: SITE_NAME,
+  url: absoluteUrl(paths.home(), siteUrl),
+  logo: absoluteUrl("/apple-icon.png", siteUrl),
+  parentOrganization: {
+    "@type": "Organization",
+    name: OPERATOR.name,
+    url: OPERATOR.url,
+  },
+})
 
 /**
  * schema.org data for a spot. Deliberately has no rating or review
@@ -10,6 +22,7 @@ import { SITE_DESCRIPTION, SITE_NAME, absoluteUrl } from "./site"
 export const spotJsonLd = (view: SpotView, siteUrl?: string) => {
   const { spot, coverImage, areaPath } = view
   const prefecture = areaPath.find((a) => a.areaType === "prefecture")
+  const municipality = areaPath.find((a) => a.areaType === "municipality")
   return {
     "@context": "https://schema.org",
     "@type": "TouristAttraction",
@@ -34,6 +47,7 @@ export const spotJsonLd = (view: SpotView, siteUrl?: string) => {
         addressCountry: "JP",
         ...(spot.address && { streetAddress: spot.address }),
         ...(prefecture && { addressRegion: prefecture.name }),
+        ...(municipality && { addressLocality: municipality.name }),
       },
     }),
   }
@@ -52,11 +66,11 @@ export const articleJsonLd = (view: ArticleView, siteUrl?: string) => {
     ...((article.updatedAt ?? article.publishedAt) && {
       dateModified: article.updatedAt ?? article.publishedAt,
     }),
-    ...(article.author && {
-      author: { "@type": "Person", name: article.author },
-    }),
+    author: article.author
+      ? { "@type": "Person", name: article.author }
+      : organization(siteUrl),
     ...(coverImage && { image: absoluteUrl(coverImage.file.path, siteUrl) }),
-    publisher: { "@type": "Organization", name: SITE_NAME },
+    publisher: organization(siteUrl),
     about: view.spotRefs
       .filter((r) => r.role === "main")
       .map((r) => ({
@@ -91,4 +105,5 @@ export const websiteJsonLd = (siteUrl?: string) => ({
   description: SITE_DESCRIPTION,
   url: absoluteUrl(paths.home(), siteUrl),
   inLanguage: "ja",
+  publisher: organization(siteUrl),
 })

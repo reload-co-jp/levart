@@ -47,3 +47,6 @@ out/
 .commons/
 
 next-env.d.ts
+
+# Resized images (scripts/image-variants.ts)
+public/images-generated/

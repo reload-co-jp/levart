@@ -5,8 +5,6 @@ import { getPublicDataset } from "@/lib/data/production"
 import { buildRouteView } from "@/lib/data/views"
 import { firstSpotImage, pageMetadata } from "@/lib/metadata"
 import { paths, staticSlugParams } from "@/lib/routing"
-import { JsonLd } from "@/components/elements/json-ld"
-import { breadcrumbJsonLd } from "@/lib/structured-data"
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -37,17 +35,7 @@ export const generateMetadata = async ({
 const Page = async ({ params }: Props) => {
   const view = buildRouteView(getPublicDataset(), (await params).slug)
   if (!view) notFound()
-  return (
-    <>
-      <JsonLd
-        data={breadcrumbJsonLd([
-          { name: "ルート", path: paths.routes() },
-          { name: view.route.title, path: paths.route(view.route.slug) },
-        ])}
-      />
-      <RouteDetail view={view} />
-    </>
-  )
+  return <RouteDetail view={view} />
 }
 
 export default Page

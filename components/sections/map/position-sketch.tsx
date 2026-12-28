@@ -33,6 +33,64 @@ export const projectSpots = (spots: Spot[]): Point[] => {
   }))
 }
 
+const FONT_SIZE = 15
+const LABEL_GAP = 12
+
+type Box = { left: number; right: number; top: number; bottom: number }
+export type SketchLabel = { x: number; anchor: "start" | "end" }
+
+const overlaps = (a: Box, b: Box) =>
+  a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom
+
+/**
+ * Chooses a side for each label so that it covers no other label or point. A
+ * label with no free side is `null`: its point still links to the spot and
+ * carries the name. `firstId` is placed before the others.
+ */
+export const placeLabels = (
+  points: { id: string; text: string; x: number; y: number }[],
+  firstId?: string
+): Map<string, SketchLabel | null> => {
+  const placed: Box[] = []
+  const labels = new Map<string, SketchLabel | null>()
+  const ordered = [...points].sort(
+    (a, b) => Number(b.id === firstId) - Number(a.id === firstId)
+  )
+  for (const p of ordered) {
+    const width = p.text.length * FONT_SIZE
+    const sides = (["start", "end"] as const).map((anchor) => {
+      const x = anchor === "start" ? p.x + LABEL_GAP : p.x - LABEL_GAP
+      const left = anchor === "start" ? x : x - width
+      return {
+        label: { x, anchor },
+        box: {
+          left,
+          right: left + width,
+          top: p.y - FONT_SIZE * 0.7,
+          bottom: p.y + FONT_SIZE * 0.7,
+        },
+      }
+    })
+    const free = sides.find(
+      ({ box }) =>
+        box.left >= 0 &&
+        box.right <= WIDTH &&
+        !placed.some((other) => overlaps(box, other)) &&
+        !points.some(
+          (other) =>
+            other.id !== p.id &&
+            other.x > box.left &&
+            other.x < box.right &&
+            other.y > box.top &&
+            other.y < box.bottom
+        )
+    )
+    if (free) placed.push(free.box)
+    labels.set(p.id, free?.label ?? null)
+  }
+  return labels
+}
+
 /**
  * A schematic of relative positions. No map tiles are used; it is not a map
  * for navigation.
@@ -46,6 +104,17 @@ export const PositionSketch: FC<{
 }> = ({ spots, title, highlightId, connect = false }) => {
   const points = projectSpots(spots)
   if (points.length < 2) return null
+  const textOf = (p: Point, i: number) =>
+    `${connect ? `${i + 1}. ` : ""}${p.spot.name}`
+  const labels = placeLabels(
+    points.map((p, i) => ({
+      id: p.spot.id,
+      text: textOf(p, i),
+      x: p.x,
+      y: p.y,
+    })),
+    highlightId
+  )
   return (
     <figure className={s.figure}>
       <svg
@@ -65,31 +134,46 @@ export const PositionSketch: FC<{
         )}
         {points.map((p, i) => {
           const active = p.spot.id === highlightId
+          const label = labels.get(p.spot.id)
           return (
-            <a key={p.spot.id} href={paths.spot(p.spot.slug)}>
+            <a
+              key={p.spot.id}
+              href={paths.spot(p.spot.slug)}
+              aria-label={p.spot.name}
+            >
+              <title>{p.spot.name}</title>
               <circle
                 cx={p.x}
                 cy={p.y}
                 r={active ? 9 : 6}
                 fill={active ? vars.color.accent : vars.color.ink}
               />
-              <text
-                x={p.x + 12}
-                y={p.y + 5}
-                fontSize={15}
-                fill={vars.color.ink}
-                textAnchor={p.x > WIDTH * 0.7 ? "end" : "start"}
-                dx={p.x > WIDTH * 0.7 ? -24 : 0}
-              >
-                {connect ? `${i + 1}. ` : ""}
-                {p.spot.name}
-              </text>
+              {label && (
+                <text
+                  x={label.x}
+                  y={p.y + 5}
+                  fontSize={FONT_SIZE}
+                  fill={vars.color.ink}
+                  textAnchor={label.anchor}
+                >
+                  {textOf(p, i)}
+                </text>
+              )}
             </a>
           )
         })}
       </svg>
       <figcaption className={s.caption}>
-        位置関係の概略図（緯度・経度から作図。縮尺・道路は表していません）
+        位置関係の概略図（緯度・経度から作図。縮尺・道路は表していません。点を選ぶとスポットのページへ移動します）
+        <br />
+        位置情報:{" "}
+        <a
+          href="https://www.openstreetmap.org/copyright"
+          rel="noopener noreferrer"
+        >
+          © OpenStreetMap contributors
+        </a>
+        、Wikidata、国土地理院
       </figcaption>
     </figure>
   )

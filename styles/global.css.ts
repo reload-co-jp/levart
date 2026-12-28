@@ -14,7 +14,7 @@ globalStyle("html", {
 globalStyle("body", {
   background: vars.color.paper,
   color: vars.color.ink,
-  fontFamily: vars.font.rounded,
+  fontFamily: vars.font.sans,
   fontSize: vars.fontSize.md,
   lineHeight: 1.8,
   textRendering: "optimizeLegibility",
@@ -23,6 +23,11 @@ globalStyle("body", {
   minHeight: "100dvh",
   display: "flex",
   flexDirection: "column",
+})
+
+/* Section anchors stop below the sticky header. */
+globalStyle("[id]", {
+  scrollMarginTop: "6rem",
 })
 
 globalStyle("img", {

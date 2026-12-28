@@ -2,59 +2,74 @@ import { style } from "@vanilla-extract/css"
 import { media, vars } from "@/styles/tokens.css"
 
 export const list = style({
-  listStyle: "none",
-  padding: 0,
-})
-
-export const item = style({
   display: "grid",
   gap: vars.space.md,
-  paddingBlock: vars.space.lg,
-  borderTop: `1px dashed ${vars.color.rule}`,
-  selectors: { "&:first-child": { borderTop: "none", paddingTop: 0 } },
+  listStyle: "none",
+  padding: 0,
   "@media": {
-    [media.md]: { gridTemplateColumns: "1fr 16rem", alignItems: "start" },
+    [media.sm]: { gridTemplateColumns: "repeat(2, minmax(0, 1fr))" },
+    [media.lg]: {
+      gridTemplateColumns: "repeat(3, minmax(0, 1fr))",
+      gap: vars.space.lg,
+    },
   },
 })
 
-export const text = style({ minWidth: 0 })
-
-export const area = style({
-  display: "inline-block",
-  marginBottom: vars.space.xs,
-  padding: `2px ${vars.space.sm}`,
-  border: `1px solid ${vars.color.button}`,
-  borderRadius: vars.radius.pill,
-  color: vars.color.ink,
-  fontSize: vars.fontSize.xs,
-  lineHeight: 1.4,
-})
-
-export const name = style({
-  fontFamily: vars.font.rounded,
-  fontSize: vars.fontSize.lg,
-  fontWeight: 500,
-  lineHeight: 1.4,
-})
-
-export const link = style({
-  textDecoration: "none",
-  ":hover": { color: vars.color.accent },
-})
-
-export const summary = style({
-  marginTop: vars.space.xs,
-  maxWidth: vars.layout.readingWidth,
+/** The whole card is clickable through the link's `::after`. */
+export const item = style({
+  position: "relative",
+  display: "flex",
+  flexDirection: "column",
+  overflow: "hidden",
+  border: `1px solid ${vars.color.rule}`,
+  borderRadius: vars.radius.md,
+  background: vars.color.surface,
+  transition: "box-shadow .3s",
+  ":hover": { boxShadow: vars.shadow.soft },
+  ":focus-within": { boxShadow: vars.shadow.soft },
 })
 
 export const thumb = style({
   width: "100%",
   aspectRatio: "3 / 2",
   objectFit: "cover",
-  borderRadius: vars.radius.lg,
-  border: `1px solid ${vars.color.rule}`,
-  transition: "transform .3s, opacity .3s",
-  "@media": {
-    [media.md]: { gridRow: 1, gridColumn: 2 },
-  },
+})
+
+/** Keeps the grid even for spots without a cleared photo. */
+export const noImage = style({
+  display: "block",
+  aspectRatio: "3 / 2",
+  background: `linear-gradient(135deg, ${vars.color.accentSoft}, ${vars.color.lavender})`,
+  opacity: 0.45,
+})
+
+export const text = style({
+  padding: vars.space.md,
+  minWidth: 0,
+})
+
+export const area = style({
+  color: vars.color.inkMuted,
+  fontSize: vars.fontSize.xs,
+  lineHeight: 1.4,
+})
+
+export const name = style({
+  marginTop: vars.space.xs,
+  fontFamily: vars.font.rounded,
+  fontSize: "1.125rem",
+  fontWeight: 500,
+  lineHeight: 1.5,
+})
+
+export const link = style({
+  textDecoration: "none",
+  ":hover": { color: vars.color.accent },
+  "::after": { content: '""', position: "absolute", inset: 0 },
+})
+
+export const summary = style({
+  marginTop: vars.space.xs,
+  fontSize: vars.fontSize.sm,
+  lineHeight: 1.7,
 })
