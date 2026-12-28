@@ -159,6 +159,33 @@ export type ArticleView = NonNullable<ReturnType<typeof buildArticleView>>
 export const listArticles = (pub: PublicDataset) =>
   [...pub.articles].sort(byPublishedDesc)
 
+/**
+ * Articles grouped by prefecture, in the order of the area data. Articles
+ * that cover several prefectures (or none) come last, with `prefecture: null`.
+ */
+export const groupArticlesByPrefecture = (
+  pub: PublicDataset
+): { prefecture: Area | null; articles: Article[] }[] => {
+  const withPage = areaPageIds(pub)
+  const groups = new Map<string | null, Article[]>()
+  for (const article of listArticles(pub)) {
+    const ids = new Set(
+      article.areaIds.map(
+        (id) =>
+          areaPathOf(pub, id).find((a) => a.areaType === "prefecture")?.id ??
+          null
+      )
+    )
+    const [only = null] = ids.size === 1 ? ids : []
+    const key = only !== null && withPage.has(only) ? only : null
+    groups.set(key, [...(groups.get(key) ?? []), article])
+  }
+  return [...pub.areas, null].flatMap((prefecture) => {
+    const articles = groups.get(prefecture?.id ?? null)
+    return articles ? [{ prefecture, articles }] : []
+  })
+}
+
 // --- Route ----------------------------------------------------------------
 
 export const buildRouteView = (pub: PublicDataset, slug: string) => {

@@ -9,6 +9,7 @@ import {
   buildHomeView,
   buildRouteView,
   buildThemeView,
+  groupArticlesByPrefecture,
 } from "../views"
 import { emptyDataset } from "../dataset"
 import { NOW, loadFixtures } from "./helpers"
@@ -74,6 +75,24 @@ describe("area views", () => {
 })
 
 describe("theme, article and route views", () => {
+  it("groups articles by prefecture and puts multi-area articles last", () => {
+    const p = pub()
+    const [article] = p.articles
+    const groupsWith = (areaIds: string[]) =>
+      groupArticlesByPrefecture({
+        ...p,
+        articles: [article, { ...article, id: "other", areaIds }],
+      }).map((g) => [g.prefecture?.id ?? null, g.articles.map((a) => a.id)])
+
+    expect(groupsWith(["fx-area-pref"])).toEqual([
+      ["fx-area-pref", [article.id, "other"]],
+    ])
+    expect(groupsWith(["fx-area-pref", "fx-area-country"])).toEqual([
+      ["fx-area-pref", [article.id]],
+      [null, ["other"]],
+    ])
+  })
+
   it("builds a theme view only when it has content", () => {
     expect(buildThemeView(pub(), "fx-unused")).toBeNull()
     const view = buildThemeView(pub(), "fx-walk")!
