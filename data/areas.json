@@ -700,5 +700,32 @@
     "parentId": "area-yamagata",
     "description": null,
     "sortOrder": 0
+  },
+  {
+    "id": "area-uchiko",
+    "slug": "uchiko",
+    "name": "内子町",
+    "areaType": "municipality",
+    "parentId": "area-ehime",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-ozu",
+    "slug": "ozu",
+    "name": "大洲市",
+    "areaType": "municipality",
+    "parentId": "area-ehime",
+    "description": null,
+    "sortOrder": 0
+  },
+  {
+    "id": "area-oda",
+    "slug": "oda",
+    "name": "大田市",
+    "areaType": "municipality",
+    "parentId": "area-shimane",
+    "description": null,
+    "sortOrder": 0
   }
 ]
